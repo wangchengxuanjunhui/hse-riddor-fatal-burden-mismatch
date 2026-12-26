@@ -1,0 +1,155 @@
+{
+  "pdf_pages": 12,
+  "page_size_pt": [
+    595.3,
+    841.9
+  ],
+  "page_chars_nonws": [
+    2871,
+    1959,
+    1561,
+    2420,
+    2558,
+    2254,
+    1690,
+    1698,
+    4110,
+    396,
+    283,
+    361
+  ],
+  "page_images": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "pages_tags": [
+    {
+      "page": 1,
+      "chars_nonws": 2871,
+      "images": 0,
+      "tags": [
+        "表2"
+      ]
+    },
+    {
+      "page": 2,
+      "chars_nonws": 1959,
+      "images": 0,
+      "tags": []
+    },
+    {
+      "page": 3,
+      "chars_nonws": 1561,
+      "images": 0,
+      "tags": []
+    },
+    {
+      "page": 4,
+      "chars_nonws": 2420,
+      "images": 0,
+      "tags": [
+        "表1",
+        "图1"
+      ]
+    },
+    {
+      "page": 5,
+      "chars_nonws": 2558,
+      "images": 0,
+      "tags": [
+        "表2",
+        "表3",
+        "图2",
+        "图3"
+      ]
+    },
+    {
+      "page": 6,
+      "chars_nonws": 2254,
+      "images": 0,
+      "tags": [
+        "表3"
+      ]
+    },
+    {
+      "page": 7,
+      "chars_nonws": 1690,
+      "images": 0,
+      "tags": []
+    },
+    {
+      "page": 8,
+      "chars_nonws": 1698,
+      "images": 0,
+      "tags": []
+    },
+    {
+      "page": 9,
+      "chars_nonws": 4110,
+      "images": 0,
+      "tags": []
+    },
+    {
+      "page": 10,
+      "chars_nonws": 396,
+      "images": 1,
+      "tags": [
+        "表1",
+        "图1"
+      ]
+    },
+    {
+      "page": 11,
+      "chars_nonws": 283,
+      "images": 1,
+      "tags": [
+        "图2"
+      ]
+    },
+    {
+      "page": 12,
+      "chars_nonws": 361,
+      "images": 1,
+      "tags": [
+        "图3"
+      ]
+    }
+  ],
+  "fonts": [
+    "BCDEEE+TimesNewRomanPSMT",
+    "BCDFEE+SimHei",
+    "BCDGEE+TimesNewRomanPS-BoldMT",
+    "BCDHEE+TimesNewRomanPS-BoldMT",
+    "BCDIEE+SimSun",
+    "BCDJEE+SimSun",
+    "BCDKEE+TimesNewRomanPSMT",
+    "BCDLEE+CambriaMath"
+  ],
+  "title": "英国报告工伤的行业与事故机制负担错位及报告口径致死份额梯度：基于HSE RIDDOR 2014/15—2024/25年数据的生态描述性分析",
+  "title_chars": 69,
+  "title_cjk": 42,
+  "zh_abstract_cjk": 290,
+  "zh_abstract_wordlike": 333,
+  "zh_abstract_nonws": 520,
+  "en_abstract_words": 262,
+  "md_body_nonws_chars": 22659,
+  "docx_paragraphs_text_chars": 22339,
+  "docx_paragraphs_text_nonws": 20003,
+  "tables": 3,
+  "table_rows": [
+    17,
+    15,
+    3
+  ],
+  "inline_shapes": 3
+}

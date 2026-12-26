@@ -1,0 +1,35 @@
+{
+  "liyue2021": {
+    "doi": "10.13578/j.cnki.issn.1671-1556.20201166",
+    "url": "https://doi.org/api/handles/10.13578/j.cnki.issn.1671-1556.20201166",
+    "http_status": 200,
+    "responseCode": 1,
+    "handle_urls": [
+      "https://www.chndoi.org/Resolution/Handler?doi=10.13578/j.cnki.issn.1671-1556.20201166",
+      "https://link.cnki.net/doi/10.13578/j.cnki.issn.1671-1556.20201166",
+      "https://link.oversea.cnki.net/doi/10.13578/j.cnki.issn.1671-1556.20201166"
+    ]
+  },
+  "jinlianghai2024": {
+    "doi": "10.13578/j.cnki.issn.1671-1556.20221671",
+    "url": "https://doi.org/api/handles/10.13578/j.cnki.issn.1671-1556.20221671",
+    "http_status": 200,
+    "responseCode": 1,
+    "handle_urls": [
+      "https://www.chndoi.org/Resolution/Handler?doi=10.13578/j.cnki.issn.1671-1556.20221671",
+      "https://link.cnki.net/doi/10.13578/j.cnki.issn.1671-1556.20221671",
+      "https://link.oversea.cnki.net/doi/10.13578/j.cnki.issn.1671-1556.20221671"
+    ]
+  },
+  "zhonghuayu2024": {
+    "doi": "10.13578/j.cnki.issn.1671-1556.20230427",
+    "url": "https://doi.org/api/handles/10.13578/j.cnki.issn.1671-1556.20230427",
+    "http_status": 200,
+    "responseCode": 1,
+    "handle_urls": [
+      "https://www.chndoi.org/Resolution/Handler?doi=10.13578/j.cnki.issn.1671-1556.20230427",
+      "https://link.cnki.net/doi/10.13578/j.cnki.issn.1671-1556.20230427",
+      "https://link.oversea.cnki.net/doi/10.13578/j.cnki.issn.1671-1556.20230427"
+    ]
+  }
+}

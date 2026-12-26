@@ -1,0 +1,17 @@
+﻿mechanism_en,mechanism_cn,fatal_workers,nonfatal_employees,fatal_share_pct,ci_low_pct,ci_high_pct,pct_of_fatal,pct_of_nonfatal,mismatch_pp
+Falls from a height,高处坠落,404,57031,0.703,0.638,0.775,26.99,7.91,19.08
+Struck by moving vehicle,车辆撞击,270,15804,1.68,1.492,1.89,18.04,2.19,15.85
+"Struck by moving, including flying/falling, object",飞来或移动物体打击,215,73979,0.29,0.254,0.331,14.36,10.27,4.09
+Trapped by something collapsing/overturning,挤压或倒塌,154,2589,5.614,4.813,6.539,10.29,0.36,9.93
+Contact with moving machinery,运动机械接触,123,26270,0.466,0.391,0.556,8.22,3.65,4.57
+Contact with electricity or electrical discharge,电击,59,2133,2.692,2.092,3.456,3.94,0.3,3.64
+Other kind of accident,其他事故,52,85486,0.061,0.046,0.08,3.47,11.86,-8.39
+Injured by an animal,动物致伤,50,7247,0.685,0.52,0.902,3.34,1.01,2.33
+Drowning or asphyxiation,溺亡与窒息,41,98,29.496,22.549,37.547,2.74,0.01,2.73
+Exposure to an explosion,爆炸,30,472,5.976,4.218,8.403,2.0,0.07,1.93
+Strike against something fixed or stationary,撞击固定物,28,25897,0.108,0.075,0.156,1.87,3.59,-1.72
+"Slips, trips or falls on same level",滑倒与绊倒,22,214438,0.01,0.007,0.016,1.47,29.76,-28.29
+Exposure to fire,火灾,15,1689,0.88,0.534,1.447,1.0,0.23,0.77
+Acts of violence,暴力,14,57406,0.024,0.015,0.041,0.94,7.97,-7.03
+"Exposure to, or contact with, a harmful substance",有害物质,13,7755,0.167,0.098,0.286,0.87,1.08,-0.21
+"Injured while handling, lifting or carrying",搬运与提举,7,142324,0.005,0.002,0.01,0.47,19.75,-19.28

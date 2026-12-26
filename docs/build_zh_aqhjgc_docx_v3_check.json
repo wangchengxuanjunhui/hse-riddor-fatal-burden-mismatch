@@ -1,0 +1,88 @@
+{
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-HSE机制致死\\Manuscript_zh_v3_安全与环境工程_投稿排版.docx",
+  "docx_bytes": 1186442,
+  "docx_sha256": "e0cab3895b7e9a13344f7fda4d4278cd56eaafb11a8b4d28fc105917ad1be5d5",
+  "src_md": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-HSE机制致死\\Manuscript_zh_v3_安全与环境工程.md",
+  "src_md_sha256": "a3203a5c1a5d7d8bb58ceb28003afabdba05875a86263774e216cf3d925661af",
+  "author_page_sha256": "9bc55bf0993a69395628d57951e4dccf48d92b8b0a87a8082cd4c7eca8072791",
+  "sections": 1,
+  "section_cols": [
+    [
+      "1"
+    ]
+  ],
+  "tables": 3,
+  "table_rows": [
+    17,
+    15,
+    3
+  ],
+  "inline_shapes": 3,
+  "paragraphs": 124,
+  "formula_omml_count": 3,
+  "omml_nodes": 6,
+  "refs": 22,
+  "title": "英国报告工伤的行业与事故机制负担错位及报告口径致死份额梯度：基于HSE RIDDOR 2014/15—2024/25年数据的生态描述性分析",
+  "english_title": "Industry and accident-mechanism mismatch of fatal and non-fatal reported injuries and reported fatal-share gradients: an ecological analysis of Great Britain's HSE RIDDOR data, 2014/15–2024/25",
+  "title_chars": 69,
+  "title_cjk_count": 42,
+  "margins_cm": [
+    2.5,
+    2.5,
+    2.5,
+    2.5
+  ],
+  "body_font_pt": 10.5,
+  "body_leading_pt": 15.5,
+  "table_font_pt": 8.0,
+  "fig_width_cm": 15.0,
+  "fig_meta": {
+    "1": {
+      "file": "Figure1.png",
+      "px": [
+        3510,
+        3061
+      ],
+      "dpi": 600.0,
+      "w_cm": 15.0,
+      "h_cm": 13.08,
+      "native_w_cm": 14.86
+    },
+    "2": {
+      "file": "Figure2.png",
+      "px": [
+        2967,
+        2728
+      ],
+      "dpi": 600.0,
+      "w_cm": 15.0,
+      "h_cm": 13.79,
+      "native_w_cm": 12.56
+    },
+    "3": {
+      "file": "Figure3.png",
+      "px": [
+        3372,
+        2745
+      ],
+      "dpi": 600.0,
+      "w_cm": 15.0,
+      "h_cm": 12.21,
+      "native_w_cm": 14.27
+    }
+  },
+  "zh_abstract_chars": 520,
+  "zh_abstract_cjk": 290,
+  "en_abstract_words": 262,
+  "zh_keywords": [
+    "安全工程",
+    "工伤统计",
+    "事故机制",
+    "负担错位",
+    "致死份额",
+    "英国RIDDOR"
+  ],
+  "en_keywords_count": 6,
+  "anonymous_no_author_name": true,
+  "anonymous_no_email": true
+}

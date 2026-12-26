@@ -1,0 +1,142 @@
+{
+  "generated_from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-HSE机制致死\\results_stage2.json",
+  "results_sha256": "262fc60cb09e979f140f576619ef5200036d540cc700504e01a08f7999eeb435",
+  "figures": {
+    "Figure1": {
+      "png": {
+        "name": "Figure1.png",
+        "bytes": 410014,
+        "sha256": "08cae8a1e623ecb2c5dcb02412ea0b605805bf1054e563f59d59c16510c5b5fe",
+        "size_px": [
+          3510,
+          3061
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure1.tif",
+        "bytes": 924838,
+        "sha256": "0b46c9031566b801f45145c6b2902a4aed49c86c4f0691918857158a7ca2e87e",
+        "size_px": [
+          3510,
+          3061
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure1_source.csv",
+        "bytes": 1587,
+        "sha256": "2cb8116800a451b5a3490abf9794d2444dc072fdd7156a3cd1d9c7bdd15b2fcc"
+      }
+    },
+    "Figure2": {
+      "png": {
+        "name": "Figure2.png",
+        "bytes": 375897,
+        "sha256": "1d9912a8595f601d561c01a4d06afe4dd1ec6c7664cb0e54b0c65d2a555870b0",
+        "size_px": [
+          2967,
+          2728
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure2.tif",
+        "bytes": 548640,
+        "sha256": "2b941bb1104b8240de7e08fdbd1c6eac21172f84012593e010672bc9b0fb4b5e",
+        "size_px": [
+          2967,
+          2728
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure2_source.csv",
+        "bytes": 556,
+        "sha256": "d17c58e18c8dc9e31b22b00b052d4fd38f508fa248a5b821b856ada18b31c08d"
+      }
+    },
+    "Figure3": {
+      "png": {
+        "name": "Figure3.png",
+        "bytes": 487291,
+        "sha256": "1a02586f0dc1c91ce8b5a386f2494c6e8222deb4181492854bf5d37d44877d1f",
+        "size_px": [
+          3372,
+          2745
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure3.tif",
+        "bytes": 942470,
+        "sha256": "efbb6f2a5a8677c88b1a0be3bf92d59d039a9a8dcbd060820e815e5020928494",
+        "size_px": [
+          3372,
+          2745
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure3_source.csv",
+        "bytes": 880,
+        "sha256": "9e4201173ba07a8e08012bf1c0cb0b06ecfbbb9c89a1f271001d598cff265678"
+      }
+    }
+  },
+  "key_values": {
+    "fatal_total": 1497,
+    "nonfatal_total": 720618,
+    "fatal_share_pct": 0.207,
+    "bmi_mechanism_pp": 64.92,
+    "bmi_industry_pp": 47.16,
+    "mechanism_spearman": -0.065,
+    "industry_spearman": 0.163,
+    "shift_share_industry": {
+      "nonfatal_change_effect": -33.242,
+      "lethality_change_effect": 29.234,
+      "interaction_effect": -9.992,
+      "total_delta_fatal": -14
+    },
+    "shift_share_mechanism": {
+      "nonfatal_change_effect": -26.023,
+      "lethality_change_effect": 20.398,
+      "interaction_effect": -8.374,
+      "total_delta_fatal": -14
+    },
+    "years": [
+      "2014/15",
+      "2015/16",
+      "2016/17",
+      "2017/18",
+      "2018/19",
+      "2019/20",
+      "2020/21",
+      "2021/22",
+      "2022/23",
+      "2023/24",
+      "2024/25"
+    ]
+  }
+}

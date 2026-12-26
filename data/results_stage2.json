@@ -1,0 +1,5215 @@
+{
+ "meta": {
+  "project": "round-015 候选 1 英国 HSE RIDDOR 致命与非致命工伤的行业与事故机制错位及致死性梯度",
+  "stage": "阶段 2 主分析",
+  "data_sources": "HSE RIDKIND (Table 1 fatal, Table 2 non-fatal, published 2026-11-19) and RIDIND (Table 1 fatal rates, Table 3 non-fatal rates), cached 2026-12-26",
+  "years_all": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25",
+   "2025/26"
+  ],
+  "years_main": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "years_excl_pandemic": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "pandemic_years": [
+   "2020/21",
+   "2021/22"
+  ],
+  "main_metrics": {
+   "fatal_share": "100 * fatal workers / (fatal workers + non-fatal employees), Wilson 95% CI",
+   "pct_of_fatal": "fatal workers share of all fatal workers in the same unit set",
+   "pct_of_nonfatal": "non-fatal employees share of all non-fatal employees in the same unit set",
+   "mismatch_pp": "pct_of_fatal - pct_of_nonfatal",
+   "burden_mismatch_index_pp": "0.5 * sum_i |pct_of_fatal_i - pct_of_nonfatal_i|, percentage points",
+   "spearman": "Spearman rank correlation between pct_of_fatal and pct_of_nonfatal across units",
+   "note": "Reported-case fatal share is not an individual case-fatality probability. All metrics are descriptive."
+  }
+ },
+ "main_pooled_2014_15_to_2024_25": {
+  "years_main": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "fatal_workers": 1497,
+  "fatal_employees": 1015,
+  "fatal_self_employed": 482,
+  "nonfatal_employees": 720618,
+  "fatal_share_pct": 0.207,
+  "fatal_share_ci95": [
+   0.197,
+   0.218
+  ],
+  "fatal_share_employee_pct": 0.141,
+  "one_death_per_reported_injuries": 482.4
+ },
+ "pooled_mechanism_main": {
+  "years": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "totals": {
+   "fatal_used": 1497,
+   "fatal_workers_total": 1015,
+   "fatal_employees": 1015,
+   "nonfatal_employees": 720618,
+   "fatal_self_employed": 482,
+   "fatal_workers": 1497,
+   "fatal_share_pct": 0.207,
+   "fatal_share_ci95": [
+    0.197,
+    0.218
+   ],
+   "fatal_share_employee_pct": 0.141,
+   "one_death_per_reported_injuries": 482.4
+  },
+  "rows": [
+   {
+    "kind": "Falls from a height",
+    "fatal_workers": 404,
+    "fatal_workers_total": null,
+    "fatal_employees": 219,
+    "fatal_self_employed": 185,
+    "nonfatal_employees": 57031,
+    "fatal_share_pct": 0.703,
+    "fatal_share_ci95": [
+     0.638,
+     0.775
+    ],
+    "fatal_share_employee_pct": 0.383,
+    "pct_of_fatal": 26.99,
+    "pct_of_nonfatal": 7.91,
+    "mismatch_pp": 19.08,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Struck by moving vehicle",
+    "fatal_workers": 270,
+    "fatal_workers_total": null,
+    "fatal_employees": 204,
+    "fatal_self_employed": 66,
+    "nonfatal_employees": 15804,
+    "fatal_share_pct": 1.68,
+    "fatal_share_ci95": [
+     1.492,
+     1.89
+    ],
+    "fatal_share_employee_pct": 1.274,
+    "pct_of_fatal": 18.04,
+    "pct_of_nonfatal": 2.19,
+    "mismatch_pp": 15.85,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Struck by moving, including flying/falling, object",
+    "fatal_workers": 215,
+    "fatal_workers_total": null,
+    "fatal_employees": 155,
+    "fatal_self_employed": 60,
+    "nonfatal_employees": 73979,
+    "fatal_share_pct": 0.29,
+    "fatal_share_ci95": [
+     0.254,
+     0.331
+    ],
+    "fatal_share_employee_pct": 0.209,
+    "pct_of_fatal": 14.36,
+    "pct_of_nonfatal": 10.27,
+    "mismatch_pp": 4.09,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Trapped by something collapsing/overturning",
+    "fatal_workers": 154,
+    "fatal_workers_total": null,
+    "fatal_employees": 112,
+    "fatal_self_employed": 42,
+    "nonfatal_employees": 2589,
+    "fatal_share_pct": 5.614,
+    "fatal_share_ci95": [
+     4.813,
+     6.539
+    ],
+    "fatal_share_employee_pct": 4.147,
+    "pct_of_fatal": 10.29,
+    "pct_of_nonfatal": 0.36,
+    "mismatch_pp": 9.93,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Contact with moving machinery",
+    "fatal_workers": 123,
+    "fatal_workers_total": null,
+    "fatal_employees": 95,
+    "fatal_self_employed": 28,
+    "nonfatal_employees": 26270,
+    "fatal_share_pct": 0.466,
+    "fatal_share_ci95": [
+     0.391,
+     0.556
+    ],
+    "fatal_share_employee_pct": 0.36,
+    "pct_of_fatal": 8.22,
+    "pct_of_nonfatal": 3.65,
+    "mismatch_pp": 4.57,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Contact with electricity or electrical discharge",
+    "fatal_workers": 59,
+    "fatal_workers_total": null,
+    "fatal_employees": 35,
+    "fatal_self_employed": 24,
+    "nonfatal_employees": 2133,
+    "fatal_share_pct": 2.692,
+    "fatal_share_ci95": [
+     2.092,
+     3.456
+    ],
+    "fatal_share_employee_pct": 1.614,
+    "pct_of_fatal": 3.94,
+    "pct_of_nonfatal": 0.3,
+    "mismatch_pp": 3.64,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Other kind of accident",
+    "fatal_workers": 52,
+    "fatal_workers_total": null,
+    "fatal_employees": 45,
+    "fatal_self_employed": 7,
+    "nonfatal_employees": 85486,
+    "fatal_share_pct": 0.061,
+    "fatal_share_ci95": [
+     0.046,
+     0.08
+    ],
+    "fatal_share_employee_pct": 0.053,
+    "pct_of_fatal": 3.47,
+    "pct_of_nonfatal": 11.86,
+    "mismatch_pp": -8.39,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Injured by an animal",
+    "fatal_workers": 50,
+    "fatal_workers_total": null,
+    "fatal_employees": 12,
+    "fatal_self_employed": 38,
+    "nonfatal_employees": 7247,
+    "fatal_share_pct": 0.685,
+    "fatal_share_ci95": [
+     0.52,
+     0.902
+    ],
+    "fatal_share_employee_pct": 0.165,
+    "pct_of_fatal": 3.34,
+    "pct_of_nonfatal": 1.01,
+    "mismatch_pp": 2.33,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Drowning or asphyxiation",
+    "fatal_workers": 41,
+    "fatal_workers_total": null,
+    "fatal_employees": 27,
+    "fatal_self_employed": 14,
+    "nonfatal_employees": 98,
+    "fatal_share_pct": 29.496,
+    "fatal_share_ci95": [
+     22.549,
+     37.547
+    ],
+    "fatal_share_employee_pct": 21.6,
+    "pct_of_fatal": 2.74,
+    "pct_of_nonfatal": 0.01,
+    "mismatch_pp": 2.73,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Exposure to an explosion",
+    "fatal_workers": 30,
+    "fatal_workers_total": null,
+    "fatal_employees": 28,
+    "fatal_self_employed": 2,
+    "nonfatal_employees": 472,
+    "fatal_share_pct": 5.976,
+    "fatal_share_ci95": [
+     4.218,
+     8.403
+    ],
+    "fatal_share_employee_pct": 5.6,
+    "pct_of_fatal": 2.0,
+    "pct_of_nonfatal": 0.07,
+    "mismatch_pp": 1.93,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Strike against something fixed or stationary",
+    "fatal_workers": 28,
+    "fatal_workers_total": null,
+    "fatal_employees": 20,
+    "fatal_self_employed": 8,
+    "nonfatal_employees": 25897,
+    "fatal_share_pct": 0.108,
+    "fatal_share_ci95": [
+     0.075,
+     0.156
+    ],
+    "fatal_share_employee_pct": 0.077,
+    "pct_of_fatal": 1.87,
+    "pct_of_nonfatal": 3.59,
+    "mismatch_pp": -1.72,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Slips, trips or falls on same level",
+    "fatal_workers": 22,
+    "fatal_workers_total": null,
+    "fatal_employees": 20,
+    "fatal_self_employed": 2,
+    "nonfatal_employees": 214438,
+    "fatal_share_pct": 0.01,
+    "fatal_share_ci95": [
+     0.007,
+     0.016
+    ],
+    "fatal_share_employee_pct": 0.009,
+    "pct_of_fatal": 1.47,
+    "pct_of_nonfatal": 29.76,
+    "mismatch_pp": -28.29,
+    "small_count_fatal_lt20": false
+   },
+   {
+    "kind": "Exposure to fire",
+    "fatal_workers": 15,
+    "fatal_workers_total": null,
+    "fatal_employees": 11,
+    "fatal_self_employed": 4,
+    "nonfatal_employees": 1689,
+    "fatal_share_pct": 0.88,
+    "fatal_share_ci95": [
+     0.534,
+     1.447
+    ],
+    "fatal_share_employee_pct": 0.647,
+    "pct_of_fatal": 1.0,
+    "pct_of_nonfatal": 0.23,
+    "mismatch_pp": 0.77,
+    "small_count_fatal_lt20": true
+   },
+   {
+    "kind": "Acts of violence",
+    "fatal_workers": 14,
+    "fatal_workers_total": null,
+    "fatal_employees": 14,
+    "fatal_self_employed": 0,
+    "nonfatal_employees": 57406,
+    "fatal_share_pct": 0.024,
+    "fatal_share_ci95": [
+     0.015,
+     0.041
+    ],
+    "fatal_share_employee_pct": 0.024,
+    "pct_of_fatal": 0.94,
+    "pct_of_nonfatal": 7.97,
+    "mismatch_pp": -7.03,
+    "small_count_fatal_lt20": true
+   },
+   {
+    "kind": "Exposure to, or contact with, a harmful substance",
+    "fatal_workers": 13,
+    "fatal_workers_total": null,
+    "fatal_employees": 11,
+    "fatal_self_employed": 2,
+    "nonfatal_employees": 7755,
+    "fatal_share_pct": 0.167,
+    "fatal_share_ci95": [
+     0.098,
+     0.286
+    ],
+    "fatal_share_employee_pct": 0.142,
+    "pct_of_fatal": 0.87,
+    "pct_of_nonfatal": 1.08,
+    "mismatch_pp": -0.21,
+    "small_count_fatal_lt20": true
+   },
+   {
+    "kind": "Injured while handling, lifting or carrying",
+    "fatal_workers": 7,
+    "fatal_workers_total": null,
+    "fatal_employees": 7,
+    "fatal_self_employed": 0,
+    "nonfatal_employees": 142324,
+    "fatal_share_pct": 0.005,
+    "fatal_share_ci95": [
+     0.002,
+     0.01
+    ],
+    "fatal_share_employee_pct": 0.005,
+    "pct_of_fatal": 0.47,
+    "pct_of_nonfatal": 19.75,
+    "mismatch_pp": -19.28,
+    "small_count_fatal_lt20": true
+   }
+  ]
+ },
+ "pooled_industry_main": {
+  "years": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "totals": {
+   "fatal_used": 1497,
+   "fatal_employees": 1015,
+   "fatal_self_employed": 482,
+   "nonfatal_employees": 720618,
+   "fatal_share_pct": 0.207,
+   "fatal_share_ci95": [
+    0.197,
+    0.218
+   ]
+  },
+  "rows": [
+   {
+    "section": "F",
+    "section_name": "Construction",
+    "fatal_workers": 424,
+    "fatal_employees": 259,
+    "fatal_self_employed": 165,
+    "nonfatal_employees": 47972,
+    "fatal_share_pct": 0.876,
+    "fatal_share_ci95": [
+     0.797,
+     0.963
+    ],
+    "fatal_share_employee_pct": 0.537,
+    "pct_of_fatal": 28.32,
+    "pct_of_nonfatal": 6.66,
+    "mismatch_pp": 21.66
+   },
+   {
+    "section": "A",
+    "section_name": "Agriculture, forestry and fishing",
+    "fatal_workers": 292,
+    "fatal_employees": 103,
+    "fatal_self_employed": 189,
+    "nonfatal_employees": 8624,
+    "fatal_share_pct": 3.275,
+    "fatal_share_ci95": [
+     2.925,
+     3.665
+    ],
+    "fatal_share_employee_pct": 1.18,
+    "pct_of_fatal": 19.51,
+    "pct_of_nonfatal": 1.2,
+    "mismatch_pp": 18.31
+   },
+   {
+    "section": "C",
+    "section_name": "Manufacturing",
+    "fatal_workers": 201,
+    "fatal_employees": 180,
+    "fatal_self_employed": 21,
+    "nonfatal_employees": 124255,
+    "fatal_share_pct": 0.162,
+    "fatal_share_ci95": [
+     0.141,
+     0.185
+    ],
+    "fatal_share_employee_pct": 0.145,
+    "pct_of_fatal": 13.43,
+    "pct_of_nonfatal": 17.24,
+    "mismatch_pp": -3.81
+   },
+   {
+    "section": "H",
+    "section_name": "Transportation and storage",
+    "fatal_workers": 155,
+    "fatal_employees": 140,
+    "fatal_self_employed": 15,
+    "nonfatal_employees": 93251,
+    "fatal_share_pct": 0.166,
+    "fatal_share_ci95": [
+     0.142,
+     0.194
+    ],
+    "fatal_share_employee_pct": 0.15,
+    "pct_of_fatal": 10.35,
+    "pct_of_nonfatal": 12.94,
+    "mismatch_pp": -2.59
+   },
+   {
+    "section": "J-N",
+    "section_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+    "fatal_workers": 122,
+    "fatal_employees": 72,
+    "fatal_self_employed": 50,
+    "nonfatal_employees": 30521,
+    "fatal_share_pct": 0.398,
+    "fatal_share_ci95": [
+     0.334,
+     0.475
+    ],
+    "fatal_share_employee_pct": 0.235,
+    "pct_of_fatal": 8.15,
+    "pct_of_nonfatal": 4.24,
+    "mismatch_pp": 3.91
+   },
+   {
+    "section": "G",
+    "section_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+    "fatal_workers": 103,
+    "fatal_employees": 82,
+    "fatal_self_employed": 21,
+    "nonfatal_employees": 87199,
+    "fatal_share_pct": 0.118,
+    "fatal_share_ci95": [
+     0.097,
+     0.143
+    ],
+    "fatal_share_employee_pct": 0.094,
+    "pct_of_fatal": 6.88,
+    "pct_of_nonfatal": 12.1,
+    "mismatch_pp": -5.22
+   },
+   {
+    "section": "E",
+    "section_name": "Water supply; sewerage, waste management and remediation activities",
+    "fatal_workers": 76,
+    "fatal_employees": 70,
+    "fatal_self_employed": 6,
+    "nonfatal_employees": 21877,
+    "fatal_share_pct": 0.346,
+    "fatal_share_ci95": [
+     0.277,
+     0.433
+    ],
+    "fatal_share_employee_pct": 0.319,
+    "pct_of_fatal": 5.08,
+    "pct_of_nonfatal": 3.04,
+    "mismatch_pp": 2.04
+   },
+   {
+    "section": "R-U",
+    "section_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",
+    "fatal_workers": 31,
+    "fatal_employees": 22,
+    "fatal_self_employed": 9,
+    "nonfatal_employees": 32422,
+    "fatal_share_pct": 0.096,
+    "fatal_share_ci95": [
+     0.067,
+     0.136
+    ],
+    "fatal_share_employee_pct": 0.068,
+    "pct_of_fatal": 2.07,
+    "pct_of_nonfatal": 4.5,
+    "mismatch_pp": -2.43
+   },
+   {
+    "section": "O",
+    "section_name": "Public administration and defence; compulsory social security",
+    "fatal_workers": 26,
+    "fatal_employees": 26,
+    "fatal_self_employed": 0,
+    "nonfatal_employees": 42658,
+    "fatal_share_pct": 0.061,
+    "fatal_share_ci95": [
+     0.042,
+     0.089
+    ],
+    "fatal_share_employee_pct": 0.061,
+    "pct_of_fatal": 1.74,
+    "pct_of_nonfatal": 5.92,
+    "mismatch_pp": -4.18
+   },
+   {
+    "section": "I",
+    "section_name": "Accommodation and food service activities",
+    "fatal_workers": 18,
+    "fatal_employees": 15,
+    "fatal_self_employed": 3,
+    "nonfatal_employees": 47305,
+    "fatal_share_pct": 0.038,
+    "fatal_share_ci95": [
+     0.024,
+     0.06
+    ],
+    "fatal_share_employee_pct": 0.032,
+    "pct_of_fatal": 1.2,
+    "pct_of_nonfatal": 6.56,
+    "mismatch_pp": -5.36
+   },
+   {
+    "section": "B",
+    "section_name": "Mining and quarrying",
+    "fatal_workers": 17,
+    "fatal_employees": 16,
+    "fatal_self_employed": 1,
+    "nonfatal_employees": 1357,
+    "fatal_share_pct": 1.237,
+    "fatal_share_ci95": [
+     0.774,
+     1.973
+    ],
+    "fatal_share_employee_pct": 1.165,
+    "pct_of_fatal": 1.14,
+    "pct_of_nonfatal": 0.19,
+    "mismatch_pp": 0.95
+   },
+   {
+    "section": "Q",
+    "section_name": "Human health and social work activities",
+    "fatal_workers": 13,
+    "fatal_employees": 13,
+    "fatal_self_employed": 0,
+    "nonfatal_employees": 132029,
+    "fatal_share_pct": 0.01,
+    "fatal_share_ci95": [
+     0.006,
+     0.017
+    ],
+    "fatal_share_employee_pct": 0.01,
+    "pct_of_fatal": 0.87,
+    "pct_of_nonfatal": 18.32,
+    "mismatch_pp": -17.45
+   },
+   {
+    "section": "D",
+    "section_name": "Electricity, gas, steam and air conditioning supply",
+    "fatal_workers": 11,
+    "fatal_employees": 10,
+    "fatal_self_employed": 1,
+    "nonfatal_employees": 3135,
+    "fatal_share_pct": 0.35,
+    "fatal_share_ci95": [
+     0.195,
+     0.625
+    ],
+    "fatal_share_employee_pct": 0.318,
+    "pct_of_fatal": 0.73,
+    "pct_of_nonfatal": 0.44,
+    "mismatch_pp": 0.29
+   },
+   {
+    "section": "P",
+    "section_name": "Education",
+    "fatal_workers": 8,
+    "fatal_employees": 7,
+    "fatal_self_employed": 1,
+    "nonfatal_employees": 48013,
+    "fatal_share_pct": 0.017,
+    "fatal_share_ci95": [
+     0.008,
+     0.033
+    ],
+    "fatal_share_employee_pct": 0.015,
+    "pct_of_fatal": 0.53,
+    "pct_of_nonfatal": 6.66,
+    "mismatch_pp": -6.13
+   }
+  ]
+ },
+ "burden_mismatch": {
+  "industry_main": {
+   "n_units": 14,
+   "bmi_pp": 47.16,
+   "sum_share_fatal_pct": 100.0,
+   "sum_share_nonfatal_pct": 100.01,
+   "top_positive": [
+    {
+     "unit": "F",
+     "diff_pp": 21.66
+    },
+    {
+     "unit": "A",
+     "diff_pp": 18.31
+    },
+    {
+     "unit": "J-N",
+     "diff_pp": 3.91
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Q",
+     "diff_pp": -17.45
+    },
+    {
+     "unit": "P",
+     "diff_pp": -6.13
+    },
+    {
+     "unit": "I",
+     "diff_pp": -5.36
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": 0.163
+  },
+  "mechanism_main": {
+   "n_units": 16,
+   "bmi_pp": 64.92,
+   "sum_share_fatal_pct": 100.01,
+   "sum_share_nonfatal_pct": 100.01,
+   "top_positive": [
+    {
+     "unit": "Falls from a height",
+     "diff_pp": 19.08
+    },
+    {
+     "unit": "Struck by moving vehicle",
+     "diff_pp": 15.85
+    },
+    {
+     "unit": "Trapped by something collapsing/overturning",
+     "diff_pp": 9.93
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Slips, trips or falls on same level",
+     "diff_pp": -28.29
+    },
+    {
+     "unit": "Injured while handling, lifting or carrying",
+     "diff_pp": -19.28
+    },
+    {
+     "unit": "Other kind of accident",
+     "diff_pp": -8.39
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": -0.065
+  },
+  "industry_incl_2025_26p": {
+   "n_units": 14,
+   "bmi_pp": 46.53,
+   "sum_share_fatal_pct": 100.0,
+   "sum_share_nonfatal_pct": 99.99,
+   "top_positive": [
+    {
+     "unit": "F",
+     "diff_pp": 21.05
+    },
+    {
+     "unit": "A",
+     "diff_pp": 18.16
+    },
+    {
+     "unit": "J-N",
+     "diff_pp": 4.02
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Q",
+     "diff_pp": -17.65
+    },
+    {
+     "unit": "P",
+     "diff_pp": -6.09
+    },
+    {
+     "unit": "G",
+     "diff_pp": -5.22
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": 0.134
+  },
+  "mechanism_incl_2025_26p": {
+   "n_units": 16,
+   "bmi_pp": 64.87,
+   "sum_share_fatal_pct": 99.98,
+   "sum_share_nonfatal_pct": 99.98,
+   "top_positive": [
+    {
+     "unit": "Falls from a height",
+     "diff_pp": 18.89
+    },
+    {
+     "unit": "Struck by moving vehicle",
+     "diff_pp": 15.93
+    },
+    {
+     "unit": "Trapped by something collapsing/overturning",
+     "diff_pp": 10.24
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Slips, trips or falls on same level",
+     "diff_pp": -28.09
+    },
+    {
+     "unit": "Injured while handling, lifting or carrying",
+     "diff_pp": -19.17
+    },
+    {
+     "unit": "Other kind of accident",
+     "diff_pp": -8.45
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": -0.032
+  },
+  "industry_excl_pandemic": {
+   "n_units": 14,
+   "bmi_pp": 47.23,
+   "sum_share_fatal_pct": 100.0,
+   "sum_share_nonfatal_pct": 100.01,
+   "top_positive": [
+    {
+     "unit": "F",
+     "diff_pp": 22.23
+    },
+    {
+     "unit": "A",
+     "diff_pp": 17.93
+    },
+    {
+     "unit": "J-N",
+     "diff_pp": 3.29
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Q",
+     "diff_pp": -16.84
+    },
+    {
+     "unit": "P",
+     "diff_pp": -6.03
+    },
+    {
+     "unit": "I",
+     "diff_pp": -5.76
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": 0.073
+  },
+  "mechanism_excl_pandemic": {
+   "n_units": 16,
+   "bmi_pp": 64.62,
+   "sum_share_fatal_pct": 100.0,
+   "sum_share_nonfatal_pct": 100.0,
+   "top_positive": [
+    {
+     "unit": "Falls from a height",
+     "diff_pp": 19.88
+    },
+    {
+     "unit": "Struck by moving vehicle",
+     "diff_pp": 15.79
+    },
+    {
+     "unit": "Trapped by something collapsing/overturning",
+     "diff_pp": 9.88
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Slips, trips or falls on same level",
+     "diff_pp": -28.03
+    },
+    {
+     "unit": "Injured while handling, lifting or carrying",
+     "diff_pp": -19.45
+    },
+    {
+     "unit": "Other kind of accident",
+     "diff_pp": -8.13
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": 0.009
+  }
+ },
+ "employee_only_sensitivity": {
+  "definition": "Fatal counts restricted to employees (excludes self-employed); non-fatal employees unchanged.",
+  "pooled_mechanism": {
+   "years": [
+    "2014/15",
+    "2015/16",
+    "2016/17",
+    "2017/18",
+    "2018/19",
+    "2019/20",
+    "2020/21",
+    "2021/22",
+    "2022/23",
+    "2023/24",
+    "2024/25"
+   ],
+   "totals": {
+    "fatal_used": 1015,
+    "fatal_workers_total": null,
+    "fatal_employees": 1015,
+    "nonfatal_employees": 720618,
+    "fatal_share_pct": 0.141,
+    "fatal_share_ci95": [
+     0.132,
+     0.15
+    ],
+    "fatal_share_employee_pct": 0.141,
+    "one_death_per_reported_injuries": 711.0
+   },
+   "rows": [
+    {
+     "kind": "Falls from a height",
+     "fatal_employees_used": 219,
+     "fatal_workers_total": 219,
+     "fatal_employees": 219,
+     "fatal_self_employed": 185,
+     "nonfatal_employees": 57031,
+     "fatal_share_pct": 0.383,
+     "fatal_share_ci95": [
+      0.335,
+      0.437
+     ],
+     "fatal_share_employee_pct": 0.383,
+     "pct_of_fatal": 21.58,
+     "pct_of_nonfatal": 7.91,
+     "mismatch_pp": 13.67,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Struck by moving vehicle",
+     "fatal_employees_used": 204,
+     "fatal_workers_total": 204,
+     "fatal_employees": 204,
+     "fatal_self_employed": 66,
+     "nonfatal_employees": 15804,
+     "fatal_share_pct": 1.274,
+     "fatal_share_ci95": [
+      1.112,
+      1.46
+     ],
+     "fatal_share_employee_pct": 1.274,
+     "pct_of_fatal": 20.1,
+     "pct_of_nonfatal": 2.19,
+     "mismatch_pp": 17.91,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Struck by moving, including flying/falling, object",
+     "fatal_employees_used": 155,
+     "fatal_workers_total": 155,
+     "fatal_employees": 155,
+     "fatal_self_employed": 60,
+     "nonfatal_employees": 73979,
+     "fatal_share_pct": 0.209,
+     "fatal_share_ci95": [
+      0.179,
+      0.245
+     ],
+     "fatal_share_employee_pct": 0.209,
+     "pct_of_fatal": 15.27,
+     "pct_of_nonfatal": 10.27,
+     "mismatch_pp": 5.0,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Trapped by something collapsing/overturning",
+     "fatal_employees_used": 112,
+     "fatal_workers_total": 112,
+     "fatal_employees": 112,
+     "fatal_self_employed": 42,
+     "nonfatal_employees": 2589,
+     "fatal_share_pct": 4.147,
+     "fatal_share_ci95": [
+      3.458,
+      4.966
+     ],
+     "fatal_share_employee_pct": 4.147,
+     "pct_of_fatal": 11.03,
+     "pct_of_nonfatal": 0.36,
+     "mismatch_pp": 10.67,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Contact with moving machinery",
+     "fatal_employees_used": 95,
+     "fatal_workers_total": 95,
+     "fatal_employees": 95,
+     "fatal_self_employed": 28,
+     "nonfatal_employees": 26270,
+     "fatal_share_pct": 0.36,
+     "fatal_share_ci95": [
+      0.295,
+      0.44
+     ],
+     "fatal_share_employee_pct": 0.36,
+     "pct_of_fatal": 9.36,
+     "pct_of_nonfatal": 3.65,
+     "mismatch_pp": 5.71,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Other kind of accident",
+     "fatal_employees_used": 45,
+     "fatal_workers_total": 45,
+     "fatal_employees": 45,
+     "fatal_self_employed": 7,
+     "nonfatal_employees": 85486,
+     "fatal_share_pct": 0.053,
+     "fatal_share_ci95": [
+      0.039,
+      0.07
+     ],
+     "fatal_share_employee_pct": 0.053,
+     "pct_of_fatal": 4.43,
+     "pct_of_nonfatal": 11.86,
+     "mismatch_pp": -7.43,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Contact with electricity or electrical discharge",
+     "fatal_employees_used": 35,
+     "fatal_workers_total": 35,
+     "fatal_employees": 35,
+     "fatal_self_employed": 24,
+     "nonfatal_employees": 2133,
+     "fatal_share_pct": 1.614,
+     "fatal_share_ci95": [
+      1.163,
+      2.237
+     ],
+     "fatal_share_employee_pct": 1.614,
+     "pct_of_fatal": 3.45,
+     "pct_of_nonfatal": 0.3,
+     "mismatch_pp": 3.15,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Exposure to an explosion",
+     "fatal_employees_used": 28,
+     "fatal_workers_total": 28,
+     "fatal_employees": 28,
+     "fatal_self_employed": 2,
+     "nonfatal_employees": 472,
+     "fatal_share_pct": 5.6,
+     "fatal_share_ci95": [
+      3.903,
+      7.974
+     ],
+     "fatal_share_employee_pct": 5.6,
+     "pct_of_fatal": 2.76,
+     "pct_of_nonfatal": 0.07,
+     "mismatch_pp": 2.69,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Drowning or asphyxiation",
+     "fatal_employees_used": 27,
+     "fatal_workers_total": 27,
+     "fatal_employees": 27,
+     "fatal_self_employed": 14,
+     "nonfatal_employees": 98,
+     "fatal_share_pct": 21.6,
+     "fatal_share_ci95": [
+      15.291,
+      29.603
+     ],
+     "fatal_share_employee_pct": 21.6,
+     "pct_of_fatal": 2.66,
+     "pct_of_nonfatal": 0.01,
+     "mismatch_pp": 2.65,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Slips, trips or falls on same level",
+     "fatal_employees_used": 20,
+     "fatal_workers_total": 20,
+     "fatal_employees": 20,
+     "fatal_self_employed": 2,
+     "nonfatal_employees": 214438,
+     "fatal_share_pct": 0.009,
+     "fatal_share_ci95": [
+      0.006,
+      0.014
+     ],
+     "fatal_share_employee_pct": 0.009,
+     "pct_of_fatal": 1.97,
+     "pct_of_nonfatal": 29.76,
+     "mismatch_pp": -27.79,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Strike against something fixed or stationary",
+     "fatal_employees_used": 20,
+     "fatal_workers_total": 20,
+     "fatal_employees": 20,
+     "fatal_self_employed": 8,
+     "nonfatal_employees": 25897,
+     "fatal_share_pct": 0.077,
+     "fatal_share_ci95": [
+      0.05,
+      0.119
+     ],
+     "fatal_share_employee_pct": 0.077,
+     "pct_of_fatal": 1.97,
+     "pct_of_nonfatal": 3.59,
+     "mismatch_pp": -1.62,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Acts of violence",
+     "fatal_employees_used": 14,
+     "fatal_workers_total": 14,
+     "fatal_employees": 14,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 57406,
+     "fatal_share_pct": 0.024,
+     "fatal_share_ci95": [
+      0.015,
+      0.041
+     ],
+     "fatal_share_employee_pct": 0.024,
+     "pct_of_fatal": 1.38,
+     "pct_of_nonfatal": 7.97,
+     "mismatch_pp": -6.59,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Injured by an animal",
+     "fatal_employees_used": 12,
+     "fatal_workers_total": 12,
+     "fatal_employees": 12,
+     "fatal_self_employed": 38,
+     "nonfatal_employees": 7247,
+     "fatal_share_pct": 0.165,
+     "fatal_share_ci95": [
+      0.095,
+      0.289
+     ],
+     "fatal_share_employee_pct": 0.165,
+     "pct_of_fatal": 1.18,
+     "pct_of_nonfatal": 1.01,
+     "mismatch_pp": 0.17,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Exposure to fire",
+     "fatal_employees_used": 11,
+     "fatal_workers_total": 11,
+     "fatal_employees": 11,
+     "fatal_self_employed": 4,
+     "nonfatal_employees": 1689,
+     "fatal_share_pct": 0.647,
+     "fatal_share_ci95": [
+      0.362,
+      1.155
+     ],
+     "fatal_share_employee_pct": 0.647,
+     "pct_of_fatal": 1.08,
+     "pct_of_nonfatal": 0.23,
+     "mismatch_pp": 0.85,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Exposure to, or contact with, a harmful substance",
+     "fatal_employees_used": 11,
+     "fatal_workers_total": 11,
+     "fatal_employees": 11,
+     "fatal_self_employed": 2,
+     "nonfatal_employees": 7755,
+     "fatal_share_pct": 0.142,
+     "fatal_share_ci95": [
+      0.079,
+      0.253
+     ],
+     "fatal_share_employee_pct": 0.142,
+     "pct_of_fatal": 1.08,
+     "pct_of_nonfatal": 1.08,
+     "mismatch_pp": 0.0,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Injured while handling, lifting or carrying",
+     "fatal_employees_used": 7,
+     "fatal_workers_total": 7,
+     "fatal_employees": 7,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 142324,
+     "fatal_share_pct": 0.005,
+     "fatal_share_ci95": [
+      0.002,
+      0.01
+     ],
+     "fatal_share_employee_pct": 0.005,
+     "pct_of_fatal": 0.69,
+     "pct_of_nonfatal": 19.75,
+     "mismatch_pp": -19.06,
+     "small_count_fatal_lt20": true
+    }
+   ]
+  },
+  "pooled_industry": {
+   "years": [
+    "2014/15",
+    "2015/16",
+    "2016/17",
+    "2017/18",
+    "2018/19",
+    "2019/20",
+    "2020/21",
+    "2021/22",
+    "2022/23",
+    "2023/24",
+    "2024/25"
+   ],
+   "totals": {
+    "fatal_used": 1015,
+    "fatal_employees": 1015,
+    "fatal_self_employed": 482,
+    "nonfatal_employees": 720618,
+    "fatal_share_pct": 0.141,
+    "fatal_share_ci95": [
+     0.132,
+     0.15
+    ]
+   },
+   "rows": [
+    {
+     "section": "F",
+     "section_name": "Construction",
+     "fatal_employees_used": 259,
+     "fatal_employees": 259,
+     "fatal_self_employed": 165,
+     "nonfatal_employees": 47972,
+     "fatal_share_pct": 0.537,
+     "fatal_share_ci95": [
+      0.476,
+      0.606
+     ],
+     "fatal_share_employee_pct": 0.537,
+     "pct_of_fatal": 25.52,
+     "pct_of_nonfatal": 6.66,
+     "mismatch_pp": 18.86
+    },
+    {
+     "section": "C",
+     "section_name": "Manufacturing",
+     "fatal_employees_used": 180,
+     "fatal_employees": 180,
+     "fatal_self_employed": 21,
+     "nonfatal_employees": 124255,
+     "fatal_share_pct": 0.145,
+     "fatal_share_ci95": [
+      0.125,
+      0.167
+     ],
+     "fatal_share_employee_pct": 0.145,
+     "pct_of_fatal": 17.73,
+     "pct_of_nonfatal": 17.24,
+     "mismatch_pp": 0.49
+    },
+    {
+     "section": "H",
+     "section_name": "Transportation and storage",
+     "fatal_employees_used": 140,
+     "fatal_employees": 140,
+     "fatal_self_employed": 15,
+     "nonfatal_employees": 93251,
+     "fatal_share_pct": 0.15,
+     "fatal_share_ci95": [
+      0.127,
+      0.177
+     ],
+     "fatal_share_employee_pct": 0.15,
+     "pct_of_fatal": 13.79,
+     "pct_of_nonfatal": 12.94,
+     "mismatch_pp": 0.85
+    },
+    {
+     "section": "A",
+     "section_name": "Agriculture, forestry and fishing",
+     "fatal_employees_used": 103,
+     "fatal_employees": 103,
+     "fatal_self_employed": 189,
+     "nonfatal_employees": 8624,
+     "fatal_share_pct": 1.18,
+     "fatal_share_ci95": [
+      0.974,
+      1.429
+     ],
+     "fatal_share_employee_pct": 1.18,
+     "pct_of_fatal": 10.15,
+     "pct_of_nonfatal": 1.2,
+     "mismatch_pp": 8.95
+    },
+    {
+     "section": "G",
+     "section_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+     "fatal_employees_used": 82,
+     "fatal_employees": 82,
+     "fatal_self_employed": 21,
+     "nonfatal_employees": 87199,
+     "fatal_share_pct": 0.094,
+     "fatal_share_ci95": [
+      0.076,
+      0.117
+     ],
+     "fatal_share_employee_pct": 0.094,
+     "pct_of_fatal": 8.08,
+     "pct_of_nonfatal": 12.1,
+     "mismatch_pp": -4.02
+    },
+    {
+     "section": "J-N",
+     "section_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+     "fatal_employees_used": 72,
+     "fatal_employees": 72,
+     "fatal_self_employed": 50,
+     "nonfatal_employees": 30521,
+     "fatal_share_pct": 0.235,
+     "fatal_share_ci95": [
+      0.187,
+      0.296
+     ],
+     "fatal_share_employee_pct": 0.235,
+     "pct_of_fatal": 7.09,
+     "pct_of_nonfatal": 4.24,
+     "mismatch_pp": 2.85
+    },
+    {
+     "section": "E",
+     "section_name": "Water supply; sewerage, waste management and remediation activities",
+     "fatal_employees_used": 70,
+     "fatal_employees": 70,
+     "fatal_self_employed": 6,
+     "nonfatal_employees": 21877,
+     "fatal_share_pct": 0.319,
+     "fatal_share_ci95": [
+      0.253,
+      0.403
+     ],
+     "fatal_share_employee_pct": 0.319,
+     "pct_of_fatal": 6.9,
+     "pct_of_nonfatal": 3.04,
+     "mismatch_pp": 3.86
+    },
+    {
+     "section": "O",
+     "section_name": "Public administration and defence; compulsory social security",
+     "fatal_employees_used": 26,
+     "fatal_employees": 26,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 42658,
+     "fatal_share_pct": 0.061,
+     "fatal_share_ci95": [
+      0.042,
+      0.089
+     ],
+     "fatal_share_employee_pct": 0.061,
+     "pct_of_fatal": 2.56,
+     "pct_of_nonfatal": 5.92,
+     "mismatch_pp": -3.36
+    },
+    {
+     "section": "R-U",
+     "section_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",
+     "fatal_employees_used": 22,
+     "fatal_employees": 22,
+     "fatal_self_employed": 9,
+     "nonfatal_employees": 32422,
+     "fatal_share_pct": 0.068,
+     "fatal_share_ci95": [
+      0.045,
+      0.103
+     ],
+     "fatal_share_employee_pct": 0.068,
+     "pct_of_fatal": 2.17,
+     "pct_of_nonfatal": 4.5,
+     "mismatch_pp": -2.33
+    },
+    {
+     "section": "B",
+     "section_name": "Mining and quarrying",
+     "fatal_employees_used": 16,
+     "fatal_employees": 16,
+     "fatal_self_employed": 1,
+     "nonfatal_employees": 1357,
+     "fatal_share_pct": 1.165,
+     "fatal_share_ci95": [
+      0.719,
+      1.885
+     ],
+     "fatal_share_employee_pct": 1.165,
+     "pct_of_fatal": 1.58,
+     "pct_of_nonfatal": 0.19,
+     "mismatch_pp": 1.39
+    },
+    {
+     "section": "I",
+     "section_name": "Accommodation and food service activities",
+     "fatal_employees_used": 15,
+     "fatal_employees": 15,
+     "fatal_self_employed": 3,
+     "nonfatal_employees": 47305,
+     "fatal_share_pct": 0.032,
+     "fatal_share_ci95": [
+      0.019,
+      0.052
+     ],
+     "fatal_share_employee_pct": 0.032,
+     "pct_of_fatal": 1.48,
+     "pct_of_nonfatal": 6.56,
+     "mismatch_pp": -5.08
+    },
+    {
+     "section": "Q",
+     "section_name": "Human health and social work activities",
+     "fatal_employees_used": 13,
+     "fatal_employees": 13,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 132029,
+     "fatal_share_pct": 0.01,
+     "fatal_share_ci95": [
+      0.006,
+      0.017
+     ],
+     "fatal_share_employee_pct": 0.01,
+     "pct_of_fatal": 1.28,
+     "pct_of_nonfatal": 18.32,
+     "mismatch_pp": -17.04
+    },
+    {
+     "section": "D",
+     "section_name": "Electricity, gas, steam and air conditioning supply",
+     "fatal_employees_used": 10,
+     "fatal_employees": 10,
+     "fatal_self_employed": 1,
+     "nonfatal_employees": 3135,
+     "fatal_share_pct": 0.318,
+     "fatal_share_ci95": [
+      0.173,
+      0.584
+     ],
+     "fatal_share_employee_pct": 0.318,
+     "pct_of_fatal": 0.99,
+     "pct_of_nonfatal": 0.44,
+     "mismatch_pp": 0.55
+    },
+    {
+     "section": "P",
+     "section_name": "Education",
+     "fatal_employees_used": 7,
+     "fatal_employees": 7,
+     "fatal_self_employed": 1,
+     "nonfatal_employees": 48013,
+     "fatal_share_pct": 0.015,
+     "fatal_share_ci95": [
+      0.007,
+      0.03
+     ],
+     "fatal_share_employee_pct": 0.015,
+     "pct_of_fatal": 0.69,
+     "pct_of_nonfatal": 6.66,
+     "mismatch_pp": -5.97
+    }
+   ]
+  },
+  "bmi_mechanism": {
+   "n_units": 16,
+   "bmi_pp": 62.48,
+   "sum_share_fatal_pct": 99.99,
+   "sum_share_nonfatal_pct": 100.01,
+   "top_positive": [
+    {
+     "unit": "Struck by moving vehicle",
+     "diff_pp": 17.91
+    },
+    {
+     "unit": "Falls from a height",
+     "diff_pp": 13.67
+    },
+    {
+     "unit": "Trapped by something collapsing/overturning",
+     "diff_pp": 10.67
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Slips, trips or falls on same level",
+     "diff_pp": -27.79
+    },
+    {
+     "unit": "Injured while handling, lifting or carrying",
+     "diff_pp": -19.06
+    },
+    {
+     "unit": "Other kind of accident",
+     "diff_pp": -7.43
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": 0.04
+  },
+  "bmi_industry": {
+   "n_units": 14,
+   "bmi_pp": 37.8,
+   "sum_share_fatal_pct": 100.01,
+   "sum_share_nonfatal_pct": 100.01,
+   "top_positive": [
+    {
+     "unit": "F",
+     "diff_pp": 18.86
+    },
+    {
+     "unit": "A",
+     "diff_pp": 8.95
+    },
+    {
+     "unit": "E",
+     "diff_pp": 3.86
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Q",
+     "diff_pp": -17.04
+    },
+    {
+     "unit": "P",
+     "diff_pp": -5.97
+    },
+    {
+     "unit": "I",
+     "diff_pp": -5.08
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": 0.246
+  },
+  "mechanism_share_delta_vs_main": [
+   {
+    "kind": "Acts of violence",
+    "fatal_share_workers": 0.024,
+    "fatal_share_employees": 0.024,
+    "delta_pp": 0.0
+   },
+   {
+    "kind": "Contact with electricity or electrical discharge",
+    "fatal_share_workers": 2.692,
+    "fatal_share_employees": 1.614,
+    "delta_pp": -1.078
+   },
+   {
+    "kind": "Contact with moving machinery",
+    "fatal_share_workers": 0.466,
+    "fatal_share_employees": 0.36,
+    "delta_pp": -0.106
+   },
+   {
+    "kind": "Drowning or asphyxiation",
+    "fatal_share_workers": 29.496,
+    "fatal_share_employees": 21.6,
+    "delta_pp": -7.896
+   },
+   {
+    "kind": "Exposure to an explosion",
+    "fatal_share_workers": 5.976,
+    "fatal_share_employees": 5.6,
+    "delta_pp": -0.376
+   },
+   {
+    "kind": "Exposure to fire",
+    "fatal_share_workers": 0.88,
+    "fatal_share_employees": 0.647,
+    "delta_pp": -0.233
+   },
+   {
+    "kind": "Exposure to, or contact with, a harmful substance",
+    "fatal_share_workers": 0.167,
+    "fatal_share_employees": 0.142,
+    "delta_pp": -0.025
+   },
+   {
+    "kind": "Falls from a height",
+    "fatal_share_workers": 0.703,
+    "fatal_share_employees": 0.383,
+    "delta_pp": -0.32
+   },
+   {
+    "kind": "Injured by an animal",
+    "fatal_share_workers": 0.685,
+    "fatal_share_employees": 0.165,
+    "delta_pp": -0.52
+   },
+   {
+    "kind": "Injured while handling, lifting or carrying",
+    "fatal_share_workers": 0.005,
+    "fatal_share_employees": 0.005,
+    "delta_pp": 0.0
+   },
+   {
+    "kind": "Other kind of accident",
+    "fatal_share_workers": 0.061,
+    "fatal_share_employees": 0.053,
+    "delta_pp": -0.008
+   },
+   {
+    "kind": "Slips, trips or falls on same level",
+    "fatal_share_workers": 0.01,
+    "fatal_share_employees": 0.009,
+    "delta_pp": -0.001
+   },
+   {
+    "kind": "Strike against something fixed or stationary",
+    "fatal_share_workers": 0.108,
+    "fatal_share_employees": 0.077,
+    "delta_pp": -0.031
+   },
+   {
+    "kind": "Struck by moving vehicle",
+    "fatal_share_workers": 1.68,
+    "fatal_share_employees": 1.274,
+    "delta_pp": -0.406
+   },
+   {
+    "kind": "Struck by moving, including flying/falling, object",
+    "fatal_share_workers": 0.29,
+    "fatal_share_employees": 0.209,
+    "delta_pp": -0.081
+   },
+   {
+    "kind": "Trapped by something collapsing/overturning",
+    "fatal_share_workers": 5.614,
+    "fatal_share_employees": 4.147,
+    "delta_pp": -1.467
+   }
+  ],
+  "industry_share_delta_vs_main": [
+   {
+    "section": "A",
+    "fatal_share_workers": 3.275,
+    "fatal_share_employees": 1.18,
+    "delta_pp": -2.095
+   },
+   {
+    "section": "B",
+    "fatal_share_workers": 1.237,
+    "fatal_share_employees": 1.165,
+    "delta_pp": -0.072
+   },
+   {
+    "section": "C",
+    "fatal_share_workers": 0.162,
+    "fatal_share_employees": 0.145,
+    "delta_pp": -0.017
+   },
+   {
+    "section": "D",
+    "fatal_share_workers": 0.35,
+    "fatal_share_employees": 0.318,
+    "delta_pp": -0.032
+   },
+   {
+    "section": "E",
+    "fatal_share_workers": 0.346,
+    "fatal_share_employees": 0.319,
+    "delta_pp": -0.027
+   },
+   {
+    "section": "F",
+    "fatal_share_workers": 0.876,
+    "fatal_share_employees": 0.537,
+    "delta_pp": -0.339
+   },
+   {
+    "section": "G",
+    "fatal_share_workers": 0.118,
+    "fatal_share_employees": 0.094,
+    "delta_pp": -0.024
+   },
+   {
+    "section": "H",
+    "fatal_share_workers": 0.166,
+    "fatal_share_employees": 0.15,
+    "delta_pp": -0.016
+   },
+   {
+    "section": "I",
+    "fatal_share_workers": 0.038,
+    "fatal_share_employees": 0.032,
+    "delta_pp": -0.006
+   },
+   {
+    "section": "J-N",
+    "fatal_share_workers": 0.398,
+    "fatal_share_employees": 0.235,
+    "delta_pp": -0.163
+   },
+   {
+    "section": "O",
+    "fatal_share_workers": 0.061,
+    "fatal_share_employees": 0.061,
+    "delta_pp": 0.0
+   },
+   {
+    "section": "P",
+    "fatal_share_workers": 0.017,
+    "fatal_share_employees": 0.015,
+    "delta_pp": -0.002
+   },
+   {
+    "section": "Q",
+    "fatal_share_workers": 0.01,
+    "fatal_share_employees": 0.01,
+    "delta_pp": 0.0
+   },
+   {
+    "section": "R-U",
+    "fatal_share_workers": 0.096,
+    "fatal_share_employees": 0.068,
+    "delta_pp": -0.028
+   }
+  ],
+  "max_abs_mechanism_share_delta_pp": 7.896,
+  "max_abs_industry_share_delta_pp": 2.095
+ },
+ "include_2025_26p_sensitivity": {
+  "years": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25",
+   "2025/26"
+  ],
+  "fatal_workers_incl_AU": 1623,
+  "fatal_missing_industry_z": 1,
+  "fatal_workers_14_sections": 1622,
+  "nonfatal_employees": 778916,
+  "fatal_share_pct": 0.208,
+  "fatal_share_ci95": [
+   0.198,
+   0.218
+  ],
+  "pooled_mechanism": {
+   "years": [
+    "2014/15",
+    "2015/16",
+    "2016/17",
+    "2017/18",
+    "2018/19",
+    "2019/20",
+    "2020/21",
+    "2021/22",
+    "2022/23",
+    "2023/24",
+    "2024/25",
+    "2025/26"
+   ],
+   "totals": {
+    "fatal_used": 1623,
+    "fatal_workers_total": 1101,
+    "fatal_employees": 1101,
+    "nonfatal_employees": 778916,
+    "fatal_self_employed": 522,
+    "fatal_workers": 1623,
+    "fatal_share_pct": 0.208,
+    "fatal_share_ci95": [
+     0.198,
+     0.218
+    ],
+    "fatal_share_employee_pct": 0.141,
+    "one_death_per_reported_injuries": 480.9
+   },
+   "rows": [
+    {
+     "kind": "Falls from a height",
+     "fatal_workers": 435,
+     "fatal_workers_total": null,
+     "fatal_employees": 239,
+     "fatal_self_employed": 196,
+     "nonfatal_employees": 61641,
+     "fatal_share_pct": 0.701,
+     "fatal_share_ci95": [
+      0.638,
+      0.769
+     ],
+     "fatal_share_employee_pct": 0.386,
+     "pct_of_fatal": 26.8,
+     "pct_of_nonfatal": 7.91,
+     "mismatch_pp": 18.89,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Struck by moving vehicle",
+     "fatal_workers": 294,
+     "fatal_workers_total": null,
+     "fatal_employees": 222,
+     "fatal_self_employed": 72,
+     "nonfatal_employees": 16985,
+     "fatal_share_pct": 1.701,
+     "fatal_share_ci95": [
+      1.519,
+      1.905
+     ],
+     "fatal_share_employee_pct": 1.29,
+     "pct_of_fatal": 18.11,
+     "pct_of_nonfatal": 2.18,
+     "mismatch_pp": 15.93,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Struck by moving, including flying/falling, object",
+     "fatal_workers": 236,
+     "fatal_workers_total": null,
+     "fatal_employees": 171,
+     "fatal_self_employed": 65,
+     "nonfatal_employees": 80157,
+     "fatal_share_pct": 0.294,
+     "fatal_share_ci95": [
+      0.258,
+      0.333
+     ],
+     "fatal_share_employee_pct": 0.213,
+     "pct_of_fatal": 14.54,
+     "pct_of_nonfatal": 10.29,
+     "mismatch_pp": 4.25,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Trapped by something collapsing/overturning",
+     "fatal_workers": 172,
+     "fatal_workers_total": null,
+     "fatal_employees": 127,
+     "fatal_self_employed": 45,
+     "nonfatal_employees": 2774,
+     "fatal_share_pct": 5.838,
+     "fatal_share_ci95": [
+      5.048,
+      6.744
+     ],
+     "fatal_share_employee_pct": 4.378,
+     "pct_of_fatal": 10.6,
+     "pct_of_nonfatal": 0.36,
+     "mismatch_pp": 10.24,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Contact with moving machinery",
+     "fatal_workers": 133,
+     "fatal_workers_total": null,
+     "fatal_employees": 103,
+     "fatal_self_employed": 30,
+     "nonfatal_employees": 28387,
+     "fatal_share_pct": 0.466,
+     "fatal_share_ci95": [
+      0.394,
+      0.552
+     ],
+     "fatal_share_employee_pct": 0.362,
+     "pct_of_fatal": 8.19,
+     "pct_of_nonfatal": 3.64,
+     "mismatch_pp": 4.55,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Contact with electricity or electrical discharge",
+     "fatal_workers": 64,
+     "fatal_workers_total": null,
+     "fatal_employees": 37,
+     "fatal_self_employed": 27,
+     "nonfatal_employees": 2290,
+     "fatal_share_pct": 2.719,
+     "fatal_share_ci95": [
+      2.135,
+      3.457
+     ],
+     "fatal_share_employee_pct": 1.59,
+     "pct_of_fatal": 3.94,
+     "pct_of_nonfatal": 0.29,
+     "mismatch_pp": 3.65,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Other kind of accident",
+     "fatal_workers": 55,
+     "fatal_workers_total": null,
+     "fatal_employees": 45,
+     "fatal_self_employed": 10,
+     "nonfatal_employees": 92239,
+     "fatal_share_pct": 0.06,
+     "fatal_share_ci95": [
+      0.046,
+      0.078
+     ],
+     "fatal_share_employee_pct": 0.049,
+     "pct_of_fatal": 3.39,
+     "pct_of_nonfatal": 11.84,
+     "mismatch_pp": -8.45,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Injured by an animal",
+     "fatal_workers": 52,
+     "fatal_workers_total": null,
+     "fatal_employees": 12,
+     "fatal_self_employed": 40,
+     "nonfatal_employees": 7942,
+     "fatal_share_pct": 0.65,
+     "fatal_share_ci95": [
+      0.496,
+      0.852
+     ],
+     "fatal_share_employee_pct": 0.151,
+     "pct_of_fatal": 3.2,
+     "pct_of_nonfatal": 1.02,
+     "mismatch_pp": 2.18,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Drowning or asphyxiation",
+     "fatal_workers": 43,
+     "fatal_workers_total": null,
+     "fatal_employees": 27,
+     "fatal_self_employed": 16,
+     "nonfatal_employees": 104,
+     "fatal_share_pct": 29.252,
+     "fatal_share_ci95": [
+      22.501,
+      37.059
+     ],
+     "fatal_share_employee_pct": 20.611,
+     "pct_of_fatal": 2.65,
+     "pct_of_nonfatal": 0.01,
+     "mismatch_pp": 2.64,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Exposure to an explosion",
+     "fatal_workers": 31,
+     "fatal_workers_total": null,
+     "fatal_employees": 28,
+     "fatal_self_employed": 3,
+     "nonfatal_employees": 506,
+     "fatal_share_pct": 5.773,
+     "fatal_share_ci95": [
+      4.096,
+      8.077
+     ],
+     "fatal_share_employee_pct": 5.243,
+     "pct_of_fatal": 1.91,
+     "pct_of_nonfatal": 0.06,
+     "mismatch_pp": 1.85,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Strike against something fixed or stationary",
+     "fatal_workers": 29,
+     "fatal_workers_total": null,
+     "fatal_employees": 20,
+     "fatal_self_employed": 9,
+     "nonfatal_employees": 28138,
+     "fatal_share_pct": 0.103,
+     "fatal_share_ci95": [
+      0.072,
+      0.148
+     ],
+     "fatal_share_employee_pct": 0.071,
+     "pct_of_fatal": 1.79,
+     "pct_of_nonfatal": 3.61,
+     "mismatch_pp": -1.82,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Slips, trips or falls on same level",
+     "fatal_workers": 26,
+     "fatal_workers_total": null,
+     "fatal_employees": 24,
+     "fatal_self_employed": 2,
+     "nonfatal_employees": 231250,
+     "fatal_share_pct": 0.011,
+     "fatal_share_ci95": [
+      0.008,
+      0.016
+     ],
+     "fatal_share_employee_pct": 0.01,
+     "pct_of_fatal": 1.6,
+     "pct_of_nonfatal": 29.69,
+     "mismatch_pp": -28.09,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Acts of violence",
+     "fatal_workers": 16,
+     "fatal_workers_total": null,
+     "fatal_employees": 16,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 63677,
+     "fatal_share_pct": 0.025,
+     "fatal_share_ci95": [
+      0.015,
+      0.041
+     ],
+     "fatal_share_employee_pct": 0.025,
+     "pct_of_fatal": 0.99,
+     "pct_of_nonfatal": 8.18,
+     "mismatch_pp": -7.19,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Exposure to fire",
+     "fatal_workers": 15,
+     "fatal_workers_total": null,
+     "fatal_employees": 11,
+     "fatal_self_employed": 4,
+     "nonfatal_employees": 1829,
+     "fatal_share_pct": 0.813,
+     "fatal_share_ci95": [
+      0.494,
+      1.338
+     ],
+     "fatal_share_employee_pct": 0.598,
+     "pct_of_fatal": 0.92,
+     "pct_of_nonfatal": 0.23,
+     "mismatch_pp": 0.69,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Exposure to, or contact with, a harmful substance",
+     "fatal_workers": 15,
+     "fatal_workers_total": null,
+     "fatal_employees": 12,
+     "fatal_self_employed": 3,
+     "nonfatal_employees": 8362,
+     "fatal_share_pct": 0.179,
+     "fatal_share_ci95": [
+      0.109,
+      0.295
+     ],
+     "fatal_share_employee_pct": 0.143,
+     "pct_of_fatal": 0.92,
+     "pct_of_nonfatal": 1.07,
+     "mismatch_pp": -0.15,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Injured while handling, lifting or carrying",
+     "fatal_workers": 7,
+     "fatal_workers_total": null,
+     "fatal_employees": 7,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 152635,
+     "fatal_share_pct": 0.005,
+     "fatal_share_ci95": [
+      0.002,
+      0.009
+     ],
+     "fatal_share_employee_pct": 0.005,
+     "pct_of_fatal": 0.43,
+     "pct_of_nonfatal": 19.6,
+     "mismatch_pp": -19.17,
+     "small_count_fatal_lt20": true
+    }
+   ]
+  },
+  "pooled_industry": {
+   "years": [
+    "2014/15",
+    "2015/16",
+    "2016/17",
+    "2017/18",
+    "2018/19",
+    "2019/20",
+    "2020/21",
+    "2021/22",
+    "2022/23",
+    "2023/24",
+    "2024/25",
+    "2025/26"
+   ],
+   "totals": {
+    "fatal_used": 1622,
+    "fatal_employees": 1101,
+    "fatal_self_employed": 521,
+    "nonfatal_employees": 778916,
+    "fatal_share_pct": 0.208,
+    "fatal_share_ci95": [
+     0.198,
+     0.218
+    ]
+   },
+   "rows": [
+    {
+     "section": "F",
+     "section_name": "Construction",
+     "fatal_workers": 449,
+     "fatal_employees": 273,
+     "fatal_self_employed": 176,
+     "nonfatal_employees": 51644,
+     "fatal_share_pct": 0.862,
+     "fatal_share_ci95": [
+      0.786,
+      0.945
+     ],
+     "fatal_share_employee_pct": 0.526,
+     "pct_of_fatal": 27.68,
+     "pct_of_nonfatal": 6.63,
+     "mismatch_pp": 21.05
+    },
+    {
+     "section": "A",
+     "section_name": "Agriculture, forestry and fishing",
+     "fatal_workers": 314,
+     "fatal_employees": 110,
+     "fatal_self_employed": 204,
+     "nonfatal_employees": 9328,
+     "fatal_share_pct": 3.257,
+     "fatal_share_ci95": [
+      2.92,
+      3.63
+     ],
+     "fatal_share_employee_pct": 1.166,
+     "pct_of_fatal": 19.36,
+     "pct_of_nonfatal": 1.2,
+     "mismatch_pp": 18.16
+    },
+    {
+     "section": "C",
+     "section_name": "Manufacturing",
+     "fatal_workers": 219,
+     "fatal_employees": 197,
+     "fatal_self_employed": 22,
+     "nonfatal_employees": 133220,
+     "fatal_share_pct": 0.164,
+     "fatal_share_ci95": [
+      0.144,
+      0.187
+     ],
+     "fatal_share_employee_pct": 0.148,
+     "pct_of_fatal": 13.5,
+     "pct_of_nonfatal": 17.1,
+     "mismatch_pp": -3.6
+    },
+    {
+     "section": "H",
+     "section_name": "Transportation and storage",
+     "fatal_workers": 170,
+     "fatal_employees": 154,
+     "fatal_self_employed": 16,
+     "nonfatal_employees": 100729,
+     "fatal_share_pct": 0.168,
+     "fatal_share_ci95": [
+      0.145,
+      0.196
+     ],
+     "fatal_share_employee_pct": 0.153,
+     "pct_of_fatal": 10.48,
+     "pct_of_nonfatal": 12.93,
+     "mismatch_pp": -2.45
+    },
+    {
+     "section": "J-N",
+     "section_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+     "fatal_workers": 134,
+     "fatal_employees": 78,
+     "fatal_self_employed": 56,
+     "nonfatal_employees": 33005,
+     "fatal_share_pct": 0.404,
+     "fatal_share_ci95": [
+      0.342,
+      0.479
+     ],
+     "fatal_share_employee_pct": 0.236,
+     "pct_of_fatal": 8.26,
+     "pct_of_nonfatal": 4.24,
+     "mismatch_pp": 4.02
+    },
+    {
+     "section": "G",
+     "section_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+     "fatal_workers": 110,
+     "fatal_employees": 89,
+     "fatal_self_employed": 21,
+     "nonfatal_employees": 93488,
+     "fatal_share_pct": 0.118,
+     "fatal_share_ci95": [
+      0.098,
+      0.142
+     ],
+     "fatal_share_employee_pct": 0.095,
+     "pct_of_fatal": 6.78,
+     "pct_of_nonfatal": 12.0,
+     "mismatch_pp": -5.22
+    },
+    {
+     "section": "E",
+     "section_name": "Water supply; sewerage, waste management and remediation activities",
+     "fatal_workers": 82,
+     "fatal_employees": 76,
+     "fatal_self_employed": 6,
+     "nonfatal_employees": 23712,
+     "fatal_share_pct": 0.345,
+     "fatal_share_ci95": [
+      0.278,
+      0.428
+     ],
+     "fatal_share_employee_pct": 0.319,
+     "pct_of_fatal": 5.06,
+     "pct_of_nonfatal": 3.04,
+     "mismatch_pp": 2.02
+    },
+    {
+     "section": "R-U",
+     "section_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",
+     "fatal_workers": 37,
+     "fatal_employees": 24,
+     "fatal_self_employed": 13,
+     "nonfatal_employees": 34910,
+     "fatal_share_pct": 0.106,
+     "fatal_share_ci95": [
+      0.077,
+      0.146
+     ],
+     "fatal_share_employee_pct": 0.069,
+     "pct_of_fatal": 2.28,
+     "pct_of_nonfatal": 4.48,
+     "mismatch_pp": -2.2
+    },
+    {
+     "section": "O",
+     "section_name": "Public administration and defence; compulsory social security",
+     "fatal_workers": 30,
+     "fatal_employees": 30,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 46466,
+     "fatal_share_pct": 0.065,
+     "fatal_share_ci95": [
+      0.045,
+      0.092
+     ],
+     "fatal_share_employee_pct": 0.065,
+     "pct_of_fatal": 1.85,
+     "pct_of_nonfatal": 5.97,
+     "mismatch_pp": -4.12
+    },
+    {
+     "section": "I",
+     "section_name": "Accommodation and food service activities",
+     "fatal_workers": 22,
+     "fatal_employees": 18,
+     "fatal_self_employed": 4,
+     "nonfatal_employees": 51124,
+     "fatal_share_pct": 0.043,
+     "fatal_share_ci95": [
+      0.028,
+      0.065
+     ],
+     "fatal_share_employee_pct": 0.035,
+     "pct_of_fatal": 1.36,
+     "pct_of_nonfatal": 6.56,
+     "mismatch_pp": -5.2
+    },
+    {
+     "section": "B",
+     "section_name": "Mining and quarrying",
+     "fatal_workers": 19,
+     "fatal_employees": 18,
+     "fatal_self_employed": 1,
+     "nonfatal_employees": 1456,
+     "fatal_share_pct": 1.288,
+     "fatal_share_ci95": [
+      0.826,
+      2.003
+     ],
+     "fatal_share_employee_pct": 1.221,
+     "pct_of_fatal": 1.17,
+     "pct_of_nonfatal": 0.19,
+     "mismatch_pp": 0.98
+    },
+    {
+     "section": "Q",
+     "section_name": "Human health and social work activities",
+     "fatal_workers": 13,
+     "fatal_employees": 13,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 143728,
+     "fatal_share_pct": 0.009,
+     "fatal_share_ci95": [
+      0.005,
+      0.015
+     ],
+     "fatal_share_employee_pct": 0.009,
+     "pct_of_fatal": 0.8,
+     "pct_of_nonfatal": 18.45,
+     "mismatch_pp": -17.65
+    },
+    {
+     "section": "D",
+     "section_name": "Electricity, gas, steam and air conditioning supply",
+     "fatal_workers": 12,
+     "fatal_employees": 11,
+     "fatal_self_employed": 1,
+     "nonfatal_employees": 3352,
+     "fatal_share_pct": 0.357,
+     "fatal_share_ci95": [
+      0.204,
+      0.623
+     ],
+     "fatal_share_employee_pct": 0.327,
+     "pct_of_fatal": 0.74,
+     "pct_of_nonfatal": 0.43,
+     "mismatch_pp": 0.31
+    },
+    {
+     "section": "P",
+     "section_name": "Education",
+     "fatal_workers": 11,
+     "fatal_employees": 10,
+     "fatal_self_employed": 1,
+     "nonfatal_employees": 52754,
+     "fatal_share_pct": 0.021,
+     "fatal_share_ci95": [
+      0.012,
+      0.037
+     ],
+     "fatal_share_employee_pct": 0.019,
+     "pct_of_fatal": 0.68,
+     "pct_of_nonfatal": 6.77,
+     "mismatch_pp": -6.09
+    }
+   ]
+  },
+  "bmi_mechanism": {
+   "n_units": 16,
+   "bmi_pp": 64.87,
+   "sum_share_fatal_pct": 99.98,
+   "sum_share_nonfatal_pct": 99.98,
+   "top_positive": [
+    {
+     "unit": "Falls from a height",
+     "diff_pp": 18.89
+    },
+    {
+     "unit": "Struck by moving vehicle",
+     "diff_pp": 15.93
+    },
+    {
+     "unit": "Trapped by something collapsing/overturning",
+     "diff_pp": 10.24
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Slips, trips or falls on same level",
+     "diff_pp": -28.09
+    },
+    {
+     "unit": "Injured while handling, lifting or carrying",
+     "diff_pp": -19.17
+    },
+    {
+     "unit": "Other kind of accident",
+     "diff_pp": -8.45
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": -0.032
+  },
+  "bmi_industry": {
+   "n_units": 14,
+   "bmi_pp": 46.53,
+   "sum_share_fatal_pct": 100.0,
+   "sum_share_nonfatal_pct": 99.99,
+   "top_positive": [
+    {
+     "unit": "F",
+     "diff_pp": 21.05
+    },
+    {
+     "unit": "A",
+     "diff_pp": 18.16
+    },
+    {
+     "unit": "J-N",
+     "diff_pp": 4.02
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Q",
+     "diff_pp": -17.65
+    },
+    {
+     "unit": "P",
+     "diff_pp": -6.09
+    },
+    {
+     "unit": "G",
+     "diff_pp": -5.22
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": 0.134
+  },
+  "mechanism_pct_of_fatal_delta_vs_main": [
+   {
+    "kind": "Acts of violence",
+    "pct_of_fatal_main": 0.94,
+    "pct_of_fatal_incl": 0.99,
+    "delta_pp": 0.05
+   },
+   {
+    "kind": "Contact with electricity or electrical discharge",
+    "pct_of_fatal_main": 3.94,
+    "pct_of_fatal_incl": 3.94,
+    "delta_pp": 0.0
+   },
+   {
+    "kind": "Contact with moving machinery",
+    "pct_of_fatal_main": 8.22,
+    "pct_of_fatal_incl": 8.19,
+    "delta_pp": -0.03
+   },
+   {
+    "kind": "Drowning or asphyxiation",
+    "pct_of_fatal_main": 2.74,
+    "pct_of_fatal_incl": 2.65,
+    "delta_pp": -0.09
+   },
+   {
+    "kind": "Exposure to an explosion",
+    "pct_of_fatal_main": 2.0,
+    "pct_of_fatal_incl": 1.91,
+    "delta_pp": -0.09
+   },
+   {
+    "kind": "Exposure to fire",
+    "pct_of_fatal_main": 1.0,
+    "pct_of_fatal_incl": 0.92,
+    "delta_pp": -0.08
+   },
+   {
+    "kind": "Exposure to, or contact with, a harmful substance",
+    "pct_of_fatal_main": 0.87,
+    "pct_of_fatal_incl": 0.92,
+    "delta_pp": 0.05
+   },
+   {
+    "kind": "Falls from a height",
+    "pct_of_fatal_main": 26.99,
+    "pct_of_fatal_incl": 26.8,
+    "delta_pp": -0.19
+   },
+   {
+    "kind": "Injured by an animal",
+    "pct_of_fatal_main": 3.34,
+    "pct_of_fatal_incl": 3.2,
+    "delta_pp": -0.14
+   },
+   {
+    "kind": "Injured while handling, lifting or carrying",
+    "pct_of_fatal_main": 0.47,
+    "pct_of_fatal_incl": 0.43,
+    "delta_pp": -0.04
+   },
+   {
+    "kind": "Other kind of accident",
+    "pct_of_fatal_main": 3.47,
+    "pct_of_fatal_incl": 3.39,
+    "delta_pp": -0.08
+   },
+   {
+    "kind": "Slips, trips or falls on same level",
+    "pct_of_fatal_main": 1.47,
+    "pct_of_fatal_incl": 1.6,
+    "delta_pp": 0.13
+   },
+   {
+    "kind": "Strike against something fixed or stationary",
+    "pct_of_fatal_main": 1.87,
+    "pct_of_fatal_incl": 1.79,
+    "delta_pp": -0.08
+   },
+   {
+    "kind": "Struck by moving vehicle",
+    "pct_of_fatal_main": 18.04,
+    "pct_of_fatal_incl": 18.11,
+    "delta_pp": 0.07
+   },
+   {
+    "kind": "Struck by moving, including flying/falling, object",
+    "pct_of_fatal_main": 14.36,
+    "pct_of_fatal_incl": 14.54,
+    "delta_pp": 0.18
+   },
+   {
+    "kind": "Trapped by something collapsing/overturning",
+    "pct_of_fatal_main": 10.29,
+    "pct_of_fatal_incl": 10.6,
+    "delta_pp": 0.31
+   }
+  ],
+  "industry_pct_of_fatal_delta_vs_main": [
+   {
+    "section": "A",
+    "pct_of_fatal_main": 19.51,
+    "pct_of_fatal_incl": 19.36,
+    "delta_pp": -0.15
+   },
+   {
+    "section": "B",
+    "pct_of_fatal_main": 1.14,
+    "pct_of_fatal_incl": 1.17,
+    "delta_pp": 0.03
+   },
+   {
+    "section": "C",
+    "pct_of_fatal_main": 13.43,
+    "pct_of_fatal_incl": 13.5,
+    "delta_pp": 0.07
+   },
+   {
+    "section": "D",
+    "pct_of_fatal_main": 0.73,
+    "pct_of_fatal_incl": 0.74,
+    "delta_pp": 0.01
+   },
+   {
+    "section": "E",
+    "pct_of_fatal_main": 5.08,
+    "pct_of_fatal_incl": 5.06,
+    "delta_pp": -0.02
+   },
+   {
+    "section": "F",
+    "pct_of_fatal_main": 28.32,
+    "pct_of_fatal_incl": 27.68,
+    "delta_pp": -0.64
+   },
+   {
+    "section": "G",
+    "pct_of_fatal_main": 6.88,
+    "pct_of_fatal_incl": 6.78,
+    "delta_pp": -0.1
+   },
+   {
+    "section": "H",
+    "pct_of_fatal_main": 10.35,
+    "pct_of_fatal_incl": 10.48,
+    "delta_pp": 0.13
+   },
+   {
+    "section": "I",
+    "pct_of_fatal_main": 1.2,
+    "pct_of_fatal_incl": 1.36,
+    "delta_pp": 0.16
+   },
+   {
+    "section": "J-N",
+    "pct_of_fatal_main": 8.15,
+    "pct_of_fatal_incl": 8.26,
+    "delta_pp": 0.11
+   },
+   {
+    "section": "O",
+    "pct_of_fatal_main": 1.74,
+    "pct_of_fatal_incl": 1.85,
+    "delta_pp": 0.11
+   },
+   {
+    "section": "P",
+    "pct_of_fatal_main": 0.53,
+    "pct_of_fatal_incl": 0.68,
+    "delta_pp": 0.15
+   },
+   {
+    "section": "Q",
+    "pct_of_fatal_main": 0.87,
+    "pct_of_fatal_incl": 0.8,
+    "delta_pp": -0.07
+   },
+   {
+    "section": "R-U",
+    "pct_of_fatal_main": 2.07,
+    "pct_of_fatal_incl": 2.28,
+    "delta_pp": 0.21
+   }
+  ],
+  "max_abs_mechanism_share_delta_pp": 0.31,
+  "max_abs_industry_share_delta_pp": 0.64
+ },
+ "exclude_pandemic_sensitivity": {
+  "years": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "fatal_workers": 1229,
+  "nonfatal_employees": 606908,
+  "fatal_share_pct": 0.202,
+  "fatal_share_ci95": [
+   0.191,
+   0.214
+  ],
+  "pooled_mechanism": {
+   "years": [
+    "2014/15",
+    "2015/16",
+    "2016/17",
+    "2017/18",
+    "2018/19",
+    "2019/20",
+    "2022/23",
+    "2023/24",
+    "2024/25"
+   ],
+   "totals": {
+    "fatal_used": 1229,
+    "fatal_workers_total": 843,
+    "fatal_employees": 843,
+    "nonfatal_employees": 606908,
+    "fatal_self_employed": 386,
+    "fatal_workers": 1229,
+    "fatal_share_pct": 0.202,
+    "fatal_share_ci95": [
+     0.191,
+     0.214
+    ],
+    "fatal_share_employee_pct": 0.139,
+    "one_death_per_reported_injuries": 494.8
+   },
+   "rows": [
+    {
+     "kind": "Falls from a height",
+     "fatal_workers": 341,
+     "fatal_workers_total": null,
+     "fatal_employees": 182,
+     "fatal_self_employed": 159,
+     "nonfatal_employees": 47745,
+     "fatal_share_pct": 0.709,
+     "fatal_share_ci95": [
+      0.638,
+      0.788
+     ],
+     "fatal_share_employee_pct": 0.38,
+     "pct_of_fatal": 27.75,
+     "pct_of_nonfatal": 7.87,
+     "mismatch_pp": 19.88,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Struck by moving vehicle",
+     "fatal_workers": 221,
+     "fatal_workers_total": null,
+     "fatal_employees": 175,
+     "fatal_self_employed": 46,
+     "nonfatal_employees": 13286,
+     "fatal_share_pct": 1.636,
+     "fatal_share_ci95": [
+      1.436,
+      1.864
+     ],
+     "fatal_share_employee_pct": 1.3,
+     "pct_of_fatal": 17.98,
+     "pct_of_nonfatal": 2.19,
+     "mismatch_pp": 15.79,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Struck by moving, including flying/falling, object",
+     "fatal_workers": 179,
+     "fatal_workers_total": null,
+     "fatal_employees": 130,
+     "fatal_self_employed": 49,
+     "nonfatal_employees": 62184,
+     "fatal_share_pct": 0.287,
+     "fatal_share_ci95": [
+      0.248,
+      0.332
+     ],
+     "fatal_share_employee_pct": 0.209,
+     "pct_of_fatal": 14.56,
+     "pct_of_nonfatal": 10.25,
+     "mismatch_pp": 4.31,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Trapped by something collapsing/overturning",
+     "fatal_workers": 126,
+     "fatal_workers_total": null,
+     "fatal_employees": 90,
+     "fatal_self_employed": 36,
+     "nonfatal_employees": 2217,
+     "fatal_share_pct": 5.378,
+     "fatal_share_ci95": [
+      4.535,
+      6.366
+     ],
+     "fatal_share_employee_pct": 3.901,
+     "pct_of_fatal": 10.25,
+     "pct_of_nonfatal": 0.37,
+     "mismatch_pp": 9.88,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Contact with moving machinery",
+     "fatal_workers": 93,
+     "fatal_workers_total": null,
+     "fatal_employees": 75,
+     "fatal_self_employed": 18,
+     "nonfatal_employees": 22080,
+     "fatal_share_pct": 0.419,
+     "fatal_share_ci95": [
+      0.343,
+      0.514
+     ],
+     "fatal_share_employee_pct": 0.339,
+     "pct_of_fatal": 7.57,
+     "pct_of_nonfatal": 3.64,
+     "mismatch_pp": 3.93,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Other kind of accident",
+     "fatal_workers": 48,
+     "fatal_workers_total": null,
+     "fatal_employees": 41,
+     "fatal_self_employed": 7,
+     "nonfatal_employees": 73080,
+     "fatal_share_pct": 0.066,
+     "fatal_share_ci95": [
+      0.05,
+      0.087
+     ],
+     "fatal_share_employee_pct": 0.056,
+     "pct_of_fatal": 3.91,
+     "pct_of_nonfatal": 12.04,
+     "mismatch_pp": -8.13,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Injured by an animal",
+     "fatal_workers": 42,
+     "fatal_workers_total": null,
+     "fatal_employees": 11,
+     "fatal_self_employed": 31,
+     "nonfatal_employees": 6028,
+     "fatal_share_pct": 0.692,
+     "fatal_share_ci95": [
+      0.512,
+      0.934
+     ],
+     "fatal_share_employee_pct": 0.182,
+     "pct_of_fatal": 3.42,
+     "pct_of_nonfatal": 0.99,
+     "mismatch_pp": 2.43,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Contact with electricity or electrical discharge",
+     "fatal_workers": 40,
+     "fatal_workers_total": null,
+     "fatal_employees": 24,
+     "fatal_self_employed": 16,
+     "nonfatal_employees": 1881,
+     "fatal_share_pct": 2.082,
+     "fatal_share_ci95": [
+      1.533,
+      2.823
+     ],
+     "fatal_share_employee_pct": 1.26,
+     "pct_of_fatal": 3.25,
+     "pct_of_nonfatal": 0.31,
+     "mismatch_pp": 2.94,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Drowning or asphyxiation",
+     "fatal_workers": 34,
+     "fatal_workers_total": null,
+     "fatal_employees": 24,
+     "fatal_self_employed": 10,
+     "nonfatal_employees": 88,
+     "fatal_share_pct": 27.869,
+     "fatal_share_ci95": [
+      20.682,
+      36.407
+     ],
+     "fatal_share_employee_pct": 21.429,
+     "pct_of_fatal": 2.77,
+     "pct_of_nonfatal": 0.01,
+     "mismatch_pp": 2.76,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Exposure to an explosion",
+     "fatal_workers": 25,
+     "fatal_workers_total": null,
+     "fatal_employees": 23,
+     "fatal_self_employed": 2,
+     "nonfatal_employees": 413,
+     "fatal_share_pct": 5.708,
+     "fatal_share_ci95": [
+      3.896,
+      8.29
+     ],
+     "fatal_share_employee_pct": 5.275,
+     "pct_of_fatal": 2.03,
+     "pct_of_nonfatal": 0.07,
+     "mismatch_pp": 1.96,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Strike against something fixed or stationary",
+     "fatal_workers": 23,
+     "fatal_workers_total": null,
+     "fatal_employees": 17,
+     "fatal_self_employed": 6,
+     "nonfatal_employees": 21748,
+     "fatal_share_pct": 0.106,
+     "fatal_share_ci95": [
+      0.07,
+      0.158
+     ],
+     "fatal_share_employee_pct": 0.078,
+     "pct_of_fatal": 1.87,
+     "pct_of_nonfatal": 3.58,
+     "mismatch_pp": -1.71,
+     "small_count_fatal_lt20": false
+    },
+    {
+     "kind": "Slips, trips or falls on same level",
+     "fatal_workers": 18,
+     "fatal_workers_total": null,
+     "fatal_employees": 16,
+     "fatal_self_employed": 2,
+     "nonfatal_employees": 178947,
+     "fatal_share_pct": 0.01,
+     "fatal_share_ci95": [
+      0.006,
+      0.016
+     ],
+     "fatal_share_employee_pct": 0.009,
+     "pct_of_fatal": 1.46,
+     "pct_of_nonfatal": 29.49,
+     "mismatch_pp": -28.03,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Exposure to fire",
+     "fatal_workers": 12,
+     "fatal_workers_total": null,
+     "fatal_employees": 10,
+     "fatal_self_employed": 2,
+     "nonfatal_employees": 1451,
+     "fatal_share_pct": 0.82,
+     "fatal_share_ci95": [
+      0.47,
+      1.428
+     ],
+     "fatal_share_employee_pct": 0.684,
+     "pct_of_fatal": 0.98,
+     "pct_of_nonfatal": 0.24,
+     "mismatch_pp": 0.74,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Acts of violence",
+     "fatal_workers": 11,
+     "fatal_workers_total": null,
+     "fatal_employees": 11,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 47664,
+     "fatal_share_pct": 0.023,
+     "fatal_share_ci95": [
+      0.013,
+      0.041
+     ],
+     "fatal_share_employee_pct": 0.023,
+     "pct_of_fatal": 0.9,
+     "pct_of_nonfatal": 7.85,
+     "mismatch_pp": -6.95,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Exposure to, or contact with, a harmful substance",
+     "fatal_workers": 9,
+     "fatal_workers_total": null,
+     "fatal_employees": 7,
+     "fatal_self_employed": 2,
+     "nonfatal_employees": 6584,
+     "fatal_share_pct": 0.137,
+     "fatal_share_ci95": [
+      0.072,
+      0.259
+     ],
+     "fatal_share_employee_pct": 0.106,
+     "pct_of_fatal": 0.73,
+     "pct_of_nonfatal": 1.08,
+     "mismatch_pp": -0.35,
+     "small_count_fatal_lt20": true
+    },
+    {
+     "kind": "Injured while handling, lifting or carrying",
+     "fatal_workers": 7,
+     "fatal_workers_total": null,
+     "fatal_employees": 7,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 121512,
+     "fatal_share_pct": 0.006,
+     "fatal_share_ci95": [
+      0.003,
+      0.012
+     ],
+     "fatal_share_employee_pct": 0.006,
+     "pct_of_fatal": 0.57,
+     "pct_of_nonfatal": 20.02,
+     "mismatch_pp": -19.45,
+     "small_count_fatal_lt20": true
+    }
+   ]
+  },
+  "pooled_industry": {
+   "years": [
+    "2014/15",
+    "2015/16",
+    "2016/17",
+    "2017/18",
+    "2018/19",
+    "2019/20",
+    "2022/23",
+    "2023/24",
+    "2024/25"
+   ],
+   "totals": {
+    "fatal_used": 1229,
+    "fatal_employees": 843,
+    "fatal_self_employed": 386,
+    "nonfatal_employees": 606908,
+    "fatal_share_pct": 0.202,
+    "fatal_share_ci95": [
+     0.191,
+     0.214
+    ]
+   },
+   "rows": [
+    {
+     "section": "F",
+     "section_name": "Construction",
+     "fatal_workers": 355,
+     "fatal_employees": 216,
+     "fatal_self_employed": 139,
+     "nonfatal_employees": 40410,
+     "fatal_share_pct": 0.871,
+     "fatal_share_ci95": [
+      0.785,
+      0.966
+     ],
+     "fatal_share_employee_pct": 0.532,
+     "pct_of_fatal": 28.89,
+     "pct_of_nonfatal": 6.66,
+     "mismatch_pp": 22.23
+    },
+    {
+     "section": "A",
+     "section_name": "Agriculture, forestry and fishing",
+     "fatal_workers": 235,
+     "fatal_employees": 85,
+     "fatal_self_employed": 150,
+     "nonfatal_employees": 7193,
+     "fatal_share_pct": 3.164,
+     "fatal_share_ci95": [
+      2.789,
+      3.587
+     ],
+     "fatal_share_employee_pct": 1.168,
+     "pct_of_fatal": 19.12,
+     "pct_of_nonfatal": 1.19,
+     "mismatch_pp": 17.93
+    },
+    {
+     "section": "C",
+     "section_name": "Manufacturing",
+     "fatal_workers": 160,
+     "fatal_employees": 145,
+     "fatal_self_employed": 15,
+     "nonfatal_employees": 104616,
+     "fatal_share_pct": 0.153,
+     "fatal_share_ci95": [
+      0.131,
+      0.178
+     ],
+     "fatal_share_employee_pct": 0.138,
+     "pct_of_fatal": 13.02,
+     "pct_of_nonfatal": 17.24,
+     "mismatch_pp": -4.22
+    },
+    {
+     "section": "H",
+     "section_name": "Transportation and storage",
+     "fatal_workers": 128,
+     "fatal_employees": 115,
+     "fatal_self_employed": 13,
+     "nonfatal_employees": 78666,
+     "fatal_share_pct": 0.162,
+     "fatal_share_ci95": [
+      0.137,
+      0.193
+     ],
+     "fatal_share_employee_pct": 0.146,
+     "pct_of_fatal": 10.41,
+     "pct_of_nonfatal": 12.96,
+     "mismatch_pp": -2.55
+    },
+    {
+     "section": "J-N",
+     "section_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+     "fatal_workers": 93,
+     "fatal_employees": 56,
+     "fatal_self_employed": 37,
+     "nonfatal_employees": 25984,
+     "fatal_share_pct": 0.357,
+     "fatal_share_ci95": [
+      0.291,
+      0.437
+     ],
+     "fatal_share_employee_pct": 0.215,
+     "pct_of_fatal": 7.57,
+     "pct_of_nonfatal": 4.28,
+     "mismatch_pp": 3.29
+    },
+    {
+     "section": "G",
+     "section_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+     "fatal_workers": 82,
+     "fatal_employees": 66,
+     "fatal_self_employed": 16,
+     "nonfatal_employees": 72907,
+     "fatal_share_pct": 0.112,
+     "fatal_share_ci95": [
+      0.091,
+      0.139
+     ],
+     "fatal_share_employee_pct": 0.09,
+     "pct_of_fatal": 6.67,
+     "pct_of_nonfatal": 12.01,
+     "mismatch_pp": -5.34
+    },
+    {
+     "section": "E",
+     "section_name": "Water supply; sewerage, waste management and remediation activities",
+     "fatal_workers": 66,
+     "fatal_employees": 61,
+     "fatal_self_employed": 5,
+     "nonfatal_employees": 18186,
+     "fatal_share_pct": 0.362,
+     "fatal_share_ci95": [
+      0.284,
+      0.46
+     ],
+     "fatal_share_employee_pct": 0.334,
+     "pct_of_fatal": 5.37,
+     "pct_of_nonfatal": 3.0,
+     "mismatch_pp": 2.37
+    },
+    {
+     "section": "R-U",
+     "section_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",
+     "fatal_workers": 26,
+     "fatal_employees": 19,
+     "fatal_self_employed": 7,
+     "nonfatal_employees": 28175,
+     "fatal_share_pct": 0.092,
+     "fatal_share_ci95": [
+      0.063,
+      0.135
+     ],
+     "fatal_share_employee_pct": 0.067,
+     "pct_of_fatal": 2.12,
+     "pct_of_nonfatal": 4.64,
+     "mismatch_pp": -2.52
+    },
+    {
+     "section": "O",
+     "section_name": "Public administration and defence; compulsory social security",
+     "fatal_workers": 24,
+     "fatal_employees": 24,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 35977,
+     "fatal_share_pct": 0.067,
+     "fatal_share_ci95": [
+      0.045,
+      0.099
+     ],
+     "fatal_share_employee_pct": 0.067,
+     "pct_of_fatal": 1.95,
+     "pct_of_nonfatal": 5.93,
+     "mismatch_pp": -3.98
+    },
+    {
+     "section": "B",
+     "section_name": "Mining and quarrying",
+     "fatal_workers": 16,
+     "fatal_employees": 15,
+     "fatal_self_employed": 1,
+     "nonfatal_employees": 1173,
+     "fatal_share_pct": 1.346,
+     "fatal_share_ci95": [
+      0.83,
+      2.175
+     ],
+     "fatal_share_employee_pct": 1.263,
+     "pct_of_fatal": 1.3,
+     "pct_of_nonfatal": 0.19,
+     "mismatch_pp": 1.11
+    },
+    {
+     "section": "I",
+     "section_name": "Accommodation and food service activities",
+     "fatal_workers": 14,
+     "fatal_employees": 12,
+     "fatal_self_employed": 2,
+     "nonfatal_employees": 41855,
+     "fatal_share_pct": 0.033,
+     "fatal_share_ci95": [
+      0.02,
+      0.056
+     ],
+     "fatal_share_employee_pct": 0.029,
+     "pct_of_fatal": 1.14,
+     "pct_of_nonfatal": 6.9,
+     "mismatch_pp": -5.76
+    },
+    {
+     "section": "Q",
+     "section_name": "Human health and social work activities",
+     "fatal_workers": 13,
+     "fatal_employees": 13,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 108626,
+     "fatal_share_pct": 0.012,
+     "fatal_share_ci95": [
+      0.007,
+      0.02
+     ],
+     "fatal_share_employee_pct": 0.012,
+     "pct_of_fatal": 1.06,
+     "pct_of_nonfatal": 17.9,
+     "mismatch_pp": -16.84
+    },
+    {
+     "section": "D",
+     "section_name": "Electricity, gas, steam and air conditioning supply",
+     "fatal_workers": 9,
+     "fatal_employees": 9,
+     "fatal_self_employed": 0,
+     "nonfatal_employees": 2610,
+     "fatal_share_pct": 0.344,
+     "fatal_share_ci95": [
+      0.181,
+      0.652
+     ],
+     "fatal_share_employee_pct": 0.344,
+     "pct_of_fatal": 0.73,
+     "pct_of_nonfatal": 0.43,
+     "mismatch_pp": 0.3
+    },
+    {
+     "section": "P",
+     "section_name": "Education",
+     "fatal_workers": 8,
+     "fatal_employees": 7,
+     "fatal_self_employed": 1,
+     "nonfatal_employees": 40530,
+     "fatal_share_pct": 0.02,
+     "fatal_share_ci95": [
+      0.01,
+      0.039
+     ],
+     "fatal_share_employee_pct": 0.017,
+     "pct_of_fatal": 0.65,
+     "pct_of_nonfatal": 6.68,
+     "mismatch_pp": -6.03
+    }
+   ]
+  },
+  "bmi_mechanism": {
+   "n_units": 16,
+   "bmi_pp": 64.62,
+   "sum_share_fatal_pct": 100.0,
+   "sum_share_nonfatal_pct": 100.0,
+   "top_positive": [
+    {
+     "unit": "Falls from a height",
+     "diff_pp": 19.88
+    },
+    {
+     "unit": "Struck by moving vehicle",
+     "diff_pp": 15.79
+    },
+    {
+     "unit": "Trapped by something collapsing/overturning",
+     "diff_pp": 9.88
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Slips, trips or falls on same level",
+     "diff_pp": -28.03
+    },
+    {
+     "unit": "Injured while handling, lifting or carrying",
+     "diff_pp": -19.45
+    },
+    {
+     "unit": "Other kind of accident",
+     "diff_pp": -8.13
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": 0.009
+  },
+  "bmi_industry": {
+   "n_units": 14,
+   "bmi_pp": 47.23,
+   "sum_share_fatal_pct": 100.0,
+   "sum_share_nonfatal_pct": 100.01,
+   "top_positive": [
+    {
+     "unit": "F",
+     "diff_pp": 22.23
+    },
+    {
+     "unit": "A",
+     "diff_pp": 17.93
+    },
+    {
+     "unit": "J-N",
+     "diff_pp": 3.29
+    }
+   ],
+   "top_negative": [
+    {
+     "unit": "Q",
+     "diff_pp": -16.84
+    },
+    {
+     "unit": "P",
+     "diff_pp": -6.03
+    },
+    {
+     "unit": "I",
+     "diff_pp": -5.76
+    }
+   ],
+   "spearman_share_fatal_vs_nonfatal": 0.073
+  },
+  "mechanism_pct_of_fatal_delta_vs_main": [
+   {
+    "kind": "Acts of violence",
+    "pct_of_fatal_main": 0.94,
+    "pct_of_fatal_excl": 0.9,
+    "delta_pp": -0.04
+   },
+   {
+    "kind": "Contact with electricity or electrical discharge",
+    "pct_of_fatal_main": 3.94,
+    "pct_of_fatal_excl": 3.25,
+    "delta_pp": -0.69
+   },
+   {
+    "kind": "Contact with moving machinery",
+    "pct_of_fatal_main": 8.22,
+    "pct_of_fatal_excl": 7.57,
+    "delta_pp": -0.65
+   },
+   {
+    "kind": "Drowning or asphyxiation",
+    "pct_of_fatal_main": 2.74,
+    "pct_of_fatal_excl": 2.77,
+    "delta_pp": 0.03
+   },
+   {
+    "kind": "Exposure to an explosion",
+    "pct_of_fatal_main": 2.0,
+    "pct_of_fatal_excl": 2.03,
+    "delta_pp": 0.03
+   },
+   {
+    "kind": "Exposure to fire",
+    "pct_of_fatal_main": 1.0,
+    "pct_of_fatal_excl": 0.98,
+    "delta_pp": -0.02
+   },
+   {
+    "kind": "Exposure to, or contact with, a harmful substance",
+    "pct_of_fatal_main": 0.87,
+    "pct_of_fatal_excl": 0.73,
+    "delta_pp": -0.14
+   },
+   {
+    "kind": "Falls from a height",
+    "pct_of_fatal_main": 26.99,
+    "pct_of_fatal_excl": 27.75,
+    "delta_pp": 0.76
+   },
+   {
+    "kind": "Injured by an animal",
+    "pct_of_fatal_main": 3.34,
+    "pct_of_fatal_excl": 3.42,
+    "delta_pp": 0.08
+   },
+   {
+    "kind": "Injured while handling, lifting or carrying",
+    "pct_of_fatal_main": 0.47,
+    "pct_of_fatal_excl": 0.57,
+    "delta_pp": 0.1
+   },
+   {
+    "kind": "Other kind of accident",
+    "pct_of_fatal_main": 3.47,
+    "pct_of_fatal_excl": 3.91,
+    "delta_pp": 0.44
+   },
+   {
+    "kind": "Slips, trips or falls on same level",
+    "pct_of_fatal_main": 1.47,
+    "pct_of_fatal_excl": 1.46,
+    "delta_pp": -0.01
+   },
+   {
+    "kind": "Strike against something fixed or stationary",
+    "pct_of_fatal_main": 1.87,
+    "pct_of_fatal_excl": 1.87,
+    "delta_pp": 0.0
+   },
+   {
+    "kind": "Struck by moving vehicle",
+    "pct_of_fatal_main": 18.04,
+    "pct_of_fatal_excl": 17.98,
+    "delta_pp": -0.06
+   },
+   {
+    "kind": "Struck by moving, including flying/falling, object",
+    "pct_of_fatal_main": 14.36,
+    "pct_of_fatal_excl": 14.56,
+    "delta_pp": 0.2
+   },
+   {
+    "kind": "Trapped by something collapsing/overturning",
+    "pct_of_fatal_main": 10.29,
+    "pct_of_fatal_excl": 10.25,
+    "delta_pp": -0.04
+   }
+  ],
+  "industry_pct_of_fatal_delta_vs_main": [
+   {
+    "section": "A",
+    "pct_of_fatal_main": 19.51,
+    "pct_of_fatal_excl": 19.12,
+    "delta_pp": -0.39
+   },
+   {
+    "section": "B",
+    "pct_of_fatal_main": 1.14,
+    "pct_of_fatal_excl": 1.3,
+    "delta_pp": 0.16
+   },
+   {
+    "section": "C",
+    "pct_of_fatal_main": 13.43,
+    "pct_of_fatal_excl": 13.02,
+    "delta_pp": -0.41
+   },
+   {
+    "section": "D",
+    "pct_of_fatal_main": 0.73,
+    "pct_of_fatal_excl": 0.73,
+    "delta_pp": 0.0
+   },
+   {
+    "section": "E",
+    "pct_of_fatal_main": 5.08,
+    "pct_of_fatal_excl": 5.37,
+    "delta_pp": 0.29
+   },
+   {
+    "section": "F",
+    "pct_of_fatal_main": 28.32,
+    "pct_of_fatal_excl": 28.89,
+    "delta_pp": 0.57
+   },
+   {
+    "section": "G",
+    "pct_of_fatal_main": 6.88,
+    "pct_of_fatal_excl": 6.67,
+    "delta_pp": -0.21
+   },
+   {
+    "section": "H",
+    "pct_of_fatal_main": 10.35,
+    "pct_of_fatal_excl": 10.41,
+    "delta_pp": 0.06
+   },
+   {
+    "section": "I",
+    "pct_of_fatal_main": 1.2,
+    "pct_of_fatal_excl": 1.14,
+    "delta_pp": -0.06
+   },
+   {
+    "section": "J-N",
+    "pct_of_fatal_main": 8.15,
+    "pct_of_fatal_excl": 7.57,
+    "delta_pp": -0.58
+   },
+   {
+    "section": "O",
+    "pct_of_fatal_main": 1.74,
+    "pct_of_fatal_excl": 1.95,
+    "delta_pp": 0.21
+   },
+   {
+    "section": "P",
+    "pct_of_fatal_main": 0.53,
+    "pct_of_fatal_excl": 0.65,
+    "delta_pp": 0.12
+   },
+   {
+    "section": "Q",
+    "pct_of_fatal_main": 0.87,
+    "pct_of_fatal_excl": 1.06,
+    "delta_pp": 0.19
+   },
+   {
+    "section": "R-U",
+    "pct_of_fatal_main": 2.07,
+    "pct_of_fatal_excl": 2.12,
+    "delta_pp": 0.05
+   }
+  ],
+  "max_abs_mechanism_share_delta_pp": 0.76,
+  "max_abs_industry_share_delta_pp": 0.58
+ },
+ "annual": {
+  "year_totals": [
+   {
+    "year": "2014/15",
+    "year_status": "final",
+    "fatal_workers": 142,
+    "fatal_employees": 97,
+    "fatal_self_employed": 45,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 75919,
+    "fatal_share_pct": 0.1867,
+    "fatal_share_ci95": [
+     0.1584,
+     0.22
+    ],
+    "fatal_share_emp_pct": 0.1276
+   },
+   {
+    "year": "2015/16",
+    "year_status": "final",
+    "fatal_workers": 147,
+    "fatal_employees": 108,
+    "fatal_self_employed": 39,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 72029,
+    "fatal_share_pct": 0.2037,
+    "fatal_share_ci95": [
+     0.1733,
+     0.2393
+    ],
+    "fatal_share_emp_pct": 0.1497
+   },
+   {
+    "year": "2016/17",
+    "year_status": "final",
+    "fatal_workers": 135,
+    "fatal_employees": 99,
+    "fatal_self_employed": 36,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 69912,
+    "fatal_share_pct": 0.1927,
+    "fatal_share_ci95": [
+     0.1629,
+     0.2281
+    ],
+    "fatal_share_emp_pct": 0.1414
+   },
+   {
+    "year": "2017/18",
+    "year_status": "final",
+    "fatal_workers": 141,
+    "fatal_employees": 97,
+    "fatal_self_employed": 44,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 70452,
+    "fatal_share_pct": 0.1997,
+    "fatal_share_ci95": [
+     0.1694,
+     0.2355
+    ],
+    "fatal_share_emp_pct": 0.1375
+   },
+   {
+    "year": "2018/19",
+    "year_status": "final",
+    "fatal_workers": 149,
+    "fatal_employees": 106,
+    "fatal_self_employed": 43,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 69306,
+    "fatal_share_pct": 0.2145,
+    "fatal_share_ci95": [
+     0.1828,
+     0.2518
+    ],
+    "fatal_share_emp_pct": 0.1527
+   },
+   {
+    "year": "2019/20",
+    "year_status": "final",
+    "fatal_workers": 113,
+    "fatal_employees": 77,
+    "fatal_self_employed": 36,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 65543,
+    "fatal_share_pct": 0.1721,
+    "fatal_share_ci95": [
+     0.1432,
+     0.2069
+    ],
+    "fatal_share_emp_pct": 0.1173
+   },
+   {
+    "year": "2020/21",
+    "year_status": "final",
+    "fatal_workers": 145,
+    "fatal_employees": 89,
+    "fatal_self_employed": 56,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 51229,
+    "fatal_share_pct": 0.2822,
+    "fatal_share_ci95": [
+     0.2399,
+     0.332
+    ],
+    "fatal_share_emp_pct": 0.1734
+   },
+   {
+    "year": "2021/22",
+    "year_status": "final",
+    "fatal_workers": 123,
+    "fatal_employees": 83,
+    "fatal_self_employed": 40,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 62481,
+    "fatal_share_pct": 0.1965,
+    "fatal_share_ci95": [
+     0.1647,
+     0.2343
+    ],
+    "fatal_share_emp_pct": 0.1327
+   },
+   {
+    "year": "2022/23",
+    "year_status": "final",
+    "fatal_workers": 136,
+    "fatal_employees": 92,
+    "fatal_self_employed": 44,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 61406,
+    "fatal_share_pct": 0.221,
+    "fatal_share_ci95": [
+     0.1869,
+     0.2613
+    ],
+    "fatal_share_emp_pct": 0.1496
+   },
+   {
+    "year": "2023/24",
+    "year_status": "final",
+    "fatal_workers": 138,
+    "fatal_employees": 88,
+    "fatal_self_employed": 50,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 62410,
+    "fatal_share_pct": 0.2206,
+    "fatal_share_ci95": [
+     0.1868,
+     0.2606
+    ],
+    "fatal_share_emp_pct": 0.1408
+   },
+   {
+    "year": "2024/25",
+    "year_status": "revised",
+    "fatal_workers": 128,
+    "fatal_employees": 79,
+    "fatal_self_employed": 49,
+    "fatal_missing_industry_z": 0,
+    "nonfatal_employees": 59931,
+    "fatal_share_pct": 0.2131,
+    "fatal_share_ci95": [
+     0.1793,
+     0.2533
+    ],
+    "fatal_share_emp_pct": 0.1316
+   },
+   {
+    "year": "2025/26",
+    "year_status": "provisional",
+    "fatal_workers": 126,
+    "fatal_employees": 86,
+    "fatal_self_employed": 40,
+    "fatal_missing_industry_z": 1,
+    "nonfatal_employees": 58298,
+    "fatal_share_pct": 0.2157,
+    "fatal_share_ci95": [
+     0.1812,
+     0.2567
+    ],
+    "fatal_share_emp_pct": 0.1473
+   }
+  ],
+  "mechanism_fatal_share_pct_by_year": {
+   "Contact with moving machinery": {
+    "2014/15": 0.4522,
+    "2015/16": 0.2724,
+    "2016/17": 0.3042,
+    "2017/18": 0.4878,
+    "2018/19": 0.5745,
+    "2019/20": 0.451,
+    "2020/21": 0.8117,
+    "2021/22": 0.6324,
+    "2022/23": 0.4004,
+    "2023/24": 0.3594,
+    "2024/25": 0.473,
+    "2025/26": 0.4701
+   },
+   "Struck by moving, including flying/falling, object": {
+    "2014/15": 0.2537,
+    "2015/16": 0.2032,
+    "2016/17": 0.2668,
+    "2017/18": 0.328,
+    "2018/19": 0.223,
+    "2019/20": 0.2563,
+    "2020/21": 0.35,
+    "2021/22": 0.2691,
+    "2022/23": 0.4455,
+    "2023/24": 0.3067,
+    "2024/25": 0.3264,
+    "2025/26": 0.3388
+   },
+   "Struck by moving vehicle": {
+    "2014/15": 1.3889,
+    "2015/16": 1.722,
+    "2016/17": 1.938,
+    "2017/18": 1.5635,
+    "2018/19": 1.8193,
+    "2019/20": 1.5915,
+    "2020/21": 2.3339,
+    "2021/22": 1.5829,
+    "2022/23": 1.4727,
+    "2023/24": 1.7126,
+    "2024/25": 1.4752,
+    "2025/26": 1.9917
+   },
+   "Strike against something fixed or stationary": {
+    "2014/15": 0.0,
+    "2015/16": 0.0782,
+    "2016/17": 0.1238,
+    "2017/18": 0.0,
+    "2018/19": 0.1218,
+    "2019/20": 0.0401,
+    "2020/21": 0.1063,
+    "2021/22": 0.132,
+    "2022/23": 0.219,
+    "2023/24": 0.2602,
+    "2024/25": 0.1353,
+    "2025/26": 0.0446
+   },
+   "Injured while handling, lifting or carrying": {
+    "2014/15": 0.0,
+    "2015/16": 0.0124,
+    "2016/17": 0.0194,
+    "2017/18": 0.0,
+    "2018/19": 0.0071,
+    "2019/20": 0.0,
+    "2020/21": 0.0,
+    "2021/22": 0.0,
+    "2022/23": 0.0096,
+    "2023/24": 0.0,
+    "2024/25": 0.0,
+    "2025/26": 0.0
+   },
+   "Slips, trips or falls on same level": {
+    "2014/15": 0.0094,
+    "2015/16": 0.0049,
+    "2016/17": 0.0151,
+    "2017/18": 0.0186,
+    "2018/19": 0.01,
+    "2019/20": 0.0104,
+    "2020/21": 0.0181,
+    "2021/22": 0.0053,
+    "2022/23": 0.0,
+    "2023/24": 0.0,
+    "2024/25": 0.0219,
+    "2025/26": 0.0238
+   },
+   "Falls from a height": {
+    "2014/15": 0.7105,
+    "2015/16": 0.6466,
+    "2016/17": 0.5141,
+    "2017/18": 0.6389,
+    "2018/19": 0.8,
+    "2019/20": 0.5855,
+    "2020/21": 0.8598,
+    "2021/22": 0.5231,
+    "2022/23": 0.7873,
+    "2023/24": 0.9642,
+    "2024/25": 0.7558,
+    "2025/26": 0.668
+   },
+   "Trapped by something collapsing/overturning": {
+    "2014/15": 4.811,
+    "2015/16": 4.9536,
+    "2016/17": 4.2636,
+    "2017/18": 5.3968,
+    "2018/19": 3.8596,
+    "2019/20": 6.1674,
+    "2020/21": 7.4074,
+    "2021/22": 6.6351,
+    "2022/23": 5.53,
+    "2023/24": 7.5829,
+    "2024/25": 6.9444,
+    "2025/26": 8.867
+   },
+   "Drowning or asphyxiation": {
+    "2014/15": 42.3077,
+    "2015/16": 50.0,
+    "2016/17": 60.0,
+    "2017/18": 20.0,
+    "2018/19": 26.3158,
+    "2019/20": 0.0,
+    "2020/21": 28.5714,
+    "2021/22": 50.0,
+    "2022/23": 33.3333,
+    "2023/24": 5.8824,
+    "2024/25": 23.5294,
+    "2025/26": 25.0
+   },
+   "Exposure to, or contact with, a harmful substance": {
+    "2014/15": 0.0,
+    "2015/16": 0.2755,
+    "2016/17": 0.3871,
+    "2017/18": 0.2561,
+    "2018/19": 0.0,
+    "2019/20": 0.1314,
+    "2020/21": 0.4024,
+    "2021/22": 0.295,
+    "2022/23": 0.0,
+    "2023/24": 0.0,
+    "2024/25": 0.1742,
+    "2025/26": 0.3284
+   },
+   "Exposure to fire": {
+    "2014/15": 0.4831,
+    "2015/16": 2.1053,
+    "2016/17": 1.0753,
+    "2017/18": 1.0753,
+    "2018/19": 0.0,
+    "2019/20": 0.8333,
+    "2020/21": 0.8929,
+    "2021/22": 1.5504,
+    "2022/23": 0.6667,
+    "2023/24": 0.7692,
+    "2024/25": 0.0,
+    "2025/26": 0.0
+   },
+   "Exposure to an explosion": {
+    "2014/15": 0.0,
+    "2015/16": 12.5,
+    "2016/17": 8.1633,
+    "2017/18": 4.6875,
+    "2018/19": 9.6774,
+    "2019/20": 3.7037,
+    "2020/21": 13.7931,
+    "2021/22": 2.8571,
+    "2022/23": 6.4516,
+    "2023/24": 0.0,
+    "2024/25": 2.7027,
+    "2025/26": 2.8571
+   },
+   "Contact with electricity or electrical discharge": {
+    "2014/15": 1.5444,
+    "2015/16": 2.5862,
+    "2016/17": 3.1008,
+    "2017/18": 1.3889,
+    "2018/19": 1.4085,
+    "2019/20": 0.5155,
+    "2020/21": 9.3458,
+    "2021/22": 5.4878,
+    "2022/23": 1.5075,
+    "2023/24": 2.5907,
+    "2024/25": 4.4586,
+    "2025/26": 3.0864
+   },
+   "Injured by an animal": {
+    "2014/15": 1.1494,
+    "2015/16": 0.5988,
+    "2016/17": 0.1684,
+    "2017/18": 1.3825,
+    "2018/19": 1.1923,
+    "2019/20": 0.3063,
+    "2020/21": 1.259,
+    "2021/22": 0.149,
+    "2022/23": 0.7082,
+    "2023/24": 0.3891,
+    "2024/25": 0.4016,
+    "2025/26": 0.2869
+   },
+   "Acts of violence": {
+    "2014/15": 0.0412,
+    "2015/16": 0.0212,
+    "2016/17": 0.0402,
+    "2017/18": 0.0,
+    "2018/19": 0.0362,
+    "2019/20": 0.0177,
+    "2020/21": 0.0462,
+    "2021/22": 0.0185,
+    "2022/23": 0.0193,
+    "2023/24": 0.0,
+    "2024/25": 0.0333,
+    "2025/26": 0.0319
+   },
+   "Other kind of accident": {
+    "2014/15": 0.0515,
+    "2015/16": 0.0886,
+    "2016/17": 0.0932,
+    "2017/18": 0.0601,
+    "2018/19": 0.0476,
+    "2019/20": 0.0531,
+    "2020/21": 0.0555,
+    "2021/22": 0.0143,
+    "2022/23": 0.0723,
+    "2023/24": 0.0815,
+    "2024/25": 0.0414,
+    "2025/26": 0.0444
+   }
+  },
+  "industry_fatal_share_pct_by_year": {
+   "A": {
+    "2014/15": 3.3934,
+    "2015/16": 2.938,
+    "2016/17": 3.0162,
+    "2017/18": 3.5152,
+    "2018/19": 3.805,
+    "2019/20": 2.503,
+    "2020/21": 4.4213,
+    "2021/22": 3.1989,
+    "2022/23": 2.9289,
+    "2023/24": 3.3149,
+    "2024/25": 3.0343,
+    "2025/26": 3.0303
+   },
+   "B": {
+    "2014/15": 0.4464,
+    "2015/16": 1.2821,
+    "2016/17": 3.0864,
+    "2017/18": 3.2,
+    "2018/19": 0.0,
+    "2019/20": 0.0,
+    "2020/21": 0.0,
+    "2021/22": 1.0,
+    "2022/23": 2.8037,
+    "2023/24": 0.0,
+    "2024/25": 1.0989,
+    "2025/26": 1.9802
+   },
+   "C": {
+    "2014/15": 0.1334,
+    "2015/16": 0.2191,
+    "2016/17": 0.1425,
+    "2017/18": 0.1197,
+    "2018/19": 0.2087,
+    "2019/20": 0.1127,
+    "2020/21": 0.2137,
+    "2021/22": 0.2039,
+    "2022/23": 0.1432,
+    "2023/24": 0.161,
+    "2024/25": 0.1231,
+    "2025/26": 0.2004
+   },
+   "D": {
+    "2014/15": 0.3067,
+    "2015/16": 0.3155,
+    "2016/17": 1.3158,
+    "2017/18": 0.3125,
+    "2018/19": 0.0,
+    "2019/20": 0.0,
+    "2020/21": 0.3636,
+    "2021/22": 0.3968,
+    "2022/23": 0.3906,
+    "2023/24": 0.4505,
+    "2024/25": 0.0,
+    "2025/26": 0.4587
+   },
+   "E": {
+    "2014/15": 0.223,
+    "2015/16": 0.326,
+    "2016/17": 0.6518,
+    "2017/18": 0.5731,
+    "2018/19": 0.3445,
+    "2019/20": 0.3155,
+    "2020/21": 0.3968,
+    "2021/22": 0.1549,
+    "2022/23": 0.3523,
+    "2023/24": 0.2172,
+    "2024/25": 0.2153,
+    "2025/26": 0.3259
+   },
+   "F": {
+    "2014/15": 0.675,
+    "2015/16": 0.9331,
+    "2016/17": 0.6404,
+    "2017/18": 0.7928,
+    "2018/19": 0.6645,
+    "2019/20": 0.9662,
+    "2020/21": 1.1838,
+    "2021/22": 0.682,
+    "2022/23": 1.1402,
+    "2023/24": 1.2145,
+    "2024/25": 0.9249,
+    "2025/26": 0.6762
+   },
+   "G": {
+    "2014/15": 0.1027,
+    "2015/16": 0.0444,
+    "2016/17": 0.0804,
+    "2017/18": 0.0779,
+    "2018/19": 0.2156,
+    "2019/20": 0.0524,
+    "2020/21": 0.1469,
+    "2021/22": 0.1465,
+    "2022/23": 0.1732,
+    "2023/24": 0.1012,
+    "2024/25": 0.1934,
+    "2025/26": 0.1112
+   },
+   "H": {
+    "2014/15": 0.1631,
+    "2015/16": 0.1399,
+    "2016/17": 0.1544,
+    "2017/18": 0.1584,
+    "2018/19": 0.177,
+    "2019/20": 0.1459,
+    "2020/21": 0.1644,
+    "2021/22": 0.2019,
+    "2022/23": 0.1848,
+    "2023/24": 0.1247,
+    "2024/25": 0.2191,
+    "2025/26": 0.2002
+   },
+   "I": {
+    "2014/15": 0.0186,
+    "2015/16": 0.0187,
+    "2016/17": 0.0414,
+    "2017/18": 0.0206,
+    "2018/19": 0.021,
+    "2019/20": 0.0219,
+    "2020/21": 0.2254,
+    "2021/22": 0.0,
+    "2022/23": 0.0497,
+    "2023/24": 0.0935,
+    "2024/25": 0.0262,
+    "2025/26": 0.1046
+   },
+   "J-N": {
+    "2014/15": 0.3256,
+    "2015/16": 0.2259,
+    "2016/17": 0.2415,
+    "2017/18": 0.3701,
+    "2018/19": 0.4431,
+    "2019/20": 0.2873,
+    "2020/21": 0.7917,
+    "2021/22": 0.5108,
+    "2022/23": 0.3004,
+    "2023/24": 0.5183,
+    "2024/25": 0.5289,
+    "2025/26": 0.4808
+   },
+   "O": {
+    "2014/15": 0.0728,
+    "2015/16": 0.0763,
+    "2016/17": 0.1028,
+    "2017/18": 0.1693,
+    "2018/19": 0.0,
+    "2019/20": 0.0746,
+    "2020/21": 0.0322,
+    "2021/22": 0.0279,
+    "2022/23": 0.057,
+    "2023/24": 0.0503,
+    "2024/25": 0.0,
+    "2025/26": 0.1049
+   },
+   "P": {
+    "2014/15": 0.0709,
+    "2015/16": 0.024,
+    "2016/17": 0.0248,
+    "2017/18": 0.0,
+    "2018/19": 0.0226,
+    "2019/20": 0.0233,
+    "2020/21": 0.0,
+    "2021/22": 0.0,
+    "2022/23": 0.0,
+    "2023/24": 0.0,
+    "2024/25": 0.0197,
+    "2025/26": 0.0632
+   },
+   "Q": {
+    "2014/15": 0.015,
+    "2015/16": 0.008,
+    "2016/17": 0.0162,
+    "2017/18": 0.0,
+    "2018/19": 0.0164,
+    "2019/20": 0.0083,
+    "2020/21": 0.0,
+    "2021/22": 0.0,
+    "2022/23": 0.0,
+    "2023/24": 0.0174,
+    "2024/25": 0.0263,
+    "2025/26": 0.0
+   },
+   "R-U": {
+    "2014/15": 0.108,
+    "2015/16": 0.1441,
+    "2016/17": 0.0,
+    "2017/18": 0.0619,
+    "2018/19": 0.0639,
+    "2019/20": 0.0324,
+    "2020/21": 0.1171,
+    "2021/22": 0.1179,
+    "2022/23": 0.1141,
+    "2023/24": 0.1365,
+    "2024/25": 0.182,
+    "2025/26": 0.2406
+   }
+  }
+ },
+ "change": {
+  "2014_15_to_2024_25": {
+   "from_year": "2014/15",
+   "to_year": "2024/25",
+   "fatal_workers": {
+    "from": 142,
+    "to": 128,
+    "change": -14,
+    "pct": -9.9
+   },
+   "nonfatal_employees": {
+    "from": 75919,
+    "to": 59931,
+    "change": -15988,
+    "pct": -21.1
+   },
+   "fatal_share_pct": {
+    "from": 0.1867,
+    "to": 0.2131,
+    "change_pp": 0.0264
+   }
+  },
+  "2014_15_to_2025_26p": {
+   "from_year": "2014/15",
+   "to_year": "2025/26",
+   "fatal_workers": {
+    "from": 142,
+    "to": 126,
+    "change": -16,
+    "pct": -11.3
+   },
+   "nonfatal_employees": {
+    "from": 75919,
+    "to": 58298,
+    "change": -17621,
+    "pct": -23.2
+   },
+   "fatal_share_pct": {
+    "from": 0.1867,
+    "to": 0.2157,
+    "change_pp": 0.029
+   }
+  }
+ },
+ "shift_share_2014_15_to_2024_25": {
+  "industry": {
+   "total_delta_fatal": -14,
+   "nonfatal_change_effect": -33.242,
+   "lethality_change_effect": 29.234,
+   "interaction_effect": -9.992,
+   "sum_components_check": -14.0,
+   "items": [
+    {
+     "industry": "A",
+     "fatal_2014_15": 32,
+     "fatal_2024_25": 23,
+     "delta_fatal": -9,
+     "nonfatal_2014_15": 911,
+     "nonfatal_2024_25": 735,
+     "delta_nonfatal": -176,
+     "lethality_ratio_2014_15": 0.035126,
+     "lethality_ratio_2024_25": 0.031293,
+     "nonfatal_change_effect": -6.182,
+     "lethality_change_effect": -3.493,
+     "interaction_effect": 0.675
+    },
+    {
+     "industry": "C",
+     "fatal_2014_15": 18,
+     "fatal_2024_25": 11,
+     "delta_fatal": -7,
+     "nonfatal_2014_15": 13479,
+     "nonfatal_2024_25": 8927,
+     "delta_nonfatal": -4552,
+     "lethality_ratio_2014_15": 0.001335,
+     "lethality_ratio_2024_25": 0.001232,
+     "nonfatal_change_effect": -6.079,
+     "lethality_change_effect": -1.391,
+     "interaction_effect": 0.47
+    },
+    {
+     "industry": "G",
+     "fatal_2014_15": 10,
+     "fatal_2024_25": 13,
+     "delta_fatal": 3,
+     "nonfatal_2014_15": 9730,
+     "nonfatal_2024_25": 6708,
+     "delta_nonfatal": -3022,
+     "lethality_ratio_2014_15": 0.001028,
+     "lethality_ratio_2024_25": 0.001938,
+     "nonfatal_change_effect": -3.106,
+     "lethality_change_effect": 8.857,
+     "interaction_effect": -2.751
+    },
+    {
+     "industry": "J-N",
+     "fatal_2014_15": 11,
+     "fatal_2024_25": 14,
+     "delta_fatal": 3,
+     "nonfatal_2014_15": 3367,
+     "nonfatal_2024_25": 2633,
+     "delta_nonfatal": -734,
+     "lethality_ratio_2014_15": 0.003267,
+     "lethality_ratio_2024_25": 0.005317,
+     "nonfatal_change_effect": -2.398,
+     "lethality_change_effect": 6.903,
+     "interaction_effect": -1.505
+    },
+    {
+     "industry": "O",
+     "fatal_2014_15": 3,
+     "fatal_2024_25": 0,
+     "delta_fatal": -3,
+     "nonfatal_2014_15": 4120,
+     "nonfatal_2024_25": 4181,
+     "delta_nonfatal": 61,
+     "lethality_ratio_2014_15": 0.000728,
+     "lethality_ratio_2024_25": 0.0,
+     "nonfatal_change_effect": 0.044,
+     "lethality_change_effect": -3.0,
+     "interaction_effect": -0.044
+    },
+    {
+     "industry": "P",
+     "fatal_2014_15": 3,
+     "fatal_2024_25": 1,
+     "delta_fatal": -2,
+     "nonfatal_2014_15": 4231,
+     "nonfatal_2024_25": 5081,
+     "delta_nonfatal": 850,
+     "lethality_ratio_2014_15": 0.000709,
+     "lethality_ratio_2024_25": 0.000197,
+     "nonfatal_change_effect": 0.603,
+     "lethality_change_effect": -2.167,
+     "interaction_effect": -0.435
+    },
+    {
+     "industry": "D",
+     "fatal_2014_15": 1,
+     "fatal_2024_25": 0,
+     "delta_fatal": -1,
+     "nonfatal_2014_15": 325,
+     "nonfatal_2024_25": 261,
+     "delta_nonfatal": -64,
+     "lethality_ratio_2014_15": 0.003077,
+     "lethality_ratio_2024_25": 0.0,
+     "nonfatal_change_effect": -0.197,
+     "lethality_change_effect": -1.0,
+     "interaction_effect": 0.197
+    },
+    {
+     "industry": "E",
+     "fatal_2014_15": 5,
+     "fatal_2024_25": 4,
+     "delta_fatal": -1,
+     "nonfatal_2014_15": 2237,
+     "nonfatal_2024_25": 1854,
+     "delta_nonfatal": -383,
+     "lethality_ratio_2014_15": 0.002235,
+     "lethality_ratio_2024_25": 0.002157,
+     "nonfatal_change_effect": -0.856,
+     "lethality_change_effect": -0.174,
+     "interaction_effect": 0.03
+    },
+    {
+     "industry": "H",
+     "fatal_2014_15": 16,
+     "fatal_2024_25": 17,
+     "delta_fatal": 1,
+     "nonfatal_2014_15": 9791,
+     "nonfatal_2024_25": 7742,
+     "delta_nonfatal": -2049,
+     "lethality_ratio_2014_15": 0.001634,
+     "lethality_ratio_2024_25": 0.002196,
+     "nonfatal_change_effect": -3.348,
+     "lethality_change_effect": 5.499,
+     "interaction_effect": -1.151
+    },
+    {
+     "industry": "Q",
+     "fatal_2014_15": 2,
+     "fatal_2024_25": 3,
+     "delta_fatal": 1,
+     "nonfatal_2014_15": 13290,
+     "nonfatal_2024_25": 11405,
+     "delta_nonfatal": -1885,
+     "lethality_ratio_2014_15": 0.00015,
+     "lethality_ratio_2024_25": 0.000263,
+     "nonfatal_change_effect": -0.284,
+     "lethality_change_effect": 1.496,
+     "interaction_effect": -0.212
+    },
+    {
+     "industry": "R-U",
+     "fatal_2014_15": 4,
+     "fatal_2024_25": 5,
+     "delta_fatal": 1,
+     "nonfatal_2014_15": 3698,
+     "nonfatal_2024_25": 2742,
+     "delta_nonfatal": -956,
+     "lethality_ratio_2014_15": 0.001082,
+     "lethality_ratio_2024_25": 0.001823,
+     "nonfatal_change_effect": -1.034,
+     "lethality_change_effect": 2.743,
+     "interaction_effect": -0.709
+    },
+    {
+     "industry": "B",
+     "fatal_2014_15": 1,
+     "fatal_2024_25": 1,
+     "delta_fatal": 0,
+     "nonfatal_2014_15": 223,
+     "nonfatal_2024_25": 90,
+     "delta_nonfatal": -133,
+     "lethality_ratio_2014_15": 0.004484,
+     "lethality_ratio_2024_25": 0.011111,
+     "nonfatal_change_effect": -0.596,
+     "lethality_change_effect": 1.478,
+     "interaction_effect": -0.881
+    },
+    {
+     "industry": "F",
+     "fatal_2014_15": 35,
+     "fatal_2024_25": 35,
+     "delta_fatal": 0,
+     "nonfatal_2014_15": 5150,
+     "nonfatal_2024_25": 3749,
+     "delta_nonfatal": -1401,
+     "lethality_ratio_2014_15": 0.006796,
+     "lethality_ratio_2024_25": 0.009336,
+     "nonfatal_change_effect": -9.521,
+     "lethality_change_effect": 13.079,
+     "interaction_effect": -3.558
+    },
+    {
+     "industry": "I",
+     "fatal_2014_15": 1,
+     "fatal_2024_25": 1,
+     "delta_fatal": 0,
+     "nonfatal_2014_15": 5367,
+     "nonfatal_2024_25": 3823,
+     "delta_nonfatal": -1544,
+     "lethality_ratio_2014_15": 0.000186,
+     "lethality_ratio_2024_25": 0.000262,
+     "nonfatal_change_effect": -0.288,
+     "lethality_change_effect": 0.404,
+     "interaction_effect": -0.116
+    }
+   ]
+  },
+  "mechanism": {
+   "total_delta_fatal": -14,
+   "nonfatal_change_effect": -26.023,
+   "lethality_change_effect": 20.398,
+   "interaction_effect": -8.374,
+   "sum_components_check": -14.0,
+   "items": [
+    {
+     "mechanism": "Drowning or asphyxiation",
+     "fatal_2014_15": 11,
+     "fatal_2024_25": 4,
+     "delta_fatal": -7,
+     "nonfatal_2014_15": 15,
+     "nonfatal_2024_25": 13,
+     "delta_nonfatal": -2,
+     "lethality_ratio_2014_15": 0.733333,
+     "lethality_ratio_2024_25": 0.307692,
+     "nonfatal_change_effect": -1.467,
+     "lethality_change_effect": -6.385,
+     "interaction_effect": 0.851
+    },
+    {
+     "mechanism": "Falls from a height",
+     "fatal_2014_15": 42,
+     "fatal_2024_25": 36,
+     "delta_fatal": -6,
+     "nonfatal_2014_15": 5869,
+     "nonfatal_2024_25": 4727,
+     "delta_nonfatal": -1142,
+     "lethality_ratio_2014_15": 0.007156,
+     "lethality_ratio_2024_25": 0.007616,
+     "nonfatal_change_effect": -8.172,
+     "lethality_change_effect": 2.697,
+     "interaction_effect": -0.525
+    },
+    {
+     "mechanism": "Injured by an animal",
+     "fatal_2014_15": 7,
+     "fatal_2024_25": 3,
+     "delta_fatal": -4,
+     "nonfatal_2014_15": 602,
+     "nonfatal_2024_25": 744,
+     "delta_nonfatal": 142,
+     "lethality_ratio_2014_15": 0.011628,
+     "lethality_ratio_2024_25": 0.004032,
+     "nonfatal_change_effect": 1.651,
+     "lethality_change_effect": -4.573,
+     "interaction_effect": -1.079
+    },
+    {
+     "mechanism": "Contact with moving machinery",
+     "fatal_2014_15": 13,
+     "fatal_2024_25": 10,
+     "delta_fatal": -3,
+     "nonfatal_2014_15": 2862,
+     "nonfatal_2024_25": 2104,
+     "delta_nonfatal": -758,
+     "lethality_ratio_2014_15": 0.004542,
+     "lethality_ratio_2024_25": 0.004753,
+     "nonfatal_change_effect": -3.443,
+     "lethality_change_effect": 0.603,
+     "interaction_effect": -0.16
+    },
+    {
+     "mechanism": "Struck by moving vehicle",
+     "fatal_2014_15": 22,
+     "fatal_2024_25": 19,
+     "delta_fatal": -3,
+     "nonfatal_2014_15": 1562,
+     "nonfatal_2024_25": 1269,
+     "delta_nonfatal": -293,
+     "lethality_ratio_2014_15": 0.014085,
+     "lethality_ratio_2024_25": 0.014972,
+     "nonfatal_change_effect": -4.127,
+     "lethality_change_effect": 1.387,
+     "interaction_effect": -0.26
+    },
+    {
+     "mechanism": "Strike against something fixed or stationary",
+     "fatal_2014_15": 0,
+     "fatal_2024_25": 3,
+     "delta_fatal": 3,
+     "nonfatal_2014_15": 2652,
+     "nonfatal_2024_25": 2215,
+     "delta_nonfatal": -437,
+     "lethality_ratio_2014_15": 0.0,
+     "lethality_ratio_2024_25": 0.001354,
+     "nonfatal_change_effect": -0.0,
+     "lethality_change_effect": 3.592,
+     "interaction_effect": -0.592
+    },
+    {
+     "mechanism": "Contact with electricity or electrical discharge",
+     "fatal_2014_15": 4,
+     "fatal_2024_25": 7,
+     "delta_fatal": 3,
+     "nonfatal_2014_15": 255,
+     "nonfatal_2024_25": 150,
+     "delta_nonfatal": -105,
+     "lethality_ratio_2014_15": 0.015686,
+     "lethality_ratio_2024_25": 0.046667,
+     "nonfatal_change_effect": -1.647,
+     "lethality_change_effect": 7.9,
+     "interaction_effect": -3.253
+    },
+    {
+     "mechanism": "Slips, trips or falls on same level",
+     "fatal_2014_15": 2,
+     "fatal_2024_25": 4,
+     "delta_fatal": 2,
+     "nonfatal_2014_15": 21382,
+     "nonfatal_2024_25": 18226,
+     "delta_nonfatal": -3156,
+     "lethality_ratio_2014_15": 9.4e-05,
+     "lethality_ratio_2024_25": 0.000219,
+     "nonfatal_change_effect": -0.295,
+     "lethality_change_effect": 2.693,
+     "interaction_effect": -0.397
+    },
+    {
+     "mechanism": "Other kind of accident",
+     "fatal_2014_15": 5,
+     "fatal_2024_25": 3,
+     "delta_fatal": -2,
+     "nonfatal_2014_15": 9710,
+     "nonfatal_2024_25": 7250,
+     "delta_nonfatal": -2460,
+     "lethality_ratio_2014_15": 0.000515,
+     "lethality_ratio_2024_25": 0.000414,
+     "nonfatal_change_effect": -1.267,
+     "lethality_change_effect": -0.982,
+     "interaction_effect": 0.249
+    },
+    {
+     "mechanism": "Struck by moving, including flying/falling, object",
+     "fatal_2014_15": 19,
+     "fatal_2024_25": 20,
+     "delta_fatal": 1,
+     "nonfatal_2014_15": 7471,
+     "nonfatal_2024_25": 6108,
+     "delta_nonfatal": -1363,
+     "lethality_ratio_2014_15": 0.002543,
+     "lethality_ratio_2024_25": 0.003274,
+     "nonfatal_change_effect": -3.466,
+     "lethality_change_effect": 5.463,
+     "interaction_effect": -0.997
+    },
+    {
+     "mechanism": "Trapped by something collapsing/overturning",
+     "fatal_2014_15": 14,
+     "fatal_2024_25": 15,
+     "delta_fatal": 1,
+     "nonfatal_2014_15": 277,
+     "nonfatal_2024_25": 201,
+     "delta_nonfatal": -76,
+     "lethality_ratio_2014_15": 0.050542,
+     "lethality_ratio_2024_25": 0.074627,
+     "nonfatal_change_effect": -3.841,
+     "lethality_change_effect": 6.672,
+     "interaction_effect": -1.83
+    },
+    {
+     "mechanism": "Exposure to, or contact with, a harmful substance",
+     "fatal_2014_15": 0,
+     "fatal_2024_25": 1,
+     "delta_fatal": 1,
+     "nonfatal_2014_15": 775,
+     "nonfatal_2024_25": 573,
+     "delta_nonfatal": -202,
+     "lethality_ratio_2014_15": 0.0,
+     "lethality_ratio_2024_25": 0.001745,
+     "nonfatal_change_effect": -0.0,
+     "lethality_change_effect": 1.353,
+     "interaction_effect": -0.353
+    },
+    {
+     "mechanism": "Exposure to fire",
+     "fatal_2014_15": 1,
+     "fatal_2024_25": 0,
+     "delta_fatal": -1,
+     "nonfatal_2014_15": 206,
+     "nonfatal_2024_25": 119,
+     "delta_nonfatal": -87,
+     "lethality_ratio_2014_15": 0.004854,
+     "lethality_ratio_2024_25": 0.0,
+     "nonfatal_change_effect": -0.422,
+     "lethality_change_effect": -1.0,
+     "interaction_effect": 0.422
+    },
+    {
+     "mechanism": "Exposure to an explosion",
+     "fatal_2014_15": 0,
+     "fatal_2024_25": 1,
+     "delta_fatal": 1,
+     "nonfatal_2014_15": 49,
+     "nonfatal_2024_25": 36,
+     "delta_nonfatal": -13,
+     "lethality_ratio_2014_15": 0.0,
+     "lethality_ratio_2024_25": 0.027778,
+     "nonfatal_change_effect": -0.0,
+     "lethality_change_effect": 1.361,
+     "interaction_effect": -0.361
+    },
+    {
+     "mechanism": "Injured while handling, lifting or carrying",
+     "fatal_2014_15": 0,
+     "fatal_2024_25": 0,
+     "delta_fatal": 0,
+     "nonfatal_2014_15": 17375,
+     "nonfatal_2024_25": 10190,
+     "delta_nonfatal": -7185,
+     "lethality_ratio_2014_15": 0.0,
+     "lethality_ratio_2024_25": 0.0,
+     "nonfatal_change_effect": -0.0,
+     "lethality_change_effect": 0.0,
+     "interaction_effect": -0.0
+    },
+    {
+     "mechanism": "Acts of violence",
+     "fatal_2014_15": 2,
+     "fatal_2024_25": 2,
+     "delta_fatal": 0,
+     "nonfatal_2014_15": 4857,
+     "nonfatal_2024_25": 6006,
+     "delta_nonfatal": 1149,
+     "lethality_ratio_2014_15": 0.000412,
+     "lethality_ratio_2024_25": 0.000333,
+     "nonfatal_change_effect": 0.473,
+     "lethality_change_effect": -0.383,
+     "interaction_effect": -0.091
+    }
+   ]
+  },
+  "formula": "F = sum_i N_i * r_i, r_i = F_i / N_i; delta_F = sum_i dN_i*r_i1 + sum_i N_i1*dr_i + sum_i dN_i*dr_i",
+  "note": "Descriptive composition decomposition of reported cases; non-fatal reporting varies by industry, not causal."
+ },
+ "ridind_external": {
+  "years": [
+   "2014/15",
+   "2024/25"
+  ],
+  "2014/15": {
+   "rows": [
+    {
+     "section": "A",
+     "section_name": "Agriculture, forestry and fishing",
+     "ridkind_fatal_share_pct": 3.393,
+     "ridkind_pct_of_fatal": 22.54,
+     "ridkind_pct_of_nonfatal": 1.2,
+     "ridind_fatal_rate_per_100k_workers": 8.84,
+     "ridind_nonfatal_rate_per_100k_employees": 523.0
+    },
+    {
+     "section": "B",
+     "section_name": "Mining and quarrying",
+     "ridkind_fatal_share_pct": 0.446,
+     "ridkind_pct_of_fatal": 0.7,
+     "ridkind_pct_of_nonfatal": 0.29,
+     "ridind_fatal_rate_per_100k_workers": 0.71,
+     "ridind_nonfatal_rate_per_100k_employees": 205.0
+    },
+    {
+     "section": "C",
+     "section_name": "Manufacturing",
+     "ridkind_fatal_share_pct": 0.133,
+     "ridkind_pct_of_fatal": 12.68,
+     "ridkind_pct_of_nonfatal": 17.75,
+     "ridind_fatal_rate_per_100k_workers": 0.62,
+     "ridind_nonfatal_rate_per_100k_employees": 501.0
+    },
+    {
+     "section": "D",
+     "section_name": "Electricity, gas, steam and air conditioning supply",
+     "ridkind_fatal_share_pct": 0.307,
+     "ridkind_pct_of_fatal": 0.7,
+     "ridkind_pct_of_nonfatal": 0.43,
+     "ridind_fatal_rate_per_100k_workers": 0.55,
+     "ridind_nonfatal_rate_per_100k_employees": 190.0
+    },
+    {
+     "section": "E",
+     "section_name": "Water supply; sewerage, waste management and remediation activities",
+     "ridkind_fatal_share_pct": 0.223,
+     "ridkind_pct_of_fatal": 3.52,
+     "ridkind_pct_of_nonfatal": 2.95,
+     "ridind_fatal_rate_per_100k_workers": 2.45,
+     "ridind_nonfatal_rate_per_100k_employees": 1146.0
+    },
+    {
+     "section": "F",
+     "section_name": "Construction",
+     "ridkind_fatal_share_pct": 0.675,
+     "ridkind_pct_of_fatal": 24.65,
+     "ridkind_pct_of_nonfatal": 6.78,
+     "ridind_fatal_rate_per_100k_workers": 1.63,
+     "ridind_nonfatal_rate_per_100k_employees": 399.0
+    },
+    {
+     "section": "G",
+     "section_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+     "ridkind_fatal_share_pct": 0.103,
+     "ridkind_pct_of_fatal": 7.04,
+     "ridkind_pct_of_nonfatal": 12.82,
+     "ridind_fatal_rate_per_100k_workers": 0.25,
+     "ridind_nonfatal_rate_per_100k_employees": 268.0
+    },
+    {
+     "section": "H",
+     "section_name": "Transportation and storage",
+     "ridkind_fatal_share_pct": 0.163,
+     "ridkind_pct_of_fatal": 11.27,
+     "ridkind_pct_of_nonfatal": 12.9,
+     "ridind_fatal_rate_per_100k_workers": 1.09,
+     "ridind_nonfatal_rate_per_100k_employees": 862.0
+    },
+    {
+     "section": "I",
+     "section_name": "Accommodation and food service activities",
+     "ridkind_fatal_share_pct": 0.019,
+     "ridkind_pct_of_fatal": 0.7,
+     "ridkind_pct_of_nonfatal": 7.07,
+     "ridind_fatal_rate_per_100k_workers": 0.06,
+     "ridind_nonfatal_rate_per_100k_employees": 359.0
+    },
+    {
+     "section": "J-N",
+     "section_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+     "ridkind_fatal_share_pct": 0.326,
+     "ridkind_pct_of_fatal": 7.75,
+     "ridkind_pct_of_nonfatal": 4.43,
+     "ridind_fatal_rate_per_100k_workers": 0.17,
+     "ridind_nonfatal_rate_per_100k_employees": 67.0
+    },
+    {
+     "section": "O",
+     "section_name": "Public administration and defence; compulsory social security",
+     "ridkind_fatal_share_pct": 0.073,
+     "ridkind_pct_of_fatal": 2.11,
+     "ridkind_pct_of_nonfatal": 5.43,
+     "ridind_fatal_rate_per_100k_workers": 0.16,
+     "ridind_nonfatal_rate_per_100k_employees": 231.0
+    },
+    {
+     "section": "P",
+     "section_name": "Education",
+     "ridkind_fatal_share_pct": 0.071,
+     "ridkind_pct_of_fatal": 2.11,
+     "ridkind_pct_of_nonfatal": 5.57,
+     "ridind_fatal_rate_per_100k_workers": 0.09,
+     "ridind_nonfatal_rate_per_100k_employees": 141.0
+    },
+    {
+     "section": "Q",
+     "section_name": "Human health and social work activities",
+     "ridkind_fatal_share_pct": 0.015,
+     "ridkind_pct_of_fatal": 1.41,
+     "ridkind_pct_of_nonfatal": 17.51,
+     "ridind_fatal_rate_per_100k_workers": 0.05,
+     "ridind_nonfatal_rate_per_100k_employees": 354.0
+    },
+    {
+     "section": "R-U",
+     "section_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",
+     "ridkind_fatal_share_pct": 0.108,
+     "ridkind_pct_of_fatal": 2.82,
+     "ridkind_pct_of_nonfatal": 4.87,
+     "ridind_fatal_rate_per_100k_workers": 0.21,
+     "ridind_nonfatal_rate_per_100k_employees": 294.0
+    }
+   ],
+   "all_fatal_rate_per_100k_workers": 0.46,
+   "all_nonfatal_rate_per_100k_employees": 292.0,
+   "all_fatal_count_ridind": 142,
+   "all_nonfatal_count_ridind": 75919,
+   "all_fatal_count_ridkind": 142,
+   "all_nonfatal_count_ridkind": 75919,
+   "spearman_ridind_fatal_rate_vs_nonfatal_rate": 0.569,
+   "spearman_ridkind_fatal_share_vs_ridind_fatal_rate": 0.829,
+   "spearman_ridkind_pct_of_fatal_vs_ridind_fatal_rate": 0.588,
+   "spearman_ridkind_fatal_share_vs_ridind_nonfatal_rate": 0.134
+  },
+  "2024/25": {
+   "rows": [
+    {
+     "section": "A",
+     "section_name": "Agriculture, forestry and fishing",
+     "ridkind_fatal_share_pct": 3.034,
+     "ridkind_pct_of_fatal": 17.97,
+     "ridkind_pct_of_nonfatal": 1.23,
+     "ridind_fatal_rate_per_100k_workers": 8.23,
+     "ridind_nonfatal_rate_per_100k_employees": 530.0
+    },
+    {
+     "section": "B",
+     "section_name": "Mining and quarrying",
+     "ridkind_fatal_share_pct": 1.099,
+     "ridkind_pct_of_fatal": 0.78,
+     "ridkind_pct_of_nonfatal": 0.15,
+     "ridind_fatal_rate_per_100k_workers": 0.83,
+     "ridind_nonfatal_rate_per_100k_employees": 86.0
+    },
+    {
+     "section": "C",
+     "section_name": "Manufacturing",
+     "ridkind_fatal_share_pct": 0.123,
+     "ridkind_pct_of_fatal": 8.59,
+     "ridkind_pct_of_nonfatal": 14.9,
+     "ridind_fatal_rate_per_100k_workers": 0.42,
+     "ridind_nonfatal_rate_per_100k_employees": 366.0
+    },
+    {
+     "section": "D",
+     "section_name": "Electricity, gas, steam and air conditioning supply",
+     "ridkind_fatal_share_pct": 0.0,
+     "ridkind_pct_of_fatal": 0.0,
+     "ridkind_pct_of_nonfatal": 0.44,
+     "ridind_fatal_rate_per_100k_workers": 0.0,
+     "ridind_nonfatal_rate_per_100k_employees": 153.0
+    },
+    {
+     "section": "E",
+     "section_name": "Water supply; sewerage, waste management and remediation activities",
+     "ridkind_fatal_share_pct": 0.215,
+     "ridkind_pct_of_fatal": 3.12,
+     "ridkind_pct_of_nonfatal": 3.09,
+     "ridind_fatal_rate_per_100k_workers": 1.65,
+     "ridind_nonfatal_rate_per_100k_employees": 795.0
+    },
+    {
+     "section": "F",
+     "section_name": "Construction",
+     "ridkind_fatal_share_pct": 0.925,
+     "ridkind_pct_of_fatal": 27.34,
+     "ridkind_pct_of_nonfatal": 6.26,
+     "ridind_fatal_rate_per_100k_workers": 1.66,
+     "ridind_nonfatal_rate_per_100k_employees": 282.0
+    },
+    {
+     "section": "G",
+     "section_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+     "ridkind_fatal_share_pct": 0.193,
+     "ridkind_pct_of_fatal": 10.16,
+     "ridkind_pct_of_nonfatal": 11.19,
+     "ridind_fatal_rate_per_100k_workers": 0.38,
+     "ridind_nonfatal_rate_per_100k_employees": 216.0
+    },
+    {
+     "section": "H",
+     "section_name": "Transportation and storage",
+     "ridkind_fatal_share_pct": 0.219,
+     "ridkind_pct_of_fatal": 13.28,
+     "ridkind_pct_of_nonfatal": 12.92,
+     "ridind_fatal_rate_per_100k_workers": 1.08,
+     "ridind_nonfatal_rate_per_100k_employees": 653.0
+    },
+    {
+     "section": "I",
+     "section_name": "Accommodation and food service activities",
+     "ridkind_fatal_share_pct": 0.026,
+     "ridkind_pct_of_fatal": 0.78,
+     "ridkind_pct_of_nonfatal": 6.38,
+     "ridind_fatal_rate_per_100k_workers": 0.06,
+     "ridind_nonfatal_rate_per_100k_employees": 251.0
+    },
+    {
+     "section": "J-N",
+     "section_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+     "ridkind_fatal_share_pct": 0.529,
+     "ridkind_pct_of_fatal": 10.94,
+     "ridkind_pct_of_nonfatal": 4.39,
+     "ridind_fatal_rate_per_100k_workers": 0.18,
+     "ridind_nonfatal_rate_per_100k_employees": 41.0
+    },
+    {
+     "section": "O",
+     "section_name": "Public administration and defence; compulsory social security",
+     "ridkind_fatal_share_pct": 0.0,
+     "ridkind_pct_of_fatal": 0.0,
+     "ridkind_pct_of_nonfatal": 6.98,
+     "ridind_fatal_rate_per_100k_workers": 0.0,
+     "ridind_nonfatal_rate_per_100k_employees": 163.0
+    },
+    {
+     "section": "P",
+     "section_name": "Education",
+     "ridkind_fatal_share_pct": 0.02,
+     "ridkind_pct_of_fatal": 0.78,
+     "ridkind_pct_of_nonfatal": 8.48,
+     "ridind_fatal_rate_per_100k_workers": 0.03,
+     "ridind_nonfatal_rate_per_100k_employees": 153.0
+    },
+    {
+     "section": "Q",
+     "section_name": "Human health and social work activities",
+     "ridkind_fatal_share_pct": 0.026,
+     "ridkind_pct_of_fatal": 2.34,
+     "ridkind_pct_of_nonfatal": 19.03,
+     "ridind_fatal_rate_per_100k_workers": 0.06,
+     "ridind_nonfatal_rate_per_100k_employees": 266.0
+    },
+    {
+     "section": "R-U",
+     "section_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",
+     "ridkind_fatal_share_pct": 0.182,
+     "ridkind_pct_of_fatal": 3.91,
+     "ridkind_pct_of_nonfatal": 4.58,
+     "ridind_fatal_rate_per_100k_workers": 0.25,
+     "ridind_nonfatal_rate_per_100k_employees": 202.0
+    }
+   ],
+   "all_fatal_rate_per_100k_workers": 0.38,
+   "all_nonfatal_rate_per_100k_employees": 211.0,
+   "all_fatal_count_ridind": 128,
+   "all_nonfatal_count_ridind": 59931,
+   "all_fatal_count_ridkind": 128,
+   "all_nonfatal_count_ridkind": 59931,
+   "spearman_ridind_fatal_rate_vs_nonfatal_rate": 0.636,
+   "spearman_ridkind_fatal_share_vs_ridind_fatal_rate": 0.88,
+   "spearman_ridkind_pct_of_fatal_vs_ridind_fatal_rate": 0.784,
+   "spearman_ridkind_fatal_share_vs_ridind_nonfatal_rate": 0.254
+  }
+ },
+ "lfs_cross_source": {
+  "source": "Eurostat Labour Force Survey ad hoc module hsw_ac1/hsw_ac8/hsw_ac11 (updated 2024-01-03), percentage of employed persons reporting an accident at work in the past 12 months (PC_EMP_PREEMP_M12), sex T, age 15-64",
+  "uk_lfs_self_reported_pct": {
+   "2007": 3.2,
+   "2013": 3.2,
+   "2020": null
+  },
+  "uk_lfs_status": {
+   "2007": "ok",
+   "2013": "ok",
+   "2020": "not available"
+  },
+  "eu27_lfs_self_reported_pct": {
+   "2007": 3.2,
+   "2013": 2.8,
+   "2020": 2.3
+  },
+  "eu27_2020_by_education_pct": {
+   "ED0-2": 3.0,
+   "ED3_4": 2.7,
+   "ED5-8": 1.5
+  },
+  "eu27_2020_by_status_pct": {
+   "EMP": 2.3,
+   "SAL": 2.4,
+   "SELF": 1.9
+  },
+  "uk_riddor_nonfatal_by_year": {
+   "2014/15": {
+    "rate_per_100k_employees": 292.0,
+    "pct_of_employees": 0.292
+   },
+   "2020/21": {
+    "rate_per_100k_employees": 185.0,
+    "pct_of_employees": 0.185
+   },
+   "2024/25": {
+    "rate_per_100k_employees": 211.0,
+    "pct_of_employees": 0.211
+   }
+  },
+  "ratio_riddor_pct_to_lfs_pct": {
+   "uk_lfs_2013_vs_riddor_2014_15": 0.091,
+   "eu27_lfs_2020_vs_riddor_2020_21": 0.08,
+   "uk_lfs_2013_vs_riddor_2024_25": 0.066,
+   "eu27_lfs_2020_vs_riddor_2024_25": 0.092
+  },
+  "interpretation": "LFS is a self-reported 12-month recall measure covering all employed persons. RIDDOR non-fatal covers reportable injuries with at least 7 days absence or specified injuries. RIDDOR reported rates are about one-tenth of LFS self-reported prevalence. The contrast gives scale context on under-reporting and definitional differences, not a validation."
+ },
+ "cross_cell_min_count": {
+  "years": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "rule": {
+   "fatal_workers_min": 10,
+   "nonfatal_employees_min": 1000,
+   "text": "Cross-cell fatal shares are reported only when the 11-year pooled cell has fatal_workers >= 10 and nonfatal_employees >= 1000. Cells below the threshold are suppressed in the display table and merged within section into Other mechanisms (merged below threshold). No annual cross-cell inference is made."
+  },
+  "matrix_cells_total": 224,
+  "fatal_zero_cells": 80,
+  "fatal_1_4_cells": 86,
+  "fatal_5_9_cells": 21,
+  "fatal_ge10_cells": 37,
+  "nonfatal_lt100_cells": 62,
+  "nonfatal_100_999_cells": 73,
+  "nonfatal_ge1000_cells": 89,
+  "eligible_cells": 21,
+  "suppressed_cells": 203,
+  "eligible_fatal_captured_pct": 50.3,
+  "eligible_nonfatal_captured_pct": 17.81,
+  "cells_total_fatal_workers": 1497,
+  "cells_total_nonfatal_employees": 720618,
+  "per_section": [
+   {
+    "section": "A",
+    "section_name": "Agriculture, forestry and fishing",
+    "eligible_mechanisms": 1,
+    "suppressed_mechanisms": 15,
+    "eligible_kinds": [
+     "Falls from a height"
+    ],
+    "suppressed_fatal_workers": 251,
+    "suppressed_nonfatal_employees": 7574,
+    "suppressed_merged_share_pct": 3.208
+   },
+   {
+    "section": "B",
+    "section_name": "Mining and quarrying",
+    "eligible_mechanisms": 0,
+    "suppressed_mechanisms": 16,
+    "eligible_kinds": [],
+    "suppressed_fatal_workers": 17,
+    "suppressed_nonfatal_employees": 1357,
+    "suppressed_merged_share_pct": 1.237
+   },
+   {
+    "section": "C",
+    "section_name": "Manufacturing",
+    "eligible_mechanisms": 4,
+    "suppressed_mechanisms": 12,
+    "eligible_kinds": [
+     "Contact with moving machinery",
+     "Struck by moving, including flying/falling, object",
+     "Struck by moving vehicle",
+     "Falls from a height"
+    ],
+    "suppressed_fatal_workers": 79,
+    "suppressed_nonfatal_employees": 81205,
+    "suppressed_merged_share_pct": 0.097
+   },
+   {
+    "section": "D",
+    "section_name": "Electricity, gas, steam and air conditioning supply",
+    "eligible_mechanisms": 0,
+    "suppressed_mechanisms": 16,
+    "eligible_kinds": [],
+    "suppressed_fatal_workers": 11,
+    "suppressed_nonfatal_employees": 3135,
+    "suppressed_merged_share_pct": 0.35
+   },
+   {
+    "section": "E",
+    "section_name": "Water supply; sewerage, waste management and remediation activities",
+    "eligible_mechanisms": 2,
+    "suppressed_mechanisms": 14,
+    "eligible_kinds": [
+     "Struck by moving, including flying/falling, object",
+     "Struck by moving vehicle"
+    ],
+    "suppressed_fatal_workers": 39,
+    "suppressed_nonfatal_employees": 18315,
+    "suppressed_merged_share_pct": 0.212
+   },
+   {
+    "section": "F",
+    "section_name": "Construction",
+    "eligible_mechanisms": 5,
+    "suppressed_mechanisms": 11,
+    "eligible_kinds": [
+     "Contact with moving machinery",
+     "Struck by moving, including flying/falling, object",
+     "Struck by moving vehicle",
+     "Falls from a height",
+     "Other kind of accident"
+    ],
+    "suppressed_fatal_workers": 102,
+    "suppressed_nonfatal_employees": 24006,
+    "suppressed_merged_share_pct": 0.423
+   },
+   {
+    "section": "G",
+    "section_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+    "eligible_mechanisms": 4,
+    "suppressed_mechanisms": 12,
+    "eligible_kinds": [
+     "Contact with moving machinery",
+     "Struck by moving, including flying/falling, object",
+     "Struck by moving vehicle",
+     "Falls from a height"
+    ],
+    "suppressed_fatal_workers": 40,
+    "suppressed_nonfatal_employees": 61991,
+    "suppressed_merged_share_pct": 0.064
+   },
+   {
+    "section": "H",
+    "section_name": "Transportation and storage",
+    "eligible_mechanisms": 3,
+    "suppressed_mechanisms": 13,
+    "eligible_kinds": [
+     "Struck by moving, including flying/falling, object",
+     "Struck by moving vehicle",
+     "Falls from a height"
+    ],
+    "suppressed_fatal_workers": 43,
+    "suppressed_nonfatal_employees": 68058,
+    "suppressed_merged_share_pct": 0.063
+   },
+   {
+    "section": "I",
+    "section_name": "Accommodation and food service activities",
+    "eligible_mechanisms": 0,
+    "suppressed_mechanisms": 16,
+    "eligible_kinds": [],
+    "suppressed_fatal_workers": 18,
+    "suppressed_nonfatal_employees": 47305,
+    "suppressed_merged_share_pct": 0.038
+   },
+   {
+    "section": "J-N",
+    "section_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+    "eligible_mechanisms": 2,
+    "suppressed_mechanisms": 14,
+    "eligible_kinds": [
+     "Struck by moving, including flying/falling, object",
+     "Falls from a height"
+    ],
+    "suppressed_fatal_workers": 66,
+    "suppressed_nonfatal_employees": 24242,
+    "suppressed_merged_share_pct": 0.272
+   },
+   {
+    "section": "O",
+    "section_name": "Public administration and defence; compulsory social security",
+    "eligible_mechanisms": 0,
+    "suppressed_mechanisms": 16,
+    "eligible_kinds": [],
+    "suppressed_fatal_workers": 26,
+    "suppressed_nonfatal_employees": 42658,
+    "suppressed_merged_share_pct": 0.061
+   },
+   {
+    "section": "P",
+    "section_name": "Education",
+    "eligible_mechanisms": 0,
+    "suppressed_mechanisms": 16,
+    "eligible_kinds": [],
+    "suppressed_fatal_workers": 8,
+    "suppressed_nonfatal_employees": 48013,
+    "suppressed_merged_share_pct": 0.017
+   },
+   {
+    "section": "Q",
+    "section_name": "Human health and social work activities",
+    "eligible_mechanisms": 0,
+    "suppressed_mechanisms": 16,
+    "eligible_kinds": [],
+    "suppressed_fatal_workers": 13,
+    "suppressed_nonfatal_employees": 132029,
+    "suppressed_merged_share_pct": 0.01
+   },
+   {
+    "section": "R-U",
+    "section_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",
+    "eligible_mechanisms": 0,
+    "suppressed_mechanisms": 16,
+    "eligible_kinds": [],
+    "suppressed_fatal_workers": 31,
+    "suppressed_nonfatal_employees": 32422,
+    "suppressed_merged_share_pct": 0.096
+   }
+  ],
+  "top_cells": [
+   {
+    "section": "F",
+    "kind": "Falls from a height",
+    "fatal_workers": 216,
+    "nonfatal_employees": 9231,
+    "fatal_share_pct": 2.286,
+    "eligible_share": true
+   },
+   {
+    "section": "A",
+    "kind": "Struck by moving vehicle",
+    "fatal_workers": 76,
+    "nonfatal_employees": 250,
+    "fatal_share_pct": 23.313,
+    "eligible_share": false
+   },
+   {
+    "section": "F",
+    "kind": "Trapped by something collapsing/overturning",
+    "fatal_workers": 57,
+    "nonfatal_employees": 392,
+    "fatal_share_pct": 12.695,
+    "eligible_share": false
+   },
+   {
+    "section": "H",
+    "kind": "Struck by moving vehicle",
+    "fatal_workers": 52,
+    "nonfatal_employees": 4866,
+    "fatal_share_pct": 1.057,
+    "eligible_share": true
+   },
+   {
+    "section": "F",
+    "kind": "Struck by moving, including flying/falling, object",
+    "fatal_workers": 44,
+    "nonfatal_employees": 5793,
+    "fatal_share_pct": 0.754,
+    "eligible_share": true
+   },
+   {
+    "section": "A",
+    "kind": "Injured by an animal",
+    "fatal_workers": 42,
+    "nonfatal_employees": 986,
+    "fatal_share_pct": 4.086,
+    "eligible_share": false
+   },
+   {
+    "section": "A",
+    "kind": "Falls from a height",
+    "fatal_workers": 41,
+    "nonfatal_employees": 1050,
+    "fatal_share_pct": 3.758,
+    "eligible_share": true
+   },
+   {
+    "section": "F",
+    "kind": "Struck by moving vehicle",
+    "fatal_workers": 40,
+    "nonfatal_employees": 1020,
+    "fatal_share_pct": 3.774,
+    "eligible_share": true
+   },
+   {
+    "section": "A",
+    "kind": "Struck by moving, including flying/falling, object",
+    "fatal_workers": 40,
+    "nonfatal_employees": 949,
+    "fatal_share_pct": 4.044,
+    "eligible_share": false
+   },
+   {
+    "section": "C",
+    "kind": "Falls from a height",
+    "fatal_workers": 38,
+    "nonfatal_employees": 8522,
+    "fatal_share_pct": 0.444,
+    "eligible_share": true
+   },
+   {
+    "section": "C",
+    "kind": "Contact with moving machinery",
+    "fatal_workers": 33,
+    "nonfatal_employees": 15190,
+    "fatal_share_pct": 0.217,
+    "eligible_share": true
+   },
+   {
+    "section": "C",
+    "kind": "Struck by moving, including flying/falling, object",
+    "fatal_workers": 32,
+    "nonfatal_employees": 16451,
+    "fatal_share_pct": 0.194,
+    "eligible_share": true
+   },
+   {
+    "section": "H",
+    "kind": "Struck by moving, including flying/falling, object",
+    "fatal_workers": 31,
+    "nonfatal_employees": 11389,
+    "fatal_share_pct": 0.271,
+    "eligible_share": true
+   },
+   {
+    "section": "J-N",
+    "kind": "Falls from a height",
+    "fatal_workers": 31,
+    "nonfatal_employees": 3576,
+    "fatal_share_pct": 0.859,
+    "eligible_share": true
+   },
+   {
+    "section": "H",
+    "kind": "Falls from a height",
+    "fatal_workers": 29,
+    "nonfatal_employees": 8938,
+    "fatal_share_pct": 0.323,
+    "eligible_share": true
+   }
+  ],
+  "small_mechanisms_pooled_lt20": [
+   "Exposure to fire",
+   "Acts of violence",
+   "Exposure to, or contact with, a harmful substance",
+   "Injured while handling, lifting or carrying"
+  ],
+  "cross_cell_csv": "ridkind_cross_cell_section_kind_pooled.csv",
+  "display_merged_csv": "ridkind_cross_cell_display_merged.csv"
+ }
+}

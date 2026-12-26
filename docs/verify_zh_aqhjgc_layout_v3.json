@@ -1,0 +1,618 @@
+{
+  "checks": 121,
+  "failed": 0,
+  "pass": true,
+  "pdf_pages": 12,
+  "docx_bytes": 1186442,
+  "pdf_bytes": 842195,
+  "md_sha256": "a3203a5c1a5d7d8bb58ceb28003afabdba05875a86263774e216cf3d925661af",
+  "docx_sha256": "e0cab3895b7e9a13344f7fda4d4278cd56eaafb11a8b4d28fc105917ad1be5d5",
+  "pdf_sha256": "12576b28351aa5d5a26e2f356a678cbe9fbf64324ecceef672a66376e42fbb1a",
+  "checks_detail": [
+    {
+      "name": "md_sha_unchanged",
+      "ok": true,
+      "detail": "a3203a5c1a5d7d8bb58ceb28003afabdba05875a86263774e216cf3d925661af"
+    },
+    {
+      "name": "md_lines_286",
+      "ok": true,
+      "detail": "286"
+    },
+    {
+      "name": "pdf_pages_8_to_16",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "name": "sections_1",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "section_single_column",
+      "ok": true,
+      "detail": "[['1']]"
+    },
+    {
+      "name": "a4_page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "margins_2.5cm",
+      "ok": true,
+      "detail": "[2.5, 2.5, 2.5, 2.5]"
+    },
+    {
+      "name": "title_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "english_title_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "english_title_in_pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cn_classification",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "anonymous_no_author_name",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "anonymous_no_author_pinyin_name",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "anonymous_no_affiliation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "anonymous_no_email",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "anonymous_no_phone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_author_bio_block",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_abstract_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_abstract_4labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_abstract_cjk_250_to_300",
+      "ok": true,
+      "detail": "290"
+    },
+    {
+      "name": "zh_keywords_6",
+      "ok": true,
+      "detail": "安全工程，工伤统计，事故机制，负担错位，致死份额，英国RIDDOR"
+    },
+    {
+      "name": "zh_keywords_first_safety_engineering",
+      "ok": true,
+      "detail": "安全工程"
+    },
+    {
+      "name": "zh_keywords_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "en_abstract_4labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "en_abstract_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "en_abstract_words_recorded",
+      "ok": true,
+      "detail": "262"
+    },
+    {
+      "name": "en_keywords_6",
+      "ok": true,
+      "detail": "Safety engineering; Occupational injury statistics; Accident mechanism; Burden mismatch; Fatal share; RIDDOR"
+    },
+    {
+      "name": "en_keywords_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all_body_paragraphs_present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "heading:1 引言",
+      "ok": true,
+      "detail": "1 引言"
+    },
+    {
+      "name": "heading:2 数据与方法",
+      "ok": true,
+      "detail": "2 数据与方法"
+    },
+    {
+      "name": "heading:3 结果",
+      "ok": true,
+      "detail": "3 结果"
+    },
+    {
+      "name": "heading:4 讨论",
+      "ok": true,
+      "detail": "4 讨论"
+    },
+    {
+      "name": "heading:5 结论",
+      "ok": true,
+      "detail": "5 结论"
+    },
+    {
+      "name": "heading:声明",
+      "ok": true,
+      "detail": "声明"
+    },
+    {
+      "name": "heading:2.1 数据来源与口径",
+      "ok": true,
+      "detail": "2.1 数据来源与口径"
+    },
+    {
+      "name": "heading:2.2 指标与统计方法",
+      "ok": true,
+      "detail": "2.2 指标与统计方法"
+    },
+    {
+      "name": "heading:2.3 外部对照与敏感性",
+      "ok": true,
+      "detail": "2.3 外部对照与敏感性"
+    },
+    {
+      "name": "heading:2.4 报告规范与定位",
+      "ok": true,
+      "detail": "2.4 报告规范与定位"
+    },
+    {
+      "name": "heading:3.1 总体水平与年度变化",
+      "ok": true,
+      "detail": "3.1 总体水平与年度变化"
+    },
+    {
+      "name": "heading:3.2 事故机制维度的报告口径致死份额梯度与负担错位",
+      "ok": true,
+      "detail": "3.2 事故机制维度的报告口径致死份额梯度与负担错位"
+    },
+    {
+      "name": "heading:3.3 行业维度的负担错位",
+      "ok": true,
+      "detail": "3.3 行业维度的负担错位"
+    },
+    {
+      "name": "heading:3.4 2014/15至2024/25年致命变化的构成分解",
+      "ok": true,
+      "detail": "3.4 2014/15至2024/25年致命变化的构成分解"
+    },
+    {
+      "name": "heading:3.5 敏感性分析与外部对照",
+      "ok": true,
+      "detail": "3.5 敏感性分析与外部对照"
+    },
+    {
+      "name": "heading:3.6 交叉格最小计数与合并展示",
+      "ok": true,
+      "detail": "3.6 交叉格最小计数与合并展示"
+    },
+    {
+      "name": "heading:4.1 主要发现",
+      "ok": true,
+      "detail": "4.1 主要发现"
+    },
+    {
+      "name": "heading:4.2 可能解释与竞争性解释",
+      "ok": true,
+      "detail": "4.2 可能解释与竞争性解释"
+    },
+    {
+      "name": "heading:4.3 与既有研究的关系",
+      "ok": true,
+      "detail": "4.3 与既有研究的关系"
+    },
+    {
+      "name": "heading:4.4 局限与边界",
+      "ok": true,
+      "detail": "4.4 局限与边界"
+    },
+    {
+      "name": "headings_count_20",
+      "ok": true,
+      "detail": "(20, ['1 引言', '2 数据与方法', '3 结果', '4 讨论', '5 结论', '声明', '2.1 数据来源与口径', '2.2 指标与统计方法', '2.3 外部对照与敏感性', '2.4 报告规范与定位', '3.1 总体水平与年度变化', '3.2 事故机制维度的报告口径致死份额梯度与负担错位', '3.3 行业维度的负担错位', '3.4 2014/15至2024/25年致命变化的构成分解', '3.5 敏感性分析与外部对照', '3.6 交叉格最小计数与合并展示', '4.1 主要发现', '4.2 可能解释与竞争性解释', '4.3 与既有研究的关系', '4.4 局限与边界'])"
+    },
+    {
+      "name": "omml_formula_count_3",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "omml_contains_fractions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_linear_latex_residue",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "formula_labels_1_2_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "superscript_citation_runs_ge_20",
+      "ok": true,
+      "detail": "38"
+    },
+    {
+      "name": "superscript_citation_runs_match_md",
+      "ok": true,
+      "detail": "(38, 38)"
+    },
+    {
+      "name": "refs_22",
+      "ok": true,
+      "detail": "22"
+    },
+    {
+      "name": "all_refs_in_docx",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "refs_numbering_1_to_22",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_refs_english_lines_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "zh_refs_english_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_refs_selfcite_zh_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "zh_refs_selfcite_en_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "cn_refs_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "repo_url_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tables_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "table_rows_pattern",
+      "ok": true,
+      "detail": "[17, 15, 3]"
+    },
+    {
+      "name": "tables_have_content",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "md_tables_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "table1_cells_match_md",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "table2_cells_match_md",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "table3_cells_match_md",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "t1_drowning_row",
+      "ok": true,
+      "detail": "溺亡与窒息 Drowning or asphyxiation|41|98|29.496（22.55–37.55）|2.74|0.01|2.73"
+    },
+    {
+      "name": "t1_falls_row",
+      "ok": true,
+      "detail": "高处坠落 Falls from a height|404|57,031|0.703（0.64–0.78）|26.99|7.91|19.08"
+    },
+    {
+      "name": "t2_construction_row",
+      "ok": true,
+      "detail": "F 建筑 Construction|424|47,972|0.876（0.80–0.96）|28.32|6.66|21.66"
+    },
+    {
+      "name": "t2_health_row",
+      "ok": true,
+      "detail": "Q 卫生与社会工作 Human health and social work|13|132,029|0.010（0.01–0.02）|0.87|18.32|-17.45"
+    },
+    {
+      "name": "t3_industry_row",
+      "ok": true,
+      "detail": "行业层（14个主行业）|142|128|-14|-33.24|29.23|-9.99"
+    },
+    {
+      "name": "t3_mechanism_row",
+      "ok": true,
+      "detail": "机制层（16类机制）|142|128|-14|-26.02|20.40|-8.37"
+    },
+    {
+      "name": "tables_three_line_all",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "table_cell_font_8pt",
+      "ok": true,
+      "detail": "[8.0]"
+    },
+    {
+      "name": "table_header_repeat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "table_rows_cant_split",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "table_total_width_le_16cm",
+      "ok": true,
+      "detail": "[15.59, 15.89, 15.14]"
+    },
+    {
+      "name": "images_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "images_width_15.0cm",
+      "ok": true,
+      "detail": "[15.0, 15.0, 15.0]"
+    },
+    {
+      "name": "image_heights_ratio",
+      "ok": true,
+      "detail": "[13.08, 13.79, 12.21]"
+    },
+    {
+      "name": "media_3_files",
+      "ok": true,
+      "detail": "['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png']"
+    },
+    {
+      "name": "media_match_source_png",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "fig_caption_zh_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_en_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_pair_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_zh_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_en_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_pair_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_zh_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_en_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_pair_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_sources_mentioned",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:伦理审批与知情同意：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:数据与代码可用性：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:利益冲突：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:基金：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:作者贡献：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:人工智能使用披露：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "repo_statement_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "supp_items_4",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "supp_items_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_md_artifacts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_todo_placeholders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_title_page1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_tables_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_figures_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_no_author_name",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_no_todo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_all_pages_have_content",
+      "ok": true,
+      "detail": "[2871, 1959, 1561, 2420, 2558, 2254, 1690, 1698, 4110, 396, 283, 361]"
+    },
+    {
+      "name": "all_body_paragraphs_in_pdf",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "pdf_total_images_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "pdf_page_numbers_1_to_n",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_no_text_overflow_right",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "pdf_no_text_overflow_left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "pdf_no_text_overflow_bottom",
+      "ok": true,
+      "detail": "[]"
+    }
+  ]
+}

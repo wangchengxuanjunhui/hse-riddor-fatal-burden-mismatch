@@ -1,0 +1,146 @@
+{
+  "checks": [
+    {
+      "name": "S1 12 个年度行",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "name": "S1 合计行 1 行",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "S1 2024/25 人数",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 2025/26p 人数",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 合计致命与非致死",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 合计份额",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S2 Part A 224 行",
+      "ok": true,
+      "detail": "224"
+    },
+    {
+      "name": "S2 Part B 35 行",
+      "ok": true,
+      "detail": "35"
+    },
+    {
+      "name": "S2 致命合计",
+      "ok": true,
+      "detail": "1497"
+    },
+    {
+      "name": "S2 非致死合计",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S2 达门槛格 21",
+      "ok": true,
+      "detail": "21"
+    },
+    {
+      "name": "S2 建筑高处坠落格",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S2 建筑车辆撞击格",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S4 四种口径汇总 4 行",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "S4 主分析 BMI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S4 雇员口径 BMI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S4 含 2025/26p 汇总",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S4 剔疫情年汇总",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S4 机制层结果 4 块",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "S4 行业层结果 4 块",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "S4 机制块 16 行",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "name": "S4 机制块 16 行",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "name": "S4 机制块 16 行",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "name": "S4 机制块 16 行",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "name": "S4 行业块 14 行",
+      "ok": true,
+      "detail": "14"
+    },
+    {
+      "name": "S4 行业块 14 行",
+      "ok": true,
+      "detail": "14"
+    },
+    {
+      "name": "S4 行业块 14 行",
+      "ok": true,
+      "detail": "14"
+    },
+    {
+      "name": "S4 行业块 14 行",
+      "ok": true,
+      "detail": "14"
+    }
+  ],
+  "n_checks": 28,
+  "n_fail": 0
+}

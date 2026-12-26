@@ -1,0 +1,14 @@
+﻿block,year_or_layer,fatal_workers,nonfatal_employees,fatal_share_pct,ci_low_pct,ci_high_pct,nonfatal_change_effect,lethality_change_effect,interaction_effect,delta_fatal
+annual,2014/15,142,75919,0.1867,0.1584,0.22,,,,
+annual,2015/16,147,72029,0.2037,0.1733,0.2393,,,,
+annual,2016/17,135,69912,0.1927,0.1629,0.2281,,,,
+annual,2017/18,141,70452,0.1997,0.1694,0.2355,,,,
+annual,2018/19,149,69306,0.2145,0.1828,0.2518,,,,
+annual,2019/20,113,65543,0.1721,0.1432,0.2069,,,,
+annual,2020/21,145,51229,0.2822,0.2399,0.332,,,,
+annual,2021/22,123,62481,0.1965,0.1647,0.2343,,,,
+annual,2022/23,136,61406,0.221,0.1869,0.2613,,,,
+annual,2023/24,138,62410,0.2206,0.1868,0.2606,,,,
+annual,2024/25,128,59931,0.2131,0.1793,0.2533,,,,
+shift_share_industry,industry(14 sections),,,,,,-33.242,29.234,-9.992,-14
+shift_share_mechanism,mechanism(16 kinds),,,,,,-26.023,20.398,-8.374,-14

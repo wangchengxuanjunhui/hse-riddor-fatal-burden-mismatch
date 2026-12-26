@@ -1,0 +1,80 @@
+{
+ "source_files": {
+  "ridkind.xlsx": "HSE RIDKIND published 2026-11-19, cached 2026-12-26",
+  "ridind.xlsx": "HSE RIDIND published 2026-11-19, cached 2026-12-26"
+ },
+ "years": [
+  "2014/15",
+  "2015/16",
+  "2016/17",
+  "2017/18",
+  "2018/19",
+  "2019/20",
+  "2020/21",
+  "2021/22",
+  "2022/23",
+  "2023/24",
+  "2024/25",
+  "2025/26"
+ ],
+ "main_sections": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J-N",
+  "O",
+  "P",
+  "Q",
+  "R-U"
+ ],
+ "panel_rows": 3060,
+ "year_total_rows": 12,
+ "ridind_rows": 180,
+ "closure_all_zero": true,
+ "z_nonzero": [
+  "2025/26"
+ ],
+ "section_names": {
+  "A": "Agriculture, forestry and fishing",
+  "B": "Mining and quarrying",
+  "C": "Manufacturing",
+  "D": "Electricity, gas, steam and air conditioning supply",
+  "E": "Water supply; sewerage, waste management and remediation activities",
+  "F": "Construction",
+  "G": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+  "H": "Transportation and storage",
+  "I": "Accommodation and food service activities",
+  "J-N": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+  "O": "Public administration and defence; compulsory social security",
+  "P": "Education",
+  "Q": "Human health and social work activities",
+  "R-U": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",
+  "A-U": "All industries",
+  "Z": "Missing industry"
+ },
+ "kinds": [
+  "All accident kinds",
+  "Contact with moving machinery",
+  "Struck by moving, including flying/falling, object",
+  "Struck by moving vehicle",
+  "Strike against something fixed or stationary",
+  "Injured while handling, lifting or carrying",
+  "Slips, trips or falls on same level",
+  "Falls from a height",
+  "Trapped by something collapsing/overturning",
+  "Drowning or asphyxiation",
+  "Exposure to, or contact with, a harmful substance",
+  "Exposure to fire",
+  "Exposure to an explosion",
+  "Contact with electricity or electrical discharge",
+  "Injured by an animal",
+  "Acts of violence",
+  "Other kind of accident"
+ ]
+}

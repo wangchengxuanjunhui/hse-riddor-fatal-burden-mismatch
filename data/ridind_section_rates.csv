@@ -1,0 +1,181 @@
+﻿year,year_status,section,section_name,fatal_count,fatal_rate_per_100k_workers,fatal_rate_per_100k_employees,fatal_rate_per_100k_self_employed,nonfatal_count,nonfatal_rate_per_100k_employees,nonfatal_rate_specified_per_100k_employees,nonfatal_rate_over7_per_100k_employees
+2014/15,final,ALL,All industries,142,0.46,0.37,0.93,75919,292.0,69.0,223.0
+2014/15,final,A,"Agriculture, forestry and fishing",32,8.84,7.46,10.12,911,523.0,204.0,318.0
+2014/15,final,B,Mining and quarrying,1,0.71,0.77,0.0,223,205.0,59.0,146.0
+2014/15,final,C,Manufacturing,18,0.62,0.56,1.42,13479,501.0,110.0,391.0
+2014/15,final,D,"Electricity, gas, steam and air conditioning supply",1,0.55,0.58,0.0,325,190.0,65.0,125.0
+2014/15,final,E,"Water supply; sewerage, waste management and remediation activities",5,2.45,2.05,10.79,2237,1146.0,280.0,866.0
+2014/15,final,F,Construction,35,1.63,1.86,1.28,5150,399.0,138.0,260.0
+2014/15,final,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,10,0.25,0.19,0.7,9730,268.0,59.0,209.0
+2014/15,final,H,Transportation and storage,16,1.09,0.83,2.25,9791,862.0,176.0,686.0
+2014/15,final,I,Accommodation and food service activities,1,0.06,0.07,0.0,5367,359.0,77.0,282.0
+2014/15,final,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",11,0.17,0.22,0.0,3367,67.0,19.0,48.0
+2014/15,final,O,Public administration and defence; compulsory social security,3,0.16,0.17,0.0,4120,231.0,54.0,177.0
+2014/15,final,P,Education,3,0.09,0.07,0.35,4231,141.0,50.0,90.0
+2014/15,final,Q,Human health and social work activities,2,0.05,0.05,0.0,13290,354.0,63.0,291.0
+2014/15,final,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",4,0.21,0.24,0.17,3698,294.0,89.0,205.0
+2015/16,final,ALL,All industries,147,0.47,0.41,0.79,72029,272.0,68.0,204.0
+2015/16,final,A,"Agriculture, forestry and fishing",27,7.72,5.93,9.4,892,529.0,203.0,326.0
+2015/16,final,B,Mining and quarrying,2,1.45,1.62,0.0,154,146.0,47.0,100.0
+2015/16,final,C,Manufacturing,28,0.96,0.97,0.86,12753,475.0,106.0,369.0
+2015/16,final,D,"Electricity, gas, steam and air conditioning supply",1,0.55,0.58,0.0,316,185.0,61.0,124.0
+2015/16,final,E,"Water supply; sewerage, waste management and remediation activities",7,3.32,3.49,0.0,2140,1067.0,268.0,799.0
+2015/16,final,F,Construction,47,2.12,2.35,1.78,4990,379.0,134.0,245.0
+2015/16,final,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,4,0.1,0.11,0.0,9006,245.0,58.0,187.0
+2015/16,final,H,Transportation and storage,13,0.85,1.03,0.0,9278,788.0,165.0,622.0
+2015/16,final,I,Accommodation and food service activities,1,0.06,0.07,0.0,5350,348.0,76.0,272.0
+2015/16,final,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",7,0.11,0.08,0.21,3092,60.0,17.0,43.0
+2015/16,final,O,Public administration and defence; compulsory social security,3,0.16,0.17,0.0,3931,217.0,56.0,161.0
+2015/16,final,P,Education,1,0.03,0.03,0.0,4158,135.0,52.0,83.0
+2015/16,final,Q,Human health and social work activities,1,0.02,0.03,0.0,12504,325.0,60.0,265.0
+2015/16,final,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",5,0.25,0.3,0.16,3465,260.0,92.0,168.0
+2016/17,final,ALL,All industries,135,0.42,0.37,0.7,69912,262.0,65.0,197.0
+2016/17,final,A,"Agriculture, forestry and fishing",26,7.31,3.84,10.98,836,458.0,178.0,280.0
+2016/17,final,B,Mining and quarrying,5,4.1,4.6,0.0,157,167.0,54.0,113.0
+2016/17,final,C,Manufacturing,18,0.63,0.61,0.84,12610,478.0,107.0,371.0
+2016/17,final,D,"Electricity, gas, steam and air conditioning supply",4,2.17,2.35,0.0,300,176.0,59.0,117.0
+2016/17,final,E,"Water supply; sewerage, waste management and remediation activities",14,6.62,7.01,0.0,2134,1069.0,247.0,822.0
+2016/17,final,F,Construction,31,1.42,1.72,0.99,4810,377.0,142.0,235.0
+2016/17,final,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,7,0.17,0.19,0.0,8703,236.0,55.0,181.0
+2016/17,final,H,Transportation and storage,14,0.88,1.01,0.33,9056,739.0,153.0,586.0
+2016/17,final,I,Accommodation and food service activities,2,0.11,0.13,0.0,4834,307.0,67.0,239.0
+2016/17,final,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",7,0.1,0.04,0.34,2891,55.0,17.0,38.0
+2016/17,final,O,Public administration and defence; compulsory social security,4,0.2,0.21,0.0,3886,205.0,49.0,156.0
+2016/17,final,P,Education,1,0.03,0.03,0.0,4038,131.0,48.0,83.0
+2016/17,final,Q,Human health and social work activities,2,0.05,0.05,0.0,12380,328.0,63.0,265.0
+2016/17,final,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",0,0.0,0.0,0.0,3277,241.0,86.0,154.0
+2017/18,final,ALL,All industries,141,0.44,0.36,0.84,70452,261.0,67.0,193.0
+2017/18,final,A,"Agriculture, forestry and fishing",29,8.39,5.79,10.98,796,461.0,179.0,282.0
+2017/18,final,B,Mining and quarrying,4,3.35,2.84,7.24,121,131.0,44.0,86.0
+2017/18,final,C,Manufacturing,15,0.52,0.45,1.23,12513,472.0,105.0,368.0
+2017/18,final,D,"Electricity, gas, steam and air conditioning supply",1,0.51,0.54,0.0,319,171.0,53.0,119.0
+2017/18,final,E,"Water supply; sewerage, waste management and remediation activities",12,5.28,5.56,0.0,2082,965.0,251.0,714.0
+2017/18,final,F,Construction,37,1.6,1.82,1.27,4630,337.0,129.0,208.0
+2017/18,final,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,7,0.17,0.13,0.45,8974,238.0,55.0,183.0
+2017/18,final,H,Transportation and storage,15,0.96,1.19,0.0,9453,801.0,185.0,616.0
+2017/18,final,I,Accommodation and food service activities,1,0.06,0.0,0.56,4844,299.0,68.0,230.0
+2017/18,final,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",11,0.16,0.09,0.4,2961,55.0,18.0,37.0
+2017/18,final,O,Public administration and defence; compulsory social security,7,0.35,0.36,0.0,4127,212.0,53.0,159.0
+2017/18,final,P,Education,0,0.0,0.0,0.0,4070,133.0,51.0,81.0
+2017/18,final,Q,Human health and social work activities,0,0.0,0.0,0.0,12335,322.0,65.0,257.0
+2017/18,final,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",2,0.1,0.15,0.0,3227,243.0,91.0,152.0
+2018/19,final,ALL,All industries,149,0.46,0.39,0.83,69306,254.0,65.0,189.0
+2018/19,final,A,"Agriculture, forestry and fishing",32,9.21,7.94,10.34,809,494.0,204.0,290.0
+2018/19,final,B,Mining and quarrying,0,0.0,0.0,0.0,125,117.0,49.0,69.0
+2018/19,final,C,Manufacturing,26,0.92,0.96,0.42,12432,479.0,109.0,369.0
+2018/19,final,D,"Electricity, gas, steam and air conditioning supply",0,0.0,0.0,0.0,283,159.0,50.0,109.0
+2018/19,final,E,"Water supply; sewerage, waste management and remediation activities",7,3.12,3.32,0.0,2025,961.0,253.0,708.0
+2018/19,final,F,Construction,31,1.36,1.35,1.37,4634,348.0,123.0,225.0
+2018/19,final,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,18,0.44,0.41,0.73,8330,225.0,54.0,171.0
+2018/19,final,H,Transportation and storage,16,1.0,1.18,0.31,9026,751.0,166.0,585.0
+2018/19,final,I,Accommodation and food service activities,1,0.06,0.06,0.0,4765,295.0,65.0,231.0
+2018/19,final,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",13,0.19,0.14,0.34,2921,53.0,17.0,36.0
+2018/19,final,O,Public administration and defence; compulsory social security,0,0.0,0.0,0.0,4235,208.0,55.0,153.0
+2018/19,final,P,Education,1,0.03,0.03,0.0,4421,141.0,53.0,88.0
+2018/19,final,Q,Human health and social work activities,2,0.05,0.05,0.0,12170,311.0,61.0,249.0
+2018/19,final,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",2,0.1,0.07,0.15,3130,234.0,87.0,147.0
+2019/20,final,ALL,All industries,113,0.34,0.28,0.68,65543,238.0,63.0,176.0
+2019/20,final,A,"Agriculture, forestry and fishing",21,6.26,4.25,8.21,818,496.0,206.0,291.0
+2019/20,final,B,Mining and quarrying,0,0.0,0.0,0.0,102,92.0,25.0,66.0
+2019/20,final,C,Manufacturing,13,0.45,0.46,0.41,11523,441.0,102.0,339.0
+2019/20,final,D,"Electricity, gas, steam and air conditioning supply",0,0.0,0.0,0.0,330,193.0,54.0,139.0
+2019/20,final,E,"Water supply; sewerage, waste management and remediation activities",6,2.64,2.32,8.28,1896,880.0,229.0,651.0
+2019/20,final,F,Construction,42,1.82,2.12,1.39,4305,314.0,120.0,195.0
+2019/20,final,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,4,0.1,0.08,0.24,7627,210.0,53.0,157.0
+2019/20,final,H,Transportation and storage,12,0.75,0.94,0.0,8212,686.0,158.0,528.0
+2019/20,final,I,Accommodation and food service activities,1,0.05,0.0,0.54,4574,276.0,63.0,213.0
+2019/20,final,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",8,0.11,0.05,0.33,2777,49.0,16.0,33.0
+2019/20,final,O,Public administration and defence; compulsory social security,3,0.14,0.15,0.0,4020,198.0,50.0,148.0
+2019/20,final,P,Education,1,0.03,0.03,0.0,4293,137.0,51.0,86.0
+2019/20,final,Q,Human health and social work activities,1,0.02,0.03,0.0,11983,300.0,62.0,237.0
+2019/20,final,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",1,0.05,0.07,0.0,3083,229.0,84.0,145.0
+2020/21,final,ALL,All industries,145,0.44,0.32,1.14,51229,185.0,51.0,134.0
+2020/21,final,A,"Agriculture, forestry and fishing",34,11.38,5.85,17.25,735,477.0,207.0,270.0
+2020/21,final,B,Mining and quarrying,0,0.0,0.0,0.0,85,82.0,33.0,49.0
+2020/21,final,C,Manufacturing,19,0.69,0.71,0.45,8873,349.0,89.0,260.0
+2020/21,final,D,"Electricity, gas, steam and air conditioning supply",1,0.54,0.58,0.0,274,158.0,44.0,114.0
+2020/21,final,E,"Water supply; sewerage, waste management and remediation activities",7,2.98,2.71,7.5,1757,794.0,218.0,576.0
+2020/21,final,F,Construction,40,1.91,1.79,2.11,3339,260.0,96.0,164.0
+2020/21,final,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,10,0.26,0.26,0.27,6796,193.0,50.0,142.0
+2020/21,final,H,Transportation and storage,11,0.73,0.81,0.37,6678,578.0,146.0,432.0
+2020/21,final,I,Accommodation and food service activities,4,0.24,0.2,0.63,1771,117.0,33.0,84.0
+2020/21,final,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",16,0.21,0.15,0.48,2005,33.0,11.0,23.0
+2020/21,final,O,Public administration and defence; compulsory social security,1,0.04,0.05,0.0,3101,140.0,35.0,105.0
+2020/21,final,P,Education,0,0.0,0.0,0.0,2696,84.0,36.0,48.0
+2020/21,final,Q,Human health and social work activities,0,0.0,0.0,0.0,11413,282.0,63.0,219.0
+2020/21,final,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",2,0.1,0.0,0.3,1706,130.0,50.0,80.0
+2021/22,final,ALL,All industries,123,0.38,0.3,0.86,62481,225.0,62.0,162.0
+2021/22,final,A,"Agriculture, forestry and fishing",23,8.38,6.29,10.65,696,486.0,204.0,282.0
+2021/22,final,B,Mining and quarrying,1,0.8,0.86,0.0,99,91.0,34.0,57.0
+2021/22,final,C,Manufacturing,22,0.81,0.68,2.5,10766,430.0,105.0,325.0
+2021/22,final,D,"Electricity, gas, steam and air conditioning supply",1,0.52,0.0,9.98,251,138.0,43.0,94.0
+2021/22,final,E,"Water supply; sewerage, waste management and remediation activities",3,1.23,1.3,0.0,1934,835.0,236.0,599.0
+2021/22,final,F,Construction,29,1.42,1.56,1.18,4223,329.0,122.0,206.0
+2021/22,final,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,11,0.3,0.21,1.04,7496,225.0,59.0,166.0
+2021/22,final,H,Transportation and storage,16,1.08,1.22,0.4,7907,688.0,165.0,522.0
+2021/22,final,I,Accommodation and food service activities,0,0.0,0.0,0.0,3679,253.0,74.0,179.0
+2021/22,final,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",13,0.17,0.11,0.43,2532,41.0,13.0,28.0
+2021/22,final,O,Public administration and defence; compulsory social security,1,0.04,0.04,0.0,3580,152.0,38.0,114.0
+2021/22,final,P,Education,0,0.0,0.0,0.0,4787,147.0,60.0,87.0
+2021/22,final,Q,Human health and social work activities,0,0.0,0.0,0.0,11990,288.0,61.0,227.0
+2021/22,final,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",3,0.15,0.23,0.0,2541,195.0,80.0,116.0
+2022/23,final,ALL,All industries,136,0.41,0.33,0.93,61406,217.0,63.0,154.0
+2022/23,final,A,"Agriculture, forestry and fishing",21,7.87,6.76,8.98,696,523.0,247.0,276.0
+2022/23,final,B,Mining and quarrying,3,2.91,3.16,0.0,104,118.0,41.0,77.0
+2022/23,final,C,Manufacturing,15,0.57,0.61,0.0,10457,427.0,111.0,317.0
+2022/23,final,D,"Electricity, gas, steam and air conditioning supply",1,0.57,0.59,0.0,255,151.0,47.0,104.0
+2022/23,final,E,"Water supply; sewerage, waste management and remediation activities",7,2.75,2.05,17.57,1980,813.0,221.0,592.0
+2022/23,final,F,Construction,47,2.2,2.06,2.45,4075,299.0,114.0,185.0
+2022/23,final,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,12,0.33,0.27,0.82,6918,211.0,58.0,153.0
+2022/23,final,H,Transportation and storage,15,0.98,1.11,0.37,8101,688.0,172.0,516.0
+2022/23,final,I,Accommodation and food service activities,2,0.12,0.13,0.0,4022,262.0,75.0,187.0
+2022/23,final,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",8,0.1,0.05,0.36,2655,42.0,15.0,26.0
+2022/23,final,O,Public administration and defence; compulsory social security,2,0.08,0.08,0.0,3506,140.0,38.0,103.0
+2022/23,final,P,Education,0,0.0,0.0,0.0,4951,156.0,64.0,92.0
+2022/23,final,Q,Human health and social work activities,0,0.0,0.0,0.0,11060,264.0,59.0,205.0
+2022/23,final,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",3,0.15,0.08,0.31,2626,199.0,87.0,112.0
+2023/24,final,ALL,All industries,138,0.42,0.31,1.04,62410,220.0,63.0,157.0
+2023/24,final,A,"Agriculture, forestry and fishing",24,7.84,5.54,10.44,700,431.0,191.0,239.0
+2023/24,final,B,Mining and quarrying,0,0.0,0.0,0.0,97,107.0,40.0,67.0
+2023/24,final,C,Manufacturing,16,0.64,0.56,1.44,9922,430.0,110.0,320.0
+2023/24,final,D,"Electricity, gas, steam and air conditioning supply",1,0.57,0.59,0.0,221,131.0,41.0,89.0
+2023/24,final,E,"Water supply; sewerage, waste management and remediation activities",4,1.74,1.81,0.0,1838,834.0,226.0,607.0
+2023/24,final,F,Construction,50,2.38,1.66,3.62,4067,307.0,116.0,191.0
+2023/24,final,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,7,0.2,0.19,0.28,6911,216.0,60.0,156.0
+2023/24,final,H,Transportation and storage,10,0.62,0.74,0.0,8007,642.0,154.0,489.0
+2023/24,final,I,Accommodation and food service activities,4,0.24,0.26,0.0,4276,282.0,78.0,204.0
+2023/24,final,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",14,0.18,0.17,0.21,2687,41.0,14.0,28.0
+2023/24,final,O,Public administration and defence; compulsory social security,2,0.07,0.08,0.0,3971,151.0,39.0,112.0
+2023/24,final,P,Education,0,0.0,0.0,0.0,5287,164.0,65.0,99.0
+2023/24,final,Q,Human health and social work activities,2,0.04,0.05,0.0,11499,268.0,61.0,208.0
+2023/24,final,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",4,0.2,0.29,0.0,2927,215.0,90.0,125.0
+2024/25,revised,ALL,All industries,128,0.38,0.28,1.01,59931,211.0,64.0,147.0
+2024/25,revised,A,"Agriculture, forestry and fishing",23,8.23,5.05,11.37,735,530.0,259.0,271.0
+2024/25,revised,B,Mining and quarrying,1,0.83,0.89,0.0,90,86.0,40.0,46.0
+2024/25,revised,C,Manufacturing,11,0.42,0.45,0.0,8927,366.0,102.0,264.0
+2024/25,revised,D,"Electricity, gas, steam and air conditioning supply",0,0.0,0.0,0.0,261,153.0,40.0,113.0
+2024/25,revised,E,"Water supply; sewerage, waste management and remediation activities",4,1.65,1.29,11.51,1854,795.0,219.0,576.0
+2024/25,revised,F,Construction,35,1.66,1.28,2.31,3749,282.0,115.0,166.0
+2024/25,revised,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,13,0.38,0.32,0.88,6708,216.0,63.0,153.0
+2024/25,revised,H,Transportation and storage,17,1.08,1.0,1.49,7742,653.0,164.0,489.0
+2024/25,revised,I,Accommodation and food service activities,1,0.06,0.07,0.0,3823,251.0,79.0,173.0
+2024/25,revised,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",14,0.18,0.14,0.34,2633,41.0,15.0,26.0
+2024/25,revised,O,Public administration and defence; compulsory social security,0,0.0,0.0,0.0,4181,163.0,41.0,121.0
+2024/25,revised,P,Education,1,0.03,0.03,0.0,5081,153.0,67.0,86.0
+2024/25,revised,Q,Human health and social work activities,3,0.06,0.07,0.0,11405,266.0,59.0,207.0
+2024/25,revised,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",5,0.25,0.22,0.3,2742,202.0,94.0,108.0
+2025/26,provisional,ALL,All industries,126,0.37,0.3,0.8,58298,203.0,59.0,144.0
+2025/26,provisional,A,"Agriculture, forestry and fishing",22,8.09,4.93,11.54,704,496.0,205.0,291.0
+2025/26,provisional,B,Mining and quarrying,2,1.86,1.93,0.0,99,106.0,45.0,61.0
+2025/26,provisional,C,Manufacturing,18,0.7,0.72,0.45,8965,382.0,104.0,277.0
+2025/26,provisional,D,"Electricity, gas, steam and air conditioning supply",1,0.54,0.57,0.0,217,124.0,36.0,88.0
+2025/26,provisional,E,"Water supply; sewerage, waste management and remediation activities",6,2.37,2.49,0.0,1835,760.0,204.0,556.0
+2025/26,provisional,F,Construction,25,1.23,1.09,1.46,3672,287.0,108.0,179.0
+2025/26,provisional,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,7,0.2,0.22,0.0,6289,202.0,57.0,145.0
+2025/26,provisional,H,Transportation and storage,15,0.94,1.07,0.35,7478,617.0,153.0,464.0
+2025/26,provisional,I,Accommodation and food service activities,4,0.22,0.19,0.55,3819,237.0,74.0,162.0
+2025/26,provisional,J-N,"Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",12,0.15,0.09,0.41,2484,39.0,14.0,25.0
+2025/26,provisional,O,Public administration and defence; compulsory social security,4,0.14,0.14,0.0,3808,135.0,35.0,100.0
+2025/26,provisional,P,Education,3,0.08,0.09,0.0,4741,143.0,59.0,84.0
+2025/26,provisional,Q,Human health and social work activities,0,0.0,0.0,0.0,11699,274.0,58.0,216.0
+2025/26,provisional,R-U,"Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",6,0.28,0.14,0.56,2488,174.0,77.0,96.0

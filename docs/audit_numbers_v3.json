@@ -1,0 +1,1211 @@
+{
+ "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-HSE机制致死\\Manuscript_zh_v3_安全与环境工程.md",
+ "source_json": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-HSE机制致死\\results_stage2.json",
+ "source_csv_cross": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-HSE机制致死\\ridkind_cross_cell_section_kind_pooled.csv",
+ "n_checks": 109,
+ "n_pass": 109,
+ "n_fail": 0,
+ "abstract_missing_in_body": [],
+ "failures": [],
+ "checks": [
+  {
+   "id": "A1",
+   "claim": "主样本致命 1,497",
+   "expected": "1497",
+   "status": "PASS"
+  },
+  {
+   "id": "A2",
+   "claim": "雇员 1,015 / 自雇 482",
+   "expected": "1015/482",
+   "status": "PASS"
+  },
+  {
+   "id": "A3",
+   "claim": "非致死 720,618",
+   "expected": "720618",
+   "status": "PASS"
+  },
+  {
+   "id": "A4",
+   "claim": "总致死份额 0.207% 与 CI 0.197 至 0.218",
+   "expected": "0.207 [0.197,0.218]",
+   "status": "PASS"
+  },
+  {
+   "id": "A5",
+   "claim": "每 482.4 例报告伤害对应 1 例死亡",
+   "expected": "482.4",
+   "status": "PASS"
+  },
+  {
+   "id": "A6",
+   "claim": "雇员口径致死份额 0.141%",
+   "expected": "0.141",
+   "status": "PASS"
+  },
+  {
+   "id": "A7",
+   "claim": "2014/15 年度 142、75,919、0.1867% CI 0.158–0.220",
+   "expected": [
+    142,
+    75919,
+    0.1867,
+    [
+     0.1584,
+     0.22
+    ]
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "A8",
+   "claim": "2024/25 年度降幅 -9.9% 与 -21.1%、+0.0264 pp",
+   "expected": {
+    "from_year": "2014/15",
+    "to_year": "2024/25",
+    "fatal_workers": {
+     "from": 142,
+     "to": 128,
+     "change": -14,
+     "pct": -9.9
+    },
+    "nonfatal_employees": {
+     "from": 75919,
+     "to": 59931,
+     "change": -15988,
+     "pct": -21.1
+    },
+    "fatal_share_pct": {
+     "from": 0.1867,
+     "to": 0.2131,
+     "change_pp": 0.0264
+    }
+   },
+   "status": "PASS"
+  },
+  {
+   "id": "A9",
+   "claim": "2024/25 年度 0.2131% CI 0.179–0.253",
+   "expected": [
+    0.2131,
+    [
+     0.1793,
+     0.2533
+    ]
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "A10",
+   "claim": "2020/21 年 51,229 人、0.2822% CI 0.240–0.332 峰值",
+   "expected": [
+    51229,
+    0.2822,
+    [
+     0.2399,
+     0.332
+    ]
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "A11",
+   "claim": "2025/26p 126、58,298、0.2157%",
+   "expected": [
+    126,
+    58298,
+    0.2157
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1N",
+   "claim": "表1 行数 16",
+   "expected": 16,
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Falls from a height",
+   "claim": "表1 Falls from a height",
+   "expected": [
+    404,
+    57031,
+    0.703,
+    26.99,
+    7.91,
+    19.08
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Struck by moving vehicle",
+   "claim": "表1 Struck by moving vehicle",
+   "expected": [
+    270,
+    15804,
+    1.68,
+    18.04,
+    2.19,
+    15.85
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Struck by moving, includ",
+   "claim": "表1 Struck by moving, including flying/falling, object",
+   "expected": [
+    215,
+    73979,
+    0.29,
+    14.36,
+    10.27,
+    4.09
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Trapped by something col",
+   "claim": "表1 Trapped by something collapsing/overturning",
+   "expected": [
+    154,
+    2589,
+    5.614,
+    10.29,
+    0.36,
+    9.93
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Contact with moving mach",
+   "claim": "表1 Contact with moving machinery",
+   "expected": [
+    123,
+    26270,
+    0.466,
+    8.22,
+    3.65,
+    4.57
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Contact with electricity",
+   "claim": "表1 Contact with electricity or electrical discharge",
+   "expected": [
+    59,
+    2133,
+    2.692,
+    3.94,
+    0.3,
+    3.64
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Other kind of accident",
+   "claim": "表1 Other kind of accident",
+   "expected": [
+    52,
+    85486,
+    0.061,
+    3.47,
+    11.86,
+    -8.39
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Injured by an animal",
+   "claim": "表1 Injured by an animal",
+   "expected": [
+    50,
+    7247,
+    0.685,
+    3.34,
+    1.01,
+    2.33
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Drowning or asphyxiation",
+   "claim": "表1 Drowning or asphyxiation",
+   "expected": [
+    41,
+    98,
+    29.496,
+    2.74,
+    0.01,
+    2.73
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Exposure to an explosion",
+   "claim": "表1 Exposure to an explosion",
+   "expected": [
+    30,
+    472,
+    5.976,
+    2.0,
+    0.07,
+    1.93
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Strike against something",
+   "claim": "表1 Strike against something fixed or stationary",
+   "expected": [
+    28,
+    25897,
+    0.108,
+    1.87,
+    3.59,
+    -1.72
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Slips, trips or falls on",
+   "claim": "表1 Slips, trips or falls on same level",
+   "expected": [
+    22,
+    214438,
+    0.01,
+    1.47,
+    29.76,
+    -28.29
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Exposure to fire",
+   "claim": "表1 Exposure to fire",
+   "expected": [
+    15,
+    1689,
+    0.88,
+    1.0,
+    0.23,
+    0.77
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Acts of violence",
+   "claim": "表1 Acts of violence",
+   "expected": [
+    14,
+    57406,
+    0.024,
+    0.94,
+    7.97,
+    -7.03
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Exposure to, or contact ",
+   "claim": "表1 Exposure to, or contact with, a harmful substance",
+   "expected": [
+    13,
+    7755,
+    0.167,
+    0.87,
+    1.08,
+    -0.21
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1-Injured while handling, ",
+   "claim": "表1 Injured while handling, lifting or carrying",
+   "expected": [
+    7,
+    142324,
+    0.005,
+    0.47,
+    19.75,
+    -19.28
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T1M",
+   "claim": "表1 16 行全部匹配",
+   "expected": 16,
+   "status": "PASS"
+  },
+  {
+   "id": "T2N",
+   "claim": "表2 行数 14",
+   "expected": 14,
+   "status": "PASS"
+  },
+  {
+   "id": "T2-A",
+   "claim": "表2 A",
+   "expected": [
+    292,
+    8624,
+    3.275,
+    19.51,
+    1.2,
+    18.31
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-B",
+   "claim": "表2 B",
+   "expected": [
+    17,
+    1357,
+    1.237,
+    1.14,
+    0.19,
+    0.95
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-C",
+   "claim": "表2 C",
+   "expected": [
+    201,
+    124255,
+    0.162,
+    13.43,
+    17.24,
+    -3.81
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-D",
+   "claim": "表2 D",
+   "expected": [
+    11,
+    3135,
+    0.35,
+    0.73,
+    0.44,
+    0.29
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-E",
+   "claim": "表2 E",
+   "expected": [
+    76,
+    21877,
+    0.346,
+    5.08,
+    3.04,
+    2.04
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-F",
+   "claim": "表2 F",
+   "expected": [
+    424,
+    47972,
+    0.876,
+    28.32,
+    6.66,
+    21.66
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-G",
+   "claim": "表2 G",
+   "expected": [
+    103,
+    87199,
+    0.118,
+    6.88,
+    12.1,
+    -5.22
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-H",
+   "claim": "表2 H",
+   "expected": [
+    155,
+    93251,
+    0.166,
+    10.35,
+    12.94,
+    -2.59
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-I",
+   "claim": "表2 I",
+   "expected": [
+    18,
+    47305,
+    0.038,
+    1.2,
+    6.56,
+    -5.36
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-J-N",
+   "claim": "表2 J-N",
+   "expected": [
+    122,
+    30521,
+    0.398,
+    8.15,
+    4.24,
+    3.91
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-O",
+   "claim": "表2 O",
+   "expected": [
+    26,
+    42658,
+    0.061,
+    1.74,
+    5.92,
+    -4.18
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-P",
+   "claim": "表2 P",
+   "expected": [
+    8,
+    48013,
+    0.017,
+    0.53,
+    6.66,
+    -6.13
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-Q",
+   "claim": "表2 Q",
+   "expected": [
+    13,
+    132029,
+    0.01,
+    0.87,
+    18.32,
+    -17.45
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2-R-U",
+   "claim": "表2 R-U",
+   "expected": [
+    31,
+    32422,
+    0.096,
+    2.07,
+    4.5,
+    -2.43
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T2M",
+   "claim": "表2 14 行全部匹配",
+   "expected": 14,
+   "status": "PASS"
+  },
+  {
+   "id": "T3N",
+   "claim": "表3 行数 2",
+   "expected": 2,
+   "status": "PASS"
+  },
+  {
+   "id": "T3-industry",
+   "claim": "表3 industry",
+   "expected": [
+    142,
+    128,
+    -14,
+    -33.24,
+    29.23,
+    -9.99
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "T3-mechanism",
+   "claim": "表3 mechanism",
+   "expected": [
+    142,
+    128,
+    -14,
+    -26.02,
+    20.4,
+    -8.37
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "B1",
+   "claim": "溺亡与窒息 29.496% (41/139) CI 22.55–37.55",
+   "expected": [
+    41,
+    139,
+    29.496,
+    22.55,
+    37.55
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "B2",
+   "claim": "爆炸 30/502 CI 4.22–8.40；挤压 154/2,743 CI 4.81–6.54；电击 59/2,192 CI 2.09–3.46",
+   "expected": "5.976/5.614/2.692",
+   "status": "PASS"
+  },
+  {
+   "id": "B3",
+   "claim": "高处坠落 404 人（占致命 26.99%）、致死份额 0.703%、排第七",
+   "expected": "高处坠落 404 人（占致命 26.99%），其致死份额为 0.703%，只排第七位",
+   "status": "PASS"
+  },
+  {
+   "id": "B4",
+   "claim": "车辆 270（18.04%，1.68%）与物体打击 215（14.36%，0.29%）",
+   "expected": "车辆撞击 270 人（18.04%，致死份额 1.68%）与飞来或移动物体打击 215 人（14.36%，0.29%）",
+   "status": "PASS"
+  },
+  {
+   "id": "B5",
+   "claim": "最低四项：搬运 0.005%、滑倒 0.01%、暴力 0.024%、其他 0.061%",
+   "expected": "致死份额最低的机制是搬运与提举 0.005%，滑倒与绊倒 0.01%，暴力 0.024%，其他事故 0.061%",
+   "status": "PASS"
+  },
+  {
+   "id": "B6",
+   "claim": "滑倒 29.76% + 搬运 19.75% = 49.51%",
+   "expected": 49.51,
+   "status": "PASS"
+  },
+  {
+   "id": "B7",
+   "claim": "机制错位差前三正向 +19.08/+15.85/+9.93",
+   "expected": "高处坠落 +19.08 个百分点、车辆撞击 +15.85 个百分点与挤压 +9.93 个百分点",
+   "status": "PASS"
+  },
+  {
+   "id": "B8",
+   "claim": "机制错位差前三负向（JSON top_negative）",
+   "expected": "-28.29、-19.28、-8.39",
+   "status": "PASS"
+  },
+  {
+   "id": "B9",
+   "claim": "机制 BMI 64.92 与 Spearman -0.065",
+   "expected": [
+    64.92,
+    -0.065
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "B10",
+   "claim": "11 年致命不足 20 的机制四项",
+   "expected": "11 年致命人数不足 20 的机制有火灾 15 人、暴力 14 人、有害物质 13 人与搬运 7 人",
+   "status": "PASS"
+  },
+  {
+   "id": "B11",
+   "claim": "小计数机制清单与 JSON 一致",
+   "expected": [
+    "Acts of violence",
+    "Exposure to fire",
+    "Exposure to, or contact with, a harmful substance",
+    "Injured while handling, lifting or carrying"
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "C1",
+   "claim": "行业最高致死份额 A/B/F",
+   "expected": "农业、林业与渔业 3.275%（292/8,916，95% CI 2.92 至 3.67），其次为采矿与采石 1.237%（17/1,374，95% CI 0.77 至 1.97）与建筑业 0.876%（424/48,396，95% CI 0.80 至 0.96）",
+   "status": "PASS"
+  },
+  {
+   "id": "C2",
+   "claim": "行业最低 P/Q",
+   "expected": "最低的是教育 0.017% 与卫生与社会工作 0.010%",
+   "status": "PASS"
+  },
+  {
+   "id": "C3",
+   "claim": "F 28.32 vs 6.66 +21.66；A 19.51 vs 1.20 +18.31；Q 18.32% 132,029 vs 0.87% 13 -17.45",
+   "expected": "建筑业占全部致命 28.32%，占全部非致死 6.66%，错位差 +21.66 个百分点，为正向最大。农业占致命 19.51% 而占非致死 1.20%，差 +18.31 个百分点。卫生与社会工作占非致死 18.32%（132,029 人）却只占致命 0.87%（13 人），错位差 -17.45 个百分点，为负向最大",
+   "status": "PASS"
+  },
+  {
+   "id": "C4",
+   "claim": "负向行业清单 8 个",
+   "expected": "制造、运输、批发零售、住宿餐饮、公共管理、教育、卫生与社会工作及 R-U 的错位差均为负，分别为 -3.81、-2.59、-5.22、-5.36、-4.18、-6.13、-17.45 与 -2.43 个百分点",
+   "status": "PASS"
+  },
+  {
+   "id": "C5",
+   "claim": "行业 BMI 47.16 与 Spearman 0.163",
+   "expected": [
+    47.16,
+    0.163
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "C6",
+   "claim": "2024/25 单年 F/A/Q 份额与计数（128 推导 35/23/3）",
+   "expected": [
+    27.34,
+    6.26,
+    17.97,
+    1.23,
+    2.34,
+    19.03
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "D1",
+   "claim": "行业层 A -9 (32→23, 911→735, -6.18, -3.49)",
+   "expected": {
+    "industry": "A",
+    "fatal_2014_15": 32,
+    "fatal_2024_25": 23,
+    "delta_fatal": -9,
+    "nonfatal_2014_15": 911,
+    "nonfatal_2024_25": 735,
+    "delta_nonfatal": -176,
+    "lethality_ratio_2014_15": 0.035126,
+    "lethality_ratio_2024_25": 0.031293,
+    "nonfatal_change_effect": -6.182,
+    "lethality_change_effect": -3.493,
+    "interaction_effect": 0.675
+   },
+   "status": "PASS"
+  },
+  {
+   "id": "D2",
+   "claim": "行业层 C -7 (18→11, 13,479→8,927, -6.08, -1.39)",
+   "expected": {
+    "industry": "C",
+    "fatal_2014_15": 18,
+    "fatal_2024_25": 11,
+    "delta_fatal": -7,
+    "nonfatal_2014_15": 13479,
+    "nonfatal_2024_25": 8927,
+    "delta_nonfatal": -4552,
+    "lethality_ratio_2014_15": 0.001335,
+    "lethality_ratio_2024_25": 0.001232,
+    "nonfatal_change_effect": -6.079,
+    "lethality_change_effect": -1.391,
+    "interaction_effect": 0.47
+   },
+   "status": "PASS"
+  },
+  {
+   "id": "D3",
+   "claim": "G +3 与 J-N +3（+8.86/+6.90 致死比效应）",
+   "expected": [
+    3,
+    3,
+    8.857,
+    6.903
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "D4",
+   "claim": "F 0（35→35；-9.52, +13.08, -3.56）",
+   "expected": {
+    "industry": "F",
+    "fatal_2014_15": 35,
+    "fatal_2024_25": 35,
+    "delta_fatal": 0,
+    "nonfatal_2014_15": 5150,
+    "nonfatal_2024_25": 3749,
+    "delta_nonfatal": -1401,
+    "lethality_ratio_2014_15": 0.006796,
+    "lethality_ratio_2024_25": 0.009336,
+    "nonfatal_change_effect": -9.521,
+    "lethality_change_effect": 13.079,
+    "interaction_effect": -3.558
+   },
+   "status": "PASS"
+  },
+  {
+   "id": "D5",
+   "claim": "H +1（-3.35, +5.50）",
+   "expected": {
+    "industry": "H",
+    "fatal_2014_15": 16,
+    "fatal_2024_25": 17,
+    "delta_fatal": 1,
+    "nonfatal_2014_15": 9791,
+    "nonfatal_2024_25": 7742,
+    "delta_nonfatal": -2049,
+    "lethality_ratio_2014_15": 0.001634,
+    "lethality_ratio_2024_25": 0.002196,
+    "nonfatal_change_effect": -3.348,
+    "lethality_change_effect": 5.499,
+    "interaction_effect": -1.151
+   },
+   "status": "PASS"
+  },
+  {
+   "id": "D6",
+   "claim": "机制层文字项：溺亡 -7（0.733→0.308）、高处 -6（-8.17）、动物 -4、机械 -3、车辆 -3、撞击+3、电击+3、滑倒+2",
+   "expected": "mechanism items",
+   "status": "PASS"
+  },
+  {
+   "id": "E1",
+   "claim": "雇员口径：1,015、0.141%、BMI 62.48/37.80、降 2.44/9.36",
+   "expected": [
+    1015,
+    62.48,
+    37.8
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "E2",
+   "claim": "雇员口径最大变化 -7.896（溺亡）与 -2.095（农业）；F 0.537%、A 1.180%",
+   "expected": [
+    7.896,
+    2.095
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "E3",
+   "claim": "含 2025/26p：1,623（1,622+1）、778,916、0.208%、BMI 64.87/46.53、最大 0.31/0.64",
+   "expected": [
+    1623,
+    1622,
+    1,
+    778916,
+    0.208,
+    64.87,
+    46.53,
+    0.31,
+    0.64
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "E4",
+   "claim": "剔除疫情年：9 年、1,229、606,908、0.202%、BMI 64.62/47.23、最大 0.76/0.58",
+   "expected": [
+    9,
+    1229,
+    606908,
+    0.202,
+    64.62,
+    47.23
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "E5",
+   "claim": "RIDIND 同源率：0.46/292.0 与 0.38/211.0，计数一致，Spearman 0.569/0.636，0.829/0.88",
+   "expected": [
+    "0.46",
+    "292.0",
+    "0.38",
+    "211.0",
+    "0.569",
+    "0.636",
+    "0.829",
+    "0.88"
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "E6",
+   "claim": "2024/25 致命率前四（A 8.23、F 1.66、E 1.65、H 1.08）；非致死前四（E 795、H 653、A 530、C 366）；最低 J-N 41",
+   "expected": {
+    "top_f": [
+     [
+      "A",
+      8.23
+     ],
+     [
+      "F",
+      1.66
+     ],
+     [
+      "E",
+      1.65
+     ],
+     [
+      "H",
+      1.08
+     ]
+    ],
+    "top_n": [
+     [
+      "E",
+      795.0
+     ],
+     [
+      "H",
+      653.0
+     ],
+     [
+      "A",
+      530.0
+     ],
+     [
+      "C",
+      366.0
+     ]
+    ],
+    "zero_f": [
+     "D",
+     "O"
+    ],
+    "lowest_nonzero": [
+     [
+      "P",
+      0.03
+     ],
+     [
+      "I",
+      0.06
+     ],
+     [
+      "Q",
+      0.06
+     ],
+     [
+      "J-N",
+      0.18
+     ],
+     [
+      "R-U",
+      0.25
+     ],
+     [
+      "G",
+      0.38
+     ],
+     [
+      "C",
+      0.42
+     ],
+     [
+      "B",
+      0.83
+     ],
+     [
+      "H",
+      1.08
+     ],
+     [
+      "E",
+      1.65
+     ],
+     [
+      "F",
+      1.66
+     ],
+     [
+      "A",
+      8.23
+     ]
+    ]
+   },
+   "status": "PASS"
+  },
+  {
+   "id": "E7",
+   "claim": "2024/25 致命率最低须交代 D 与 O 的 0.00 零值，再报非零最低 P 0.03 及 I/Q 各 0.06",
+   "expected": {
+    "zero": [
+     "D",
+     "O"
+    ],
+    "lowest": [
+     "P",
+     0.03
+    ],
+    "tied006": [
+     "I",
+     "Q"
+    ]
+   },
+   "status": "PASS"
+  },
+  {
+   "id": "E8",
+   "claim": "LFS：UK 3.2/3.2/无值，EU27 3.2/2.8/2.3；RIDDOR 0.292/0.185/0.211；比值 0.091/0.08/0.066/0.092",
+   "expected": [
+    {
+     "2007": 3.2,
+     "2013": 3.2,
+     "2020": null
+    },
+    {
+     "2007": 3.2,
+     "2013": 2.8,
+     "2020": 2.3
+    },
+    {
+     "uk_lfs_2013_vs_riddor_2014_15": 0.091,
+     "eu27_lfs_2020_vs_riddor_2020_21": 0.08,
+     "uk_lfs_2013_vs_riddor_2024_25": 0.066,
+     "eu27_lfs_2020_vs_riddor_2024_25": 0.092
+    }
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "F1",
+   "claim": "交叉格结构：224 格、致命 0/1-4/5-9/≥10 = 80/86/21/37，非致死 <100/100-999/≥1000 = 62/73/89",
+   "expected": [
+    224,
+    80,
+    86,
+    21,
+    37,
+    62,
+    73,
+    89
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "F2",
+   "claim": "可报告 21、压制 203、覆盖 50.3% 与 17.81%",
+   "expected": [
+    21,
+    203,
+    50.3,
+    17.81
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "F3",
+   "claim": "7 个行业有可报告格：A1 C4 E2 F5 G4 H3 J-N2",
+   "expected": {
+    "A": 1,
+    "B": 0,
+    "C": 4,
+    "D": 0,
+    "E": 2,
+    "F": 5,
+    "G": 4,
+    "H": 3,
+    "I": 0,
+    "J-N": 2,
+    "O": 0,
+    "P": 0,
+    "Q": 0,
+    "R-U": 0
+   },
+   "status": "PASS"
+  },
+  {
+   "id": "F4",
+   "claim": "不设门槛：农业车辆 23.313%（76/326，非致死 250）",
+   "expected": "76/326",
+   "status": "PASS"
+  },
+  {
+   "id": "F5",
+   "claim": "不设门槛：建筑挤压 12.695%（57/449，非致死 392）",
+   "expected": "57/449",
+   "status": "PASS"
+  },
+  {
+   "id": "F6",
+   "claim": "设门槛：建筑高处坠落 2.286%（216/9,447，CI 2.004–2.608）",
+   "expected": {
+    "total": 9447,
+    "ci": [
+     2.004,
+     2.608
+    ]
+   },
+   "status": "PASS"
+  },
+  {
+   "id": "F7",
+   "claim": "设门槛：建筑车辆 3.774%（40/1,060）",
+   "expected": "40/1060",
+   "status": "PASS"
+  },
+  {
+   "id": "F8",
+   "claim": "设门槛：农业高处 3.758%（41/1,091）",
+   "expected": "41/1091",
+   "status": "PASS"
+  },
+  {
+   "id": "F9",
+   "claim": "设门槛：供水车辆 2.202%（24/1,090）",
+   "expected": "24/1090",
+   "status": "PASS"
+  },
+  {
+   "id": "F10",
+   "claim": "设门槛：运输车辆 1.057%（52/4,918）",
+   "expected": "52/4918",
+   "status": "PASS"
+  },
+  {
+   "id": "F11",
+   "claim": "讨论段重复的交叉格分母亦应为 216/9,447",
+   "expected": "216/9,447",
+   "status": "PASS"
+  },
+  {
+   "id": "G1",
+   "claim": "机制表与行业表合计闭合至 1,497 / 720,618",
+   "expected": [
+    1497,
+    720618
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "G2",
+   "claim": "占致命份额与占非致死份额合计≈100%",
+   "expected": "100±0.02",
+   "status": "PASS"
+  },
+  {
+   "id": "G3",
+   "claim": "表3 三层效应之和 = -14.00（行业层）",
+   "expected": -14.0,
+   "status": "PASS"
+  },
+  {
+   "id": "G4",
+   "claim": "机制层三层效应之和 = -14.00",
+   "expected": -14.0,
+   "status": "PASS"
+  },
+  {
+   "id": "G5",
+   "claim": "雇员+自雇=致命总数",
+   "expected": 1497,
+   "status": "PASS"
+  },
+  {
+   "id": "G6",
+   "claim": "年度 11 年之和 = 主样本 1,497 / 720,618",
+   "expected": [
+    1497,
+    720618
+   ],
+   "status": "PASS"
+  },
+  {
+   "id": "G7",
+   "claim": "Figure1_source.csv 16 行且与机制表数值一致",
+   "expected": 16,
+   "status": "PASS"
+  },
+  {
+   "id": "G8",
+   "claim": "Figure1_source.csv 可逐一映射机制",
+   "expected": "16/16",
+   "status": "PASS"
+  },
+  {
+   "id": "H1",
+   "claim": "摘要所有数值均能在正文复现",
+   "expected": "0 missing",
+   "status": "PASS"
+  },
+  {
+   "id": "I1",
+   "claim": "题名改为报告口径致死份额梯度",
+   "expected": "报告口径致死份额梯度",
+   "status": "PASS"
+  },
+  {
+   "id": "I2",
+   "claim": "公开仓库链接写入数据与代码可用性声明",
+   "expected": "github repo url",
+   "status": "PASS"
+  },
+  {
+   "id": "I3",
+   "claim": "2.2 已改为仓库存档表述（不再写公开在项目目录）",
+   "expected": "存档于公开仓库",
+   "status": "PASS"
+  },
+  {
+   "id": "I4",
+   "claim": "5 处交叉格分数统一为 F/(F+N) 且分母正确",
+   "expected": "1060/1091/9447/1090/4918",
+   "status": "PASS"
+  },
+  {
+   "id": "I5",
+   "claim": "1,497 与 720,618 在正文至少各出现一次",
+   "expected": "closure",
+   "status": "PASS"
+  },
+  {
+   "id": "I6",
+   "claim": "中文摘要汉字数不超过 300",
+   "expected": "<=300",
+   "status": "PASS"
+  },
+  {
+   "id": "I7",
+   "claim": "中文摘要含混合口径说明",
+   "expected": "致命表含雇员与自雇者",
+   "status": "PASS"
+  },
+  {
+   "id": "I8",
+   "claim": "表 1 与表 2 注均补 F+N 说明",
+   "expected": "F+N x2",
+   "status": "PASS"
+  },
+  {
+   "id": "I9",
+   "claim": "4.4 写明小计数 Wilson 区间较宽与不作精确排序检验",
+   "expected": "Wilson",
+   "status": "PASS"
+  },
+  {
+   "id": "I10",
+   "claim": "结论改为审慎监测提示",
+   "expected": "监测提示",
+   "status": "PASS"
+  }
+ ]
+}

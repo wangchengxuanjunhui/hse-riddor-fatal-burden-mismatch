@@ -1,0 +1,1929 @@
+{
+ "source": "HSE RIDKIND (published 2026-11-19; ridkind.xlsx Table 1/Table 2) and RIDIND (ridind.xlsx Table 1/Table 3), cached 2026-12-26",
+ "structure": {
+  "years_t1": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20 [Note 10]",
+   "2020/21 [Note 10]",
+   "2021/22 [Note 10]",
+   "2022/23",
+   "2023/24",
+   "2024/25r",
+   "2025/26p"
+  ],
+  "years_t2": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20 [Note 10]",
+   "2020/21 [Note 10]",
+   "2021/22 [Note 10]",
+   "2022/23",
+   "2023/24",
+   "2024/25r",
+   "2025/26p"
+  ],
+  "years_canon": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25",
+   "2025/26"
+  ],
+  "n_years": 12,
+  "kinds_t1": 17,
+  "kinds_t2": 17,
+  "sections_t1": [
+   "A-U",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J-N",
+   "O",
+   "P",
+   "Q",
+   "R-U",
+   "Z"
+  ],
+  "sections_t2": [
+   "A-U",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J-N",
+   "O",
+   "P",
+   "Q",
+   "R-U"
+  ],
+  "t1_main_industries": 14,
+  "t2_main_industries": 14,
+  "align_issues": [],
+  "z_rows_all": [
+   {
+    "year": "2014/15",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2015/16",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2016/17",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2017/18",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2018/19",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2019/20",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2020/21",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2021/22",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2022/23",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2023/24",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2024/25",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry",
+    "v": 0.0
+   },
+   {
+    "year": "2025/26",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry [Note 12]",
+    "v": 1.0
+   }
+  ],
+  "z_nonzero_rows": [
+   {
+    "year": "2025/26",
+    "kind": "All accident kinds",
+    "industry_raw": "Missing Industry [Note 12]",
+    "v": 1.0
+   }
+  ]
+ },
+ "year_totals": {
+  "2014/15": {
+   "status": "final",
+   "fatal_workers": 142,
+   "fatal_employees": 97,
+   "fatal_self_employed": 45,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 75919,
+   "sum_14_sections_fatal": 142,
+   "sum_14_sections_nonfatal": 75919,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2015/16": {
+   "status": "final",
+   "fatal_workers": 147,
+   "fatal_employees": 108,
+   "fatal_self_employed": 39,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 72029,
+   "sum_14_sections_fatal": 147,
+   "sum_14_sections_nonfatal": 72029,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2016/17": {
+   "status": "final",
+   "fatal_workers": 135,
+   "fatal_employees": 99,
+   "fatal_self_employed": 36,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 69912,
+   "sum_14_sections_fatal": 135,
+   "sum_14_sections_nonfatal": 69912,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2017/18": {
+   "status": "final",
+   "fatal_workers": 141,
+   "fatal_employees": 97,
+   "fatal_self_employed": 44,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 70452,
+   "sum_14_sections_fatal": 141,
+   "sum_14_sections_nonfatal": 70452,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2018/19": {
+   "status": "final",
+   "fatal_workers": 149,
+   "fatal_employees": 106,
+   "fatal_self_employed": 43,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 69306,
+   "sum_14_sections_fatal": 149,
+   "sum_14_sections_nonfatal": 69306,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2019/20": {
+   "status": "final",
+   "fatal_workers": 113,
+   "fatal_employees": 77,
+   "fatal_self_employed": 36,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 65543,
+   "sum_14_sections_fatal": 113,
+   "sum_14_sections_nonfatal": 65543,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2020/21": {
+   "status": "final",
+   "fatal_workers": 145,
+   "fatal_employees": 89,
+   "fatal_self_employed": 56,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 51229,
+   "sum_14_sections_fatal": 145,
+   "sum_14_sections_nonfatal": 51229,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2021/22": {
+   "status": "final",
+   "fatal_workers": 123,
+   "fatal_employees": 83,
+   "fatal_self_employed": 40,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 62481,
+   "sum_14_sections_fatal": 123,
+   "sum_14_sections_nonfatal": 62481,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2022/23": {
+   "status": "final",
+   "fatal_workers": 136,
+   "fatal_employees": 92,
+   "fatal_self_employed": 44,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 61406,
+   "sum_14_sections_fatal": 136,
+   "sum_14_sections_nonfatal": 61406,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2023/24": {
+   "status": "final",
+   "fatal_workers": 138,
+   "fatal_employees": 88,
+   "fatal_self_employed": 50,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 62410,
+   "sum_14_sections_fatal": 138,
+   "sum_14_sections_nonfatal": 62410,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2024/25": {
+   "status": "revised",
+   "fatal_workers": 128,
+   "fatal_employees": 79,
+   "fatal_self_employed": 49,
+   "fatal_missing_industry_Z": 0,
+   "nonfatal_employees": 59931,
+   "sum_14_sections_fatal": 128,
+   "sum_14_sections_nonfatal": 59931,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  },
+  "2025/26": {
+   "status": "provisional",
+   "fatal_workers": 126,
+   "fatal_employees": 86,
+   "fatal_self_employed": 40,
+   "fatal_missing_industry_Z": 1,
+   "nonfatal_employees": 58298,
+   "sum_14_sections_fatal": 125,
+   "sum_14_sections_nonfatal": 58298,
+   "fatal_workers_minus_sections_minus_Z": 0,
+   "nonfatal_minus_sections": 0
+  }
+ },
+ "mechanism_pooled_2014_15_to_2024_25": {
+  "years": [
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "fatal_workers": 1497,
+  "fatal_employees": 1015,
+  "nonfatal_employees": 720618,
+  "fatal_share_pct": 0.207,
+  "fatal_share_ci95": [
+   0.197,
+   0.218
+  ],
+  "fatal_share_emp_pct": 0.141,
+  "one_death_per_reported_injuries": 482.4,
+  "mechanisms": [
+   {
+    "kind": "Falls from a height",
+    "fatal_workers": 404,
+    "fatal_employees": 219,
+    "nonfatal_employees": 57031,
+    "fatal_share_pct": 0.703,
+    "fatal_share_ci95": [
+     0.638,
+     0.775
+    ],
+    "fatal_share_emp_pct": 0.383,
+    "pct_of_fatal": 26.99,
+    "pct_of_nonfatal": 7.91,
+    "mismatch_pp": 19.08
+   },
+   {
+    "kind": "Struck by moving vehicle",
+    "fatal_workers": 270,
+    "fatal_employees": 204,
+    "nonfatal_employees": 15804,
+    "fatal_share_pct": 1.68,
+    "fatal_share_ci95": [
+     1.492,
+     1.89
+    ],
+    "fatal_share_emp_pct": 1.274,
+    "pct_of_fatal": 18.04,
+    "pct_of_nonfatal": 2.19,
+    "mismatch_pp": 15.85
+   },
+   {
+    "kind": "Struck by moving, including flying/falling, object",
+    "fatal_workers": 215,
+    "fatal_employees": 155,
+    "nonfatal_employees": 73979,
+    "fatal_share_pct": 0.29,
+    "fatal_share_ci95": [
+     0.254,
+     0.331
+    ],
+    "fatal_share_emp_pct": 0.209,
+    "pct_of_fatal": 14.36,
+    "pct_of_nonfatal": 10.27,
+    "mismatch_pp": 4.09
+   },
+   {
+    "kind": "Trapped by something collapsing/overturning",
+    "fatal_workers": 154,
+    "fatal_employees": 112,
+    "nonfatal_employees": 2589,
+    "fatal_share_pct": 5.614,
+    "fatal_share_ci95": [
+     4.813,
+     6.539
+    ],
+    "fatal_share_emp_pct": 4.147,
+    "pct_of_fatal": 10.29,
+    "pct_of_nonfatal": 0.36,
+    "mismatch_pp": 9.93
+   },
+   {
+    "kind": "Contact with moving machinery",
+    "fatal_workers": 123,
+    "fatal_employees": 95,
+    "nonfatal_employees": 26270,
+    "fatal_share_pct": 0.466,
+    "fatal_share_ci95": [
+     0.391,
+     0.556
+    ],
+    "fatal_share_emp_pct": 0.36,
+    "pct_of_fatal": 8.22,
+    "pct_of_nonfatal": 3.65,
+    "mismatch_pp": 4.57
+   },
+   {
+    "kind": "Contact with electricity or electrical discharge",
+    "fatal_workers": 59,
+    "fatal_employees": 35,
+    "nonfatal_employees": 2133,
+    "fatal_share_pct": 2.692,
+    "fatal_share_ci95": [
+     2.092,
+     3.456
+    ],
+    "fatal_share_emp_pct": 1.614,
+    "pct_of_fatal": 3.94,
+    "pct_of_nonfatal": 0.3,
+    "mismatch_pp": 3.64
+   },
+   {
+    "kind": "Other kind of accident",
+    "fatal_workers": 52,
+    "fatal_employees": 45,
+    "nonfatal_employees": 85486,
+    "fatal_share_pct": 0.061,
+    "fatal_share_ci95": [
+     0.046,
+     0.08
+    ],
+    "fatal_share_emp_pct": 0.053,
+    "pct_of_fatal": 3.47,
+    "pct_of_nonfatal": 11.86,
+    "mismatch_pp": -8.39
+   },
+   {
+    "kind": "Injured by an animal",
+    "fatal_workers": 50,
+    "fatal_employees": 12,
+    "nonfatal_employees": 7247,
+    "fatal_share_pct": 0.685,
+    "fatal_share_ci95": [
+     0.52,
+     0.902
+    ],
+    "fatal_share_emp_pct": 0.165,
+    "pct_of_fatal": 3.34,
+    "pct_of_nonfatal": 1.01,
+    "mismatch_pp": 2.33
+   },
+   {
+    "kind": "Drowning or asphyxiation",
+    "fatal_workers": 41,
+    "fatal_employees": 27,
+    "nonfatal_employees": 98,
+    "fatal_share_pct": 29.496,
+    "fatal_share_ci95": [
+     22.549,
+     37.547
+    ],
+    "fatal_share_emp_pct": 21.6,
+    "pct_of_fatal": 2.74,
+    "pct_of_nonfatal": 0.01,
+    "mismatch_pp": 2.73
+   },
+   {
+    "kind": "Exposure to an explosion",
+    "fatal_workers": 30,
+    "fatal_employees": 28,
+    "nonfatal_employees": 472,
+    "fatal_share_pct": 5.976,
+    "fatal_share_ci95": [
+     4.218,
+     8.403
+    ],
+    "fatal_share_emp_pct": 5.6,
+    "pct_of_fatal": 2.0,
+    "pct_of_nonfatal": 0.07,
+    "mismatch_pp": 1.93
+   },
+   {
+    "kind": "Strike against something fixed or stationary",
+    "fatal_workers": 28,
+    "fatal_employees": 20,
+    "nonfatal_employees": 25897,
+    "fatal_share_pct": 0.108,
+    "fatal_share_ci95": [
+     0.075,
+     0.156
+    ],
+    "fatal_share_emp_pct": 0.077,
+    "pct_of_fatal": 1.87,
+    "pct_of_nonfatal": 3.59,
+    "mismatch_pp": -1.72
+   },
+   {
+    "kind": "Slips, trips or falls on same level",
+    "fatal_workers": 22,
+    "fatal_employees": 20,
+    "nonfatal_employees": 214438,
+    "fatal_share_pct": 0.01,
+    "fatal_share_ci95": [
+     0.007,
+     0.016
+    ],
+    "fatal_share_emp_pct": 0.009,
+    "pct_of_fatal": 1.47,
+    "pct_of_nonfatal": 29.76,
+    "mismatch_pp": -28.29
+   },
+   {
+    "kind": "Exposure to fire",
+    "fatal_workers": 15,
+    "fatal_employees": 11,
+    "nonfatal_employees": 1689,
+    "fatal_share_pct": 0.88,
+    "fatal_share_ci95": [
+     0.534,
+     1.447
+    ],
+    "fatal_share_emp_pct": 0.647,
+    "pct_of_fatal": 1.0,
+    "pct_of_nonfatal": 0.23,
+    "mismatch_pp": 0.77
+   },
+   {
+    "kind": "Acts of violence",
+    "fatal_workers": 14,
+    "fatal_employees": 14,
+    "nonfatal_employees": 57406,
+    "fatal_share_pct": 0.024,
+    "fatal_share_ci95": [
+     0.015,
+     0.041
+    ],
+    "fatal_share_emp_pct": 0.024,
+    "pct_of_fatal": 0.94,
+    "pct_of_nonfatal": 7.97,
+    "mismatch_pp": -7.03
+   },
+   {
+    "kind": "Exposure to, or contact with, a harmful substance",
+    "fatal_workers": 13,
+    "fatal_employees": 11,
+    "nonfatal_employees": 7755,
+    "fatal_share_pct": 0.167,
+    "fatal_share_ci95": [
+     0.098,
+     0.286
+    ],
+    "fatal_share_emp_pct": 0.142,
+    "pct_of_fatal": 0.87,
+    "pct_of_nonfatal": 1.08,
+    "mismatch_pp": -0.21
+   },
+   {
+    "kind": "Injured while handling, lifting or carrying",
+    "fatal_workers": 7,
+    "fatal_employees": 7,
+    "nonfatal_employees": 142324,
+    "fatal_share_pct": 0.005,
+    "fatal_share_ci95": [
+     0.002,
+     0.01
+    ],
+    "fatal_share_emp_pct": 0.005,
+    "pct_of_fatal": 0.47,
+    "pct_of_nonfatal": 19.75,
+    "mismatch_pp": -19.28
+   }
+  ]
+ },
+ "industry_pooled_2014_15_to_2024_25": {
+  "totals": {
+   "fatal_workers": 1497,
+   "fatal_employees": 1015,
+   "nonfatal_employees": 720618
+  },
+  "rows": [
+   {
+    "section": "F",
+    "fatal_workers": 424,
+    "fatal_employees": 259,
+    "nonfatal_employees": 47972,
+    "fatal_share_pct": 0.876,
+    "fatal_share_ci95": [
+     0.797,
+     0.963
+    ],
+    "fatal_share_emp_pct": 0.537,
+    "pct_of_fatal": 28.32,
+    "pct_of_nonfatal": 6.66,
+    "mismatch_pp": 21.66
+   },
+   {
+    "section": "A",
+    "fatal_workers": 292,
+    "fatal_employees": 103,
+    "nonfatal_employees": 8624,
+    "fatal_share_pct": 3.275,
+    "fatal_share_ci95": [
+     2.925,
+     3.665
+    ],
+    "fatal_share_emp_pct": 1.18,
+    "pct_of_fatal": 19.51,
+    "pct_of_nonfatal": 1.2,
+    "mismatch_pp": 18.31
+   },
+   {
+    "section": "C",
+    "fatal_workers": 201,
+    "fatal_employees": 180,
+    "nonfatal_employees": 124255,
+    "fatal_share_pct": 0.162,
+    "fatal_share_ci95": [
+     0.141,
+     0.185
+    ],
+    "fatal_share_emp_pct": 0.145,
+    "pct_of_fatal": 13.43,
+    "pct_of_nonfatal": 17.24,
+    "mismatch_pp": -3.81
+   },
+   {
+    "section": "H",
+    "fatal_workers": 155,
+    "fatal_employees": 140,
+    "nonfatal_employees": 93251,
+    "fatal_share_pct": 0.166,
+    "fatal_share_ci95": [
+     0.142,
+     0.194
+    ],
+    "fatal_share_emp_pct": 0.15,
+    "pct_of_fatal": 10.35,
+    "pct_of_nonfatal": 12.94,
+    "mismatch_pp": -2.59
+   },
+   {
+    "section": "J-N",
+    "fatal_workers": 122,
+    "fatal_employees": 72,
+    "nonfatal_employees": 30521,
+    "fatal_share_pct": 0.398,
+    "fatal_share_ci95": [
+     0.334,
+     0.475
+    ],
+    "fatal_share_emp_pct": 0.235,
+    "pct_of_fatal": 8.15,
+    "pct_of_nonfatal": 4.24,
+    "mismatch_pp": 3.91
+   },
+   {
+    "section": "G",
+    "fatal_workers": 103,
+    "fatal_employees": 82,
+    "nonfatal_employees": 87199,
+    "fatal_share_pct": 0.118,
+    "fatal_share_ci95": [
+     0.097,
+     0.143
+    ],
+    "fatal_share_emp_pct": 0.094,
+    "pct_of_fatal": 6.88,
+    "pct_of_nonfatal": 12.1,
+    "mismatch_pp": -5.22
+   },
+   {
+    "section": "E",
+    "fatal_workers": 76,
+    "fatal_employees": 70,
+    "nonfatal_employees": 21877,
+    "fatal_share_pct": 0.346,
+    "fatal_share_ci95": [
+     0.277,
+     0.433
+    ],
+    "fatal_share_emp_pct": 0.319,
+    "pct_of_fatal": 5.08,
+    "pct_of_nonfatal": 3.04,
+    "mismatch_pp": 2.04
+   },
+   {
+    "section": "R-U",
+    "fatal_workers": 31,
+    "fatal_employees": 22,
+    "nonfatal_employees": 32422,
+    "fatal_share_pct": 0.096,
+    "fatal_share_ci95": [
+     0.067,
+     0.136
+    ],
+    "fatal_share_emp_pct": 0.068,
+    "pct_of_fatal": 2.07,
+    "pct_of_nonfatal": 4.5,
+    "mismatch_pp": -2.43
+   },
+   {
+    "section": "O",
+    "fatal_workers": 26,
+    "fatal_employees": 26,
+    "nonfatal_employees": 42658,
+    "fatal_share_pct": 0.061,
+    "fatal_share_ci95": [
+     0.042,
+     0.089
+    ],
+    "fatal_share_emp_pct": 0.061,
+    "pct_of_fatal": 1.74,
+    "pct_of_nonfatal": 5.92,
+    "mismatch_pp": -4.18
+   },
+   {
+    "section": "I",
+    "fatal_workers": 18,
+    "fatal_employees": 15,
+    "nonfatal_employees": 47305,
+    "fatal_share_pct": 0.038,
+    "fatal_share_ci95": [
+     0.024,
+     0.06
+    ],
+    "fatal_share_emp_pct": 0.032,
+    "pct_of_fatal": 1.2,
+    "pct_of_nonfatal": 6.56,
+    "mismatch_pp": -5.36
+   },
+   {
+    "section": "B",
+    "fatal_workers": 17,
+    "fatal_employees": 16,
+    "nonfatal_employees": 1357,
+    "fatal_share_pct": 1.237,
+    "fatal_share_ci95": [
+     0.774,
+     1.973
+    ],
+    "fatal_share_emp_pct": 1.165,
+    "pct_of_fatal": 1.14,
+    "pct_of_nonfatal": 0.19,
+    "mismatch_pp": 0.95
+   },
+   {
+    "section": "Q",
+    "fatal_workers": 13,
+    "fatal_employees": 13,
+    "nonfatal_employees": 132029,
+    "fatal_share_pct": 0.01,
+    "fatal_share_ci95": [
+     0.006,
+     0.017
+    ],
+    "fatal_share_emp_pct": 0.01,
+    "pct_of_fatal": 0.87,
+    "pct_of_nonfatal": 18.32,
+    "mismatch_pp": -17.45
+   },
+   {
+    "section": "D",
+    "fatal_workers": 11,
+    "fatal_employees": 10,
+    "nonfatal_employees": 3135,
+    "fatal_share_pct": 0.35,
+    "fatal_share_ci95": [
+     0.195,
+     0.625
+    ],
+    "fatal_share_emp_pct": 0.318,
+    "pct_of_fatal": 0.73,
+    "pct_of_nonfatal": 0.44,
+    "mismatch_pp": 0.29
+   },
+   {
+    "section": "P",
+    "fatal_workers": 8,
+    "fatal_employees": 7,
+    "nonfatal_employees": 48013,
+    "fatal_share_pct": 0.017,
+    "fatal_share_ci95": [
+     0.008,
+     0.033
+    ],
+    "fatal_share_emp_pct": 0.015,
+    "pct_of_fatal": 0.53,
+    "pct_of_nonfatal": 6.66,
+    "mismatch_pp": -6.13
+   }
+  ],
+  "spearman_fatal_share_vs_nonfatal_share": 0.163
+ },
+ "industry_2024_25": {
+  "totals": {
+   "fatal_workers": 128,
+   "fatal_employees": 79,
+   "nonfatal_employees": 59931
+  },
+  "rows": [
+   {
+    "section": "F",
+    "fatal_workers": 35,
+    "fatal_employees": 17,
+    "nonfatal_employees": 3749,
+    "fatal_share_pct": 0.925,
+    "fatal_share_ci95": [
+     0.666,
+     1.284
+    ],
+    "fatal_share_emp_pct": 0.451,
+    "pct_of_fatal": 27.34,
+    "pct_of_nonfatal": 6.26,
+    "mismatch_pp": 21.08
+   },
+   {
+    "section": "A",
+    "fatal_workers": 23,
+    "fatal_employees": 7,
+    "nonfatal_employees": 735,
+    "fatal_share_pct": 3.034,
+    "fatal_share_ci95": [
+     2.03,
+     4.512
+    ],
+    "fatal_share_emp_pct": 0.943,
+    "pct_of_fatal": 17.97,
+    "pct_of_nonfatal": 1.23,
+    "mismatch_pp": 16.74
+   },
+   {
+    "section": "H",
+    "fatal_workers": 17,
+    "fatal_employees": 13,
+    "nonfatal_employees": 7742,
+    "fatal_share_pct": 0.219,
+    "fatal_share_ci95": [
+     0.137,
+     0.351
+    ],
+    "fatal_share_emp_pct": 0.168,
+    "pct_of_fatal": 13.28,
+    "pct_of_nonfatal": 12.92,
+    "mismatch_pp": 0.36
+   },
+   {
+    "section": "J-N",
+    "fatal_workers": 14,
+    "fatal_employees": 9,
+    "nonfatal_employees": 2633,
+    "fatal_share_pct": 0.529,
+    "fatal_share_ci95": [
+     0.315,
+     0.886
+    ],
+    "fatal_share_emp_pct": 0.341,
+    "pct_of_fatal": 10.94,
+    "pct_of_nonfatal": 4.39,
+    "mismatch_pp": 6.55
+   },
+   {
+    "section": "G",
+    "fatal_workers": 13,
+    "fatal_employees": 10,
+    "nonfatal_employees": 6708,
+    "fatal_share_pct": 0.193,
+    "fatal_share_ci95": [
+     0.113,
+     0.331
+    ],
+    "fatal_share_emp_pct": 0.149,
+    "pct_of_fatal": 10.16,
+    "pct_of_nonfatal": 11.19,
+    "mismatch_pp": -1.03
+   },
+   {
+    "section": "C",
+    "fatal_workers": 11,
+    "fatal_employees": 11,
+    "nonfatal_employees": 8927,
+    "fatal_share_pct": 0.123,
+    "fatal_share_ci95": [
+     0.069,
+     0.22
+    ],
+    "fatal_share_emp_pct": 0.123,
+    "pct_of_fatal": 8.59,
+    "pct_of_nonfatal": 14.9,
+    "mismatch_pp": -6.31
+   },
+   {
+    "section": "R-U",
+    "fatal_workers": 5,
+    "fatal_employees": 3,
+    "nonfatal_employees": 2742,
+    "fatal_share_pct": 0.182,
+    "fatal_share_ci95": [
+     0.078,
+     0.425
+    ],
+    "fatal_share_emp_pct": 0.109,
+    "pct_of_fatal": 3.91,
+    "pct_of_nonfatal": 4.58,
+    "mismatch_pp": -0.67
+   },
+   {
+    "section": "E",
+    "fatal_workers": 4,
+    "fatal_employees": 3,
+    "nonfatal_employees": 1854,
+    "fatal_share_pct": 0.215,
+    "fatal_share_ci95": [
+     0.084,
+     0.552
+    ],
+    "fatal_share_emp_pct": 0.162,
+    "pct_of_fatal": 3.12,
+    "pct_of_nonfatal": 3.09,
+    "mismatch_pp": 0.03
+   },
+   {
+    "section": "Q",
+    "fatal_workers": 3,
+    "fatal_employees": 3,
+    "nonfatal_employees": 11405,
+    "fatal_share_pct": 0.026,
+    "fatal_share_ci95": [
+     0.009,
+     0.077
+    ],
+    "fatal_share_emp_pct": 0.026,
+    "pct_of_fatal": 2.34,
+    "pct_of_nonfatal": 19.03,
+    "mismatch_pp": -16.69
+   },
+   {
+    "section": "B",
+    "fatal_workers": 1,
+    "fatal_employees": 1,
+    "nonfatal_employees": 90,
+    "fatal_share_pct": 1.099,
+    "fatal_share_ci95": [
+     0.194,
+     5.965
+    ],
+    "fatal_share_emp_pct": 1.099,
+    "pct_of_fatal": 0.78,
+    "pct_of_nonfatal": 0.15,
+    "mismatch_pp": 0.63
+   },
+   {
+    "section": "I",
+    "fatal_workers": 1,
+    "fatal_employees": 1,
+    "nonfatal_employees": 3823,
+    "fatal_share_pct": 0.026,
+    "fatal_share_ci95": [
+     0.005,
+     0.148
+    ],
+    "fatal_share_emp_pct": 0.026,
+    "pct_of_fatal": 0.78,
+    "pct_of_nonfatal": 6.38,
+    "mismatch_pp": -5.6
+   },
+   {
+    "section": "P",
+    "fatal_workers": 1,
+    "fatal_employees": 1,
+    "nonfatal_employees": 5081,
+    "fatal_share_pct": 0.02,
+    "fatal_share_ci95": [
+     0.003,
+     0.111
+    ],
+    "fatal_share_emp_pct": 0.02,
+    "pct_of_fatal": 0.78,
+    "pct_of_nonfatal": 8.48,
+    "mismatch_pp": -7.7
+   },
+   {
+    "section": "D",
+    "fatal_workers": 0,
+    "fatal_employees": 0,
+    "nonfatal_employees": 261,
+    "fatal_share_pct": 0.0,
+    "fatal_share_ci95": [
+     0.0,
+     1.45
+    ],
+    "fatal_share_emp_pct": 0.0,
+    "pct_of_fatal": 0.0,
+    "pct_of_nonfatal": 0.44,
+    "mismatch_pp": -0.44
+   },
+   {
+    "section": "O",
+    "fatal_workers": 0,
+    "fatal_employees": 0,
+    "nonfatal_employees": 4181,
+    "fatal_share_pct": 0.0,
+    "fatal_share_ci95": [
+     0.0,
+     0.092
+    ],
+    "fatal_share_emp_pct": 0.0,
+    "pct_of_fatal": 0.0,
+    "pct_of_nonfatal": 6.98,
+    "mismatch_pp": -6.98
+   }
+  ]
+ },
+ "industry_2014_15": {
+  "totals": {
+   "fatal_workers": 142,
+   "fatal_employees": 97,
+   "nonfatal_employees": 75919
+  },
+  "rows": [
+   {
+    "section": "F",
+    "fatal_workers": 35,
+    "fatal_employees": 24,
+    "nonfatal_employees": 5150,
+    "fatal_share_pct": 0.675,
+    "fatal_share_ci95": [
+     0.486,
+     0.937
+    ],
+    "fatal_share_emp_pct": 0.464,
+    "pct_of_fatal": 24.65,
+    "pct_of_nonfatal": 6.78,
+    "mismatch_pp": 17.87
+   },
+   {
+    "section": "A",
+    "fatal_workers": 32,
+    "fatal_employees": 13,
+    "nonfatal_employees": 911,
+    "fatal_share_pct": 3.393,
+    "fatal_share_ci95": [
+     2.414,
+     4.751
+    ],
+    "fatal_share_emp_pct": 1.407,
+    "pct_of_fatal": 22.54,
+    "pct_of_nonfatal": 1.2,
+    "mismatch_pp": 21.34
+   },
+   {
+    "section": "C",
+    "fatal_workers": 18,
+    "fatal_employees": 15,
+    "nonfatal_employees": 13479,
+    "fatal_share_pct": 0.133,
+    "fatal_share_ci95": [
+     0.084,
+     0.211
+    ],
+    "fatal_share_emp_pct": 0.111,
+    "pct_of_fatal": 12.68,
+    "pct_of_nonfatal": 17.75,
+    "mismatch_pp": -5.07
+   },
+   {
+    "section": "H",
+    "fatal_workers": 16,
+    "fatal_employees": 10,
+    "nonfatal_employees": 9791,
+    "fatal_share_pct": 0.163,
+    "fatal_share_ci95": [
+     0.1,
+     0.265
+    ],
+    "fatal_share_emp_pct": 0.102,
+    "pct_of_fatal": 11.27,
+    "pct_of_nonfatal": 12.9,
+    "mismatch_pp": -1.63
+   },
+   {
+    "section": "J-N",
+    "fatal_workers": 11,
+    "fatal_employees": 11,
+    "nonfatal_employees": 3367,
+    "fatal_share_pct": 0.326,
+    "fatal_share_ci95": [
+     0.182,
+     0.582
+    ],
+    "fatal_share_emp_pct": 0.326,
+    "pct_of_fatal": 7.75,
+    "pct_of_nonfatal": 4.43,
+    "mismatch_pp": 3.32
+   },
+   {
+    "section": "G",
+    "fatal_workers": 10,
+    "fatal_employees": 7,
+    "nonfatal_employees": 9730,
+    "fatal_share_pct": 0.103,
+    "fatal_share_ci95": [
+     0.056,
+     0.189
+    ],
+    "fatal_share_emp_pct": 0.072,
+    "pct_of_fatal": 7.04,
+    "pct_of_nonfatal": 12.82,
+    "mismatch_pp": -5.78
+   },
+   {
+    "section": "E",
+    "fatal_workers": 5,
+    "fatal_employees": 4,
+    "nonfatal_employees": 2237,
+    "fatal_share_pct": 0.223,
+    "fatal_share_ci95": [
+     0.095,
+     0.521
+    ],
+    "fatal_share_emp_pct": 0.178,
+    "pct_of_fatal": 3.52,
+    "pct_of_nonfatal": 2.95,
+    "mismatch_pp": 0.57
+   },
+   {
+    "section": "R-U",
+    "fatal_workers": 4,
+    "fatal_employees": 3,
+    "nonfatal_employees": 3698,
+    "fatal_share_pct": 0.108,
+    "fatal_share_ci95": [
+     0.042,
+     0.278
+    ],
+    "fatal_share_emp_pct": 0.081,
+    "pct_of_fatal": 2.82,
+    "pct_of_nonfatal": 4.87,
+    "mismatch_pp": -2.05
+   },
+   {
+    "section": "O",
+    "fatal_workers": 3,
+    "fatal_employees": 3,
+    "nonfatal_employees": 4120,
+    "fatal_share_pct": 0.073,
+    "fatal_share_ci95": [
+     0.025,
+     0.214
+    ],
+    "fatal_share_emp_pct": 0.073,
+    "pct_of_fatal": 2.11,
+    "pct_of_nonfatal": 5.43,
+    "mismatch_pp": -3.32
+   },
+   {
+    "section": "P",
+    "fatal_workers": 3,
+    "fatal_employees": 2,
+    "nonfatal_employees": 4231,
+    "fatal_share_pct": 0.071,
+    "fatal_share_ci95": [
+     0.024,
+     0.208
+    ],
+    "fatal_share_emp_pct": 0.047,
+    "pct_of_fatal": 2.11,
+    "pct_of_nonfatal": 5.57,
+    "mismatch_pp": -3.46
+   },
+   {
+    "section": "Q",
+    "fatal_workers": 2,
+    "fatal_employees": 2,
+    "nonfatal_employees": 13290,
+    "fatal_share_pct": 0.015,
+    "fatal_share_ci95": [
+     0.004,
+     0.055
+    ],
+    "fatal_share_emp_pct": 0.015,
+    "pct_of_fatal": 1.41,
+    "pct_of_nonfatal": 17.51,
+    "mismatch_pp": -16.1
+   },
+   {
+    "section": "B",
+    "fatal_workers": 1,
+    "fatal_employees": 1,
+    "nonfatal_employees": 223,
+    "fatal_share_pct": 0.446,
+    "fatal_share_ci95": [
+     0.079,
+     2.485
+    ],
+    "fatal_share_emp_pct": 0.446,
+    "pct_of_fatal": 0.7,
+    "pct_of_nonfatal": 0.29,
+    "mismatch_pp": 0.41
+   },
+   {
+    "section": "D",
+    "fatal_workers": 1,
+    "fatal_employees": 1,
+    "nonfatal_employees": 325,
+    "fatal_share_pct": 0.307,
+    "fatal_share_ci95": [
+     0.054,
+     1.717
+    ],
+    "fatal_share_emp_pct": 0.307,
+    "pct_of_fatal": 0.7,
+    "pct_of_nonfatal": 0.43,
+    "mismatch_pp": 0.27
+   },
+   {
+    "section": "I",
+    "fatal_workers": 1,
+    "fatal_employees": 1,
+    "nonfatal_employees": 5367,
+    "fatal_share_pct": 0.019,
+    "fatal_share_ci95": [
+     0.003,
+     0.105
+    ],
+    "fatal_share_emp_pct": 0.019,
+    "pct_of_fatal": 0.7,
+    "pct_of_nonfatal": 7.07,
+    "mismatch_pp": -6.37
+   }
+  ]
+ },
+ "change": {
+  "2014_15_to_2024_25": {
+   "fatal": {
+    "from": 142,
+    "to": 128,
+    "pct": -9.9
+   },
+   "nonfatal": {
+    "from": 75919,
+    "to": 59931,
+    "pct": -21.1
+   },
+   "fatal_share_pct_from": 0.187,
+   "fatal_share_pct_to": 0.213
+  },
+  "2014_15_to_2025_26p": {
+   "fatal": {
+    "from": 142,
+    "to": 126,
+    "pct": -11.3
+   },
+   "nonfatal": {
+    "from": 75919,
+    "to": 58298,
+    "pct": -23.2
+   }
+  }
+ },
+ "shift_share_2014_15_to_2024_25": {
+  "industry": {
+   "total_delta_fatal": -14,
+   "nonfatal_change_effect": -33.242,
+   "lethality_change_effect": 29.234,
+   "interaction_effect": -9.992,
+   "sum_components_check": -14.0,
+   "items": [
+    {
+     "section": "A",
+     "fatal_1415": 32,
+     "fatal_2425": 23,
+     "delta_fatal": -9,
+     "nonfatal_1415": 911,
+     "nonfatal_2425": 735,
+     "delta_nonfatal": -176,
+     "r_1415": 0.03512623490669594,
+     "r_2425": 0.031292517006802724,
+     "nonfatal_change_effect": -6.182,
+     "lethality_change_effect": -3.493,
+     "interaction_effect": 0.675
+    },
+    {
+     "section": "C",
+     "fatal_1415": 18,
+     "fatal_2425": 11,
+     "delta_fatal": -7,
+     "nonfatal_1415": 13479,
+     "nonfatal_2425": 8927,
+     "delta_nonfatal": -4552,
+     "r_1415": 0.0013354106387714222,
+     "r_2425": 0.0012322168701691498,
+     "nonfatal_change_effect": -6.079,
+     "lethality_change_effect": -1.391,
+     "interaction_effect": 0.47
+    },
+    {
+     "section": "G",
+     "fatal_1415": 10,
+     "fatal_2425": 13,
+     "delta_fatal": 3,
+     "nonfatal_1415": 9730,
+     "nonfatal_2425": 6708,
+     "delta_nonfatal": -3022,
+     "r_1415": 0.0010277492291880781,
+     "r_2425": 0.001937984496124031,
+     "nonfatal_change_effect": -3.106,
+     "lethality_change_effect": 8.857,
+     "interaction_effect": -2.751
+    },
+    {
+     "section": "J-N",
+     "fatal_1415": 11,
+     "fatal_2425": 14,
+     "delta_fatal": 3,
+     "nonfatal_1415": 3367,
+     "nonfatal_2425": 2633,
+     "delta_nonfatal": -734,
+     "r_1415": 0.003267003267003267,
+     "r_2425": 0.005317128750474744,
+     "nonfatal_change_effect": -2.398,
+     "lethality_change_effect": 6.903,
+     "interaction_effect": -1.505
+    },
+    {
+     "section": "O",
+     "fatal_1415": 3,
+     "fatal_2425": 0,
+     "delta_fatal": -3,
+     "nonfatal_1415": 4120,
+     "nonfatal_2425": 4181,
+     "delta_nonfatal": 61,
+     "r_1415": 0.0007281553398058253,
+     "r_2425": 0.0,
+     "nonfatal_change_effect": 0.044,
+     "lethality_change_effect": -3.0,
+     "interaction_effect": -0.044
+    },
+    {
+     "section": "P",
+     "fatal_1415": 3,
+     "fatal_2425": 1,
+     "delta_fatal": -2,
+     "nonfatal_1415": 4231,
+     "nonfatal_2425": 5081,
+     "delta_nonfatal": 850,
+     "r_1415": 0.0007090522335145356,
+     "r_2425": 0.000196811651249754,
+     "nonfatal_change_effect": 0.603,
+     "lethality_change_effect": -2.167,
+     "interaction_effect": -0.435
+    },
+    {
+     "section": "D",
+     "fatal_1415": 1,
+     "fatal_2425": 0,
+     "delta_fatal": -1,
+     "nonfatal_1415": 325,
+     "nonfatal_2425": 261,
+     "delta_nonfatal": -64,
+     "r_1415": 0.003076923076923077,
+     "r_2425": 0.0,
+     "nonfatal_change_effect": -0.197,
+     "lethality_change_effect": -1.0,
+     "interaction_effect": 0.197
+    },
+    {
+     "section": "E",
+     "fatal_1415": 5,
+     "fatal_2425": 4,
+     "delta_fatal": -1,
+     "nonfatal_1415": 2237,
+     "nonfatal_2425": 1854,
+     "delta_nonfatal": -383,
+     "r_1415": 0.002235136343316942,
+     "r_2425": 0.002157497303128371,
+     "nonfatal_change_effect": -0.856,
+     "lethality_change_effect": -0.174,
+     "interaction_effect": 0.03
+    },
+    {
+     "section": "H",
+     "fatal_1415": 16,
+     "fatal_2425": 17,
+     "delta_fatal": 1,
+     "nonfatal_1415": 9791,
+     "nonfatal_2425": 7742,
+     "delta_nonfatal": -2049,
+     "r_1415": 0.0016341538147278112,
+     "r_2425": 0.0021958150348747093,
+     "nonfatal_change_effect": -3.348,
+     "lethality_change_effect": 5.499,
+     "interaction_effect": -1.151
+    },
+    {
+     "section": "Q",
+     "fatal_1415": 2,
+     "fatal_2425": 3,
+     "delta_fatal": 1,
+     "nonfatal_1415": 13290,
+     "nonfatal_2425": 11405,
+     "delta_nonfatal": -1885,
+     "r_1415": 0.00015048908954100828,
+     "r_2425": 0.000263042525208242,
+     "nonfatal_change_effect": -0.284,
+     "lethality_change_effect": 1.496,
+     "interaction_effect": -0.212
+    },
+    {
+     "section": "R-U",
+     "fatal_1415": 4,
+     "fatal_2425": 5,
+     "delta_fatal": 1,
+     "nonfatal_1415": 3698,
+     "nonfatal_2425": 2742,
+     "delta_nonfatal": -956,
+     "r_1415": 0.001081665765278529,
+     "r_2425": 0.0018234865061998542,
+     "nonfatal_change_effect": -1.034,
+     "lethality_change_effect": 2.743,
+     "interaction_effect": -0.709
+    },
+    {
+     "section": "B",
+     "fatal_1415": 1,
+     "fatal_2425": 1,
+     "delta_fatal": 0,
+     "nonfatal_1415": 223,
+     "nonfatal_2425": 90,
+     "delta_nonfatal": -133,
+     "r_1415": 0.004484304932735426,
+     "r_2425": 0.011111111111111112,
+     "nonfatal_change_effect": -0.596,
+     "lethality_change_effect": 1.478,
+     "interaction_effect": -0.881
+    },
+    {
+     "section": "F",
+     "fatal_1415": 35,
+     "fatal_2425": 35,
+     "delta_fatal": 0,
+     "nonfatal_1415": 5150,
+     "nonfatal_2425": 3749,
+     "delta_nonfatal": -1401,
+     "r_1415": 0.006796116504854369,
+     "r_2425": 0.00933582288610296,
+     "nonfatal_change_effect": -9.521,
+     "lethality_change_effect": 13.079,
+     "interaction_effect": -3.558
+    },
+    {
+     "section": "I",
+     "fatal_1415": 1,
+     "fatal_2425": 1,
+     "delta_fatal": 0,
+     "nonfatal_1415": 5367,
+     "nonfatal_2425": 3823,
+     "delta_nonfatal": -1544,
+     "r_1415": 0.0001863238308179616,
+     "r_2425": 0.0002615746795710175,
+     "nonfatal_change_effect": -0.288,
+     "lethality_change_effect": 0.404,
+     "interaction_effect": -0.116
+    }
+   ],
+   "note": "F=ΣN_i·r_i，r_i=F_i/N_i 为报告口径致死份额；非致死计数受报告率影响，分解仅作描述性构成分析，不做因果解读。"
+  },
+  "mechanism": {
+   "total_delta_fatal": -14,
+   "nonfatal_change_effect": -26.023,
+   "lethality_change_effect": 20.398,
+   "interaction_effect": -8.374,
+   "sum_components_check": -14.0,
+   "items": [
+    {
+     "kind": "Drowning or asphyxiation",
+     "fatal_1415": 11,
+     "fatal_2425": 4,
+     "delta_fatal": -7,
+     "nonfatal_1415": 15,
+     "nonfatal_2425": 13,
+     "delta_nonfatal": -2,
+     "r_1415": 0.7333333333333333,
+     "r_2425": 0.3076923076923077,
+     "nonfatal_change_effect": -1.467,
+     "lethality_change_effect": -6.385,
+     "interaction_effect": 0.851
+    },
+    {
+     "kind": "Falls from a height",
+     "fatal_1415": 42,
+     "fatal_2425": 36,
+     "delta_fatal": -6,
+     "nonfatal_1415": 5869,
+     "nonfatal_2425": 4727,
+     "delta_nonfatal": -1142,
+     "r_1415": 0.007156244675413188,
+     "r_2425": 0.007615823989845568,
+     "nonfatal_change_effect": -8.172,
+     "lethality_change_effect": 2.697,
+     "interaction_effect": -0.525
+    },
+    {
+     "kind": "Injured by an animal",
+     "fatal_1415": 7,
+     "fatal_2425": 3,
+     "delta_fatal": -4,
+     "nonfatal_1415": 602,
+     "nonfatal_2425": 744,
+     "delta_nonfatal": 142,
+     "r_1415": 0.011627906976744186,
+     "r_2425": 0.004032258064516129,
+     "nonfatal_change_effect": 1.651,
+     "lethality_change_effect": -4.573,
+     "interaction_effect": -1.079
+    },
+    {
+     "kind": "Contact with moving machinery",
+     "fatal_1415": 13,
+     "fatal_2425": 10,
+     "delta_fatal": -3,
+     "nonfatal_1415": 2862,
+     "nonfatal_2425": 2104,
+     "delta_nonfatal": -758,
+     "r_1415": 0.004542278127183787,
+     "r_2425": 0.004752851711026616,
+     "nonfatal_change_effect": -3.443,
+     "lethality_change_effect": 0.603,
+     "interaction_effect": -0.16
+    },
+    {
+     "kind": "Struck by moving vehicle",
+     "fatal_1415": 22,
+     "fatal_2425": 19,
+     "delta_fatal": -3,
+     "nonfatal_1415": 1562,
+     "nonfatal_2425": 1269,
+     "delta_nonfatal": -293,
+     "r_1415": 0.014084507042253521,
+     "r_2425": 0.014972419227738377,
+     "nonfatal_change_effect": -4.127,
+     "lethality_change_effect": 1.387,
+     "interaction_effect": -0.26
+    },
+    {
+     "kind": "Strike against something fixed or stationary",
+     "fatal_1415": 0,
+     "fatal_2425": 3,
+     "delta_fatal": 3,
+     "nonfatal_1415": 2652,
+     "nonfatal_2425": 2215,
+     "delta_nonfatal": -437,
+     "r_1415": 0.0,
+     "r_2425": 0.0013544018058690745,
+     "nonfatal_change_effect": -0.0,
+     "lethality_change_effect": 3.592,
+     "interaction_effect": -0.592
+    },
+    {
+     "kind": "Contact with electricity or electrical discharge",
+     "fatal_1415": 4,
+     "fatal_2425": 7,
+     "delta_fatal": 3,
+     "nonfatal_1415": 255,
+     "nonfatal_2425": 150,
+     "delta_nonfatal": -105,
+     "r_1415": 0.01568627450980392,
+     "r_2425": 0.04666666666666667,
+     "nonfatal_change_effect": -1.647,
+     "lethality_change_effect": 7.9,
+     "interaction_effect": -3.253
+    },
+    {
+     "kind": "Slips, trips or falls on same level",
+     "fatal_1415": 2,
+     "fatal_2425": 4,
+     "delta_fatal": 2,
+     "nonfatal_1415": 21382,
+     "nonfatal_2425": 18226,
+     "delta_nonfatal": -3156,
+     "r_1415": 9.353661958656815e-05,
+     "r_2425": 0.0002194666959288928,
+     "nonfatal_change_effect": -0.295,
+     "lethality_change_effect": 2.693,
+     "interaction_effect": -0.397
+    },
+    {
+     "kind": "Other kind of accident",
+     "fatal_1415": 5,
+     "fatal_2425": 3,
+     "delta_fatal": -2,
+     "nonfatal_1415": 9710,
+     "nonfatal_2425": 7250,
+     "delta_nonfatal": -2460,
+     "r_1415": 0.0005149330587023687,
+     "r_2425": 0.00041379310344827585,
+     "nonfatal_change_effect": -1.267,
+     "lethality_change_effect": -0.982,
+     "interaction_effect": 0.249
+    },
+    {
+     "kind": "Struck by moving, including flying/falling, object",
+     "fatal_1415": 19,
+     "fatal_2425": 20,
+     "delta_fatal": 1,
+     "nonfatal_1415": 7471,
+     "nonfatal_2425": 6108,
+     "delta_nonfatal": -1363,
+     "r_1415": 0.0025431669120599652,
+     "r_2425": 0.0032743942370661427,
+     "nonfatal_change_effect": -3.466,
+     "lethality_change_effect": 5.463,
+     "interaction_effect": -0.997
+    },
+    {
+     "kind": "Trapped by something collapsing/overturning",
+     "fatal_1415": 14,
+     "fatal_2425": 15,
+     "delta_fatal": 1,
+     "nonfatal_1415": 277,
+     "nonfatal_2425": 201,
+     "delta_nonfatal": -76,
+     "r_1415": 0.05054151624548736,
+     "r_2425": 0.07462686567164178,
+     "nonfatal_change_effect": -3.841,
+     "lethality_change_effect": 6.672,
+     "interaction_effect": -1.83
+    },
+    {
+     "kind": "Exposure to, or contact with, a harmful substance",
+     "fatal_1415": 0,
+     "fatal_2425": 1,
+     "delta_fatal": 1,
+     "nonfatal_1415": 775,
+     "nonfatal_2425": 573,
+     "delta_nonfatal": -202,
+     "r_1415": 0.0,
+     "r_2425": 0.0017452006980802793,
+     "nonfatal_change_effect": -0.0,
+     "lethality_change_effect": 1.353,
+     "interaction_effect": -0.353
+    },
+    {
+     "kind": "Exposure to fire",
+     "fatal_1415": 1,
+     "fatal_2425": 0,
+     "delta_fatal": -1,
+     "nonfatal_1415": 206,
+     "nonfatal_2425": 119,
+     "delta_nonfatal": -87,
+     "r_1415": 0.0048543689320388345,
+     "r_2425": 0.0,
+     "nonfatal_change_effect": -0.422,
+     "lethality_change_effect": -1.0,
+     "interaction_effect": 0.422
+    },
+    {
+     "kind": "Exposure to an explosion",
+     "fatal_1415": 0,
+     "fatal_2425": 1,
+     "delta_fatal": 1,
+     "nonfatal_1415": 49,
+     "nonfatal_2425": 36,
+     "delta_nonfatal": -13,
+     "r_1415": 0.0,
+     "r_2425": 0.027777777777777776,
+     "nonfatal_change_effect": -0.0,
+     "lethality_change_effect": 1.361,
+     "interaction_effect": -0.361
+    },
+    {
+     "kind": "Injured while handling, lifting or carrying",
+     "fatal_1415": 0,
+     "fatal_2425": 0,
+     "delta_fatal": 0,
+     "nonfatal_1415": 17375,
+     "nonfatal_2425": 10190,
+     "delta_nonfatal": -7185,
+     "r_1415": 0.0,
+     "r_2425": 0.0,
+     "nonfatal_change_effect": -0.0,
+     "lethality_change_effect": 0.0,
+     "interaction_effect": -0.0
+    },
+    {
+     "kind": "Acts of violence",
+     "fatal_1415": 2,
+     "fatal_2425": 2,
+     "delta_fatal": 0,
+     "nonfatal_1415": 4857,
+     "nonfatal_2425": 6006,
+     "delta_nonfatal": 1149,
+     "r_1415": 0.00041177681696520483,
+     "r_2425": 0.000333000333000333,
+     "nonfatal_change_effect": 0.473,
+     "lethality_change_effect": -0.383,
+     "interaction_effect": -0.091
+    }
+   ],
+   "note": "F=ΣN_i·r_i，r_i=F_i/N_i 为报告口径致死份额；非致死计数受报告率影响，分解仅作描述性构成分析，不做因果解读。"
+  }
+ },
+ "ridind_rates": {
+  "2014_15": [
+   {
+    "section": "A",
+    "fatal_rate_per_100k_workers": 8.84,
+    "nonfatal_rate_per_100k_employees": 523.0,
+    "fatal_name": "Agriculture, forestry and fishing",
+    "nonfatal_name": "Agriculture, forestry and fishing"
+   },
+   {
+    "section": "B",
+    "fatal_rate_per_100k_workers": 0.71,
+    "nonfatal_rate_per_100k_employees": 205.0,
+    "fatal_name": "Mining and quarrying",
+    "nonfatal_name": "Mining and quarrying"
+   },
+   {
+    "section": "C",
+    "fatal_rate_per_100k_workers": 0.62,
+    "nonfatal_rate_per_100k_employees": 501.0,
+    "fatal_name": "Manufacturing",
+    "nonfatal_name": "Manufacturing"
+   },
+   {
+    "section": "D",
+    "fatal_rate_per_100k_workers": 0.55,
+    "nonfatal_rate_per_100k_employees": 190.0,
+    "fatal_name": "Electricity, gas, steam and air conditioning supply",
+    "nonfatal_name": "Electricity, gas, steam and air conditioning supply"
+   },
+   {
+    "section": "E",
+    "fatal_rate_per_100k_workers": 2.45,
+    "nonfatal_rate_per_100k_employees": 1146.0,
+    "fatal_name": "Water supply; sewerage, waste management and remediation activities",
+    "nonfatal_name": "Water supply; sewerage, waste management and remediation activities"
+   },
+   {
+    "section": "F",
+    "fatal_rate_per_100k_workers": 1.63,
+    "nonfatal_rate_per_100k_employees": 399.0,
+    "fatal_name": "Construction",
+    "nonfatal_name": "Construction"
+   },
+   {
+    "section": "G",
+    "fatal_rate_per_100k_workers": 0.25,
+    "nonfatal_rate_per_100k_employees": 268.0,
+    "fatal_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+    "nonfatal_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles"
+   },
+   {
+    "section": "H",
+    "fatal_rate_per_100k_workers": 1.09,
+    "nonfatal_rate_per_100k_employees": 862.0,
+    "fatal_name": "Transportation and storage",
+    "nonfatal_name": "Transportation and storage"
+   },
+   {
+    "section": "I",
+    "fatal_rate_per_100k_workers": 0.06,
+    "nonfatal_rate_per_100k_employees": 359.0,
+    "fatal_name": "Accommodation and food service activities",
+    "nonfatal_name": "Accommodation and food service activities"
+   },
+   {
+    "section": "J-N",
+    "fatal_rate_per_100k_workers": 0.17,
+    "nonfatal_rate_per_100k_employees": 67.0,
+    "fatal_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+    "nonfatal_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities"
+   },
+   {
+    "section": "O",
+    "fatal_rate_per_100k_workers": 0.16,
+    "nonfatal_rate_per_100k_employees": 231.0,
+    "fatal_name": "Public administration and defence; compulsory social security",
+    "nonfatal_name": "Public administration and defence; compulsory social security"
+   },
+   {
+    "section": "P",
+    "fatal_rate_per_100k_workers": 0.09,
+    "nonfatal_rate_per_100k_employees": 141.0,
+    "fatal_name": "Education",
+    "nonfatal_name": "Education"
+   },
+   {
+    "section": "Q",
+    "fatal_rate_per_100k_workers": 0.05,
+    "nonfatal_rate_per_100k_employees": 354.0,
+    "fatal_name": "Human health and social work activities",
+    "nonfatal_name": "Human health and social work activities"
+   },
+   {
+    "section": "R-U",
+    "fatal_rate_per_100k_workers": 0.21,
+    "nonfatal_rate_per_100k_employees": 294.0,
+    "fatal_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",
+    "nonfatal_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies"
+   }
+  ],
+  "2024_25": [
+   {
+    "section": "A",
+    "fatal_rate_per_100k_workers": 8.23,
+    "nonfatal_rate_per_100k_employees": 530.0,
+    "fatal_name": "Agriculture, forestry and fishing",
+    "nonfatal_name": "Agriculture, forestry and fishing"
+   },
+   {
+    "section": "B",
+    "fatal_rate_per_100k_workers": 0.83,
+    "nonfatal_rate_per_100k_employees": 86.0,
+    "fatal_name": "Mining and quarrying",
+    "nonfatal_name": "Mining and quarrying"
+   },
+   {
+    "section": "C",
+    "fatal_rate_per_100k_workers": 0.42,
+    "nonfatal_rate_per_100k_employees": 366.0,
+    "fatal_name": "Manufacturing",
+    "nonfatal_name": "Manufacturing"
+   },
+   {
+    "section": "D",
+    "fatal_rate_per_100k_workers": 0.0,
+    "nonfatal_rate_per_100k_employees": 153.0,
+    "fatal_name": "Electricity, gas, steam and air conditioning supply",
+    "nonfatal_name": "Electricity, gas, steam and air conditioning supply"
+   },
+   {
+    "section": "E",
+    "fatal_rate_per_100k_workers": 1.65,
+    "nonfatal_rate_per_100k_employees": 795.0,
+    "fatal_name": "Water supply; sewerage, waste management and remediation activities",
+    "nonfatal_name": "Water supply; sewerage, waste management and remediation activities"
+   },
+   {
+    "section": "F",
+    "fatal_rate_per_100k_workers": 1.66,
+    "nonfatal_rate_per_100k_employees": 282.0,
+    "fatal_name": "Construction",
+    "nonfatal_name": "Construction"
+   },
+   {
+    "section": "G",
+    "fatal_rate_per_100k_workers": 0.38,
+    "nonfatal_rate_per_100k_employees": 216.0,
+    "fatal_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+    "nonfatal_name": "Wholesale and retail trade; repair of motor vehicles and motorcycles"
+   },
+   {
+    "section": "H",
+    "fatal_rate_per_100k_workers": 1.08,
+    "nonfatal_rate_per_100k_employees": 653.0,
+    "fatal_name": "Transportation and storage",
+    "nonfatal_name": "Transportation and storage"
+   },
+   {
+    "section": "I",
+    "fatal_rate_per_100k_workers": 0.06,
+    "nonfatal_rate_per_100k_employees": 251.0,
+    "fatal_name": "Accommodation and food service activities",
+    "nonfatal_name": "Accommodation and food service activities"
+   },
+   {
+    "section": "J-N",
+    "fatal_rate_per_100k_workers": 0.18,
+    "nonfatal_rate_per_100k_employees": 41.0,
+    "fatal_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+    "nonfatal_name": "Information and communication; financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities"
+   },
+   {
+    "section": "O",
+    "fatal_rate_per_100k_workers": 0.0,
+    "nonfatal_rate_per_100k_employees": 163.0,
+    "fatal_name": "Public administration and defence; compulsory social security",
+    "nonfatal_name": "Public administration and defence; compulsory social security"
+   },
+   {
+    "section": "P",
+    "fatal_rate_per_100k_workers": 0.03,
+    "nonfatal_rate_per_100k_employees": 153.0,
+    "fatal_name": "Education",
+    "nonfatal_name": "Education"
+   },
+   {
+    "section": "Q",
+    "fatal_rate_per_100k_workers": 0.06,
+    "nonfatal_rate_per_100k_employees": 266.0,
+    "fatal_name": "Human health and social work activities",
+    "nonfatal_name": "Human health and social work activities"
+   },
+   {
+    "section": "R-U",
+    "fatal_rate_per_100k_workers": 0.25,
+    "nonfatal_rate_per_100k_employees": 202.0,
+    "fatal_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies",
+    "nonfatal_name": "Arts, entertainment and recreation; other service activities; activities of households as employers; undifferentiated goods-and services-producing activities of households for own use; activities of extraterritorial organisations and bodies"
+   }
+  ],
+  "spearman_fatal_vs_nonfatal_rate_2014_15": 0.569,
+  "spearman_fatal_vs_nonfatal_rate_2024_25": 0.636,
+  "consistency_2024_25_section_fatal_sum": 128
+ },
+ "notes_evidence": {
+  "year_definition": "Year runs 1 April to 31 March (Note 11 ridkind / Note 16 ridind).",
+  "provisional_revised": "2025/26 figures provisional ('p', finalised 2027); 2024/25 figures revised/finalised ('r').",
+  "pandemic": "2020/21 and to a lesser extent 2021/22 affected by coronavirus pandemic; 2019/20 disruption in early 2020 may contribute (Note 10 ridkind / Note 13 ridind).",
+  "reporting": "Non-fatal injuries substantially under-reported for all workers, particularly self-employed; non-fatal estimates presented for employees only; around half of such injuries reported (Note c).",
+  "fatal_population": "Workers include employees and self-employed (Note 6); non-fatal table covers employees only (Note c).",
+  "exclusions": "Non-fatal excludes railways (Note 2), offshore (Note 3), and from 2024/25 ONR-enforced workplaces (Note 4, <100 reports/year prior).",
+  "health_social_care_note": "RIDIND Note 15: from 2015/16 excludes deaths to 'patients and service users' in England in CQC-registered health and social care premises, previously recorded under section Q (fatal table only).",
+  "missing_industry": "RIDKIND Note 12: in 2025/26p one fatality to a self-employed worker with unknown industry (fall from height), recorded under Z Missing Industry.",
+  "rate_source": "RIDIND rates use Annual Population Survey employment estimates; furlough-related temporary absence inflated denominator in 2020/21 and 2021/22 (Note 14).",
+  "sic": "SIC 2007; Table 1/Table 2 main industries merge J-N and R-U into combined sections; RIDIND additionally has separate J,K,L,M,N and R,S,T,U sections.",
+  "definition_2013": "RIDDOR changed from over-3-day to over-7-day absence on 1 October 2013; this series starts 2014/15, entirely after the change, so no pre/post comparison is possible within the series."
+ }
+}
